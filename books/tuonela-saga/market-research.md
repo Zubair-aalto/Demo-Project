@@ -51,7 +51,26 @@ villain, rescue of a loved one). → Plan revised (see series-plan.md).
 - **Edition caveat:** the rank above belongs to the *Deluxe Limited Edition* Kindle listing
   (B0CZGDCS88). The standard Kindle edition (B0CTM7B2Z1) is a separate listing whose rank was not
   captured, so total sales of this book may be higher than the deluxe rank suggests.
-- Kindle Unlimited status: not shown in the pasted text (unverified)
+- Kindle Unlimited status: not shown on the amazon.com paste; see amazon.co.uk below
+
+### amazon.co.uk listing (pasted by author, 2026-11-04, hardcover ISBN 1529436494, publisher Arcadia, 9 Jan 2025)
+- Kindle shown as **"EUR 0.00 or EUR 6.02 to buy"**: included free in a subscription (Kindle
+  Unlimited or Prime Reading; which one is not stated), consistent with a reviewer saying "free on KU"
+- **4.2 stars, 913 ratings** (UK)
+- Hardcover **Best Sellers Rank 707,313 in Books**; #138 Indigenous Practices, #2,011 Fairy Tales,
+  #2,364 Metaphysical & Visionary. Kindle UK rank not captured.
+- UK breadcrumb: Fantasy › Paranormal & Urban › Paranormal
+- Marketed with comps *The Bear and the Nightingale*, *Spinning Silver*, *Uprooted* (folk/literary
+  fantasy), "epic queer romantasy retelling of the Kalevala"; blurb uses reader quotes with ❄ ratings
+- **The author already has a very large romance readership:** *Pucking Around* 4.2★ from 64,177 UK
+  ratings, *Pucking Ever After* 25,499, *Pucking Strong* 9,996 (sports / "why choose" romance)
+
+**Interpretation:** an author with tens of thousands of romance readers, a traditional publisher, an
+Amazon Editors' Pick and subscription availability still has this book ranked modestly in both
+stores. Most likely reasons visible in the evidence: it was positioned as folk/literary fantasy
+(comps, categories) rather than romance, and reviews say the romance underdelivered. Our response:
+position as **romance-first dark romantasy**, deliver the central romance on the page, and use
+romance categories and KU. This remains a judgement from rank snapshots, not a sales estimate.
 
 **Interpretation (judgement, not a sales estimate):** ~23 months after launch it sits far outside
 the top ranks, even within Nordic-myth categories that hold hundreds of better-ranked books. It is
