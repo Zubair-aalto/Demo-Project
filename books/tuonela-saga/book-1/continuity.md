@@ -1,6 +1,6 @@
 # Book 1 continuity notes — *The Ferryman's Bargain*
 
-Updated after Chapter 17. Keep this in sync before drafting each new chapter.
+Updated after Chapter 20 (first draft complete). Keep this in sync before drafting each new chapter.
 
 ## Chapter log
 | Ch | POV | Words | What happens |
@@ -25,6 +25,10 @@ Updated after Chapter 17. Keep this in sync before drafting each new chapter.
 | 16 | Lumi | ~1,900 | He tells Lumi all; "Why?" "Because you'd never sing again." Aili finds **Sanni's scroll**: the song is a crossing-song for two voices, warm shore + cold shore; Sanni had no one; "Tell him I was glad of the sauna"; Lumi's cruel line ("well enough to drown my sister"); they practise; voices meet → **gold fire**, cold and warmth flow both ways ("It balances"); not forgiven, but she sits beside him; midwinter: light dims, birches and river fall silent; boat rocks for the first time; Tuonetar's grey line holds the birches; Tuoni already at the pool |
 | 17 | Kaamos | ~1,500 | Tuoni stands on the water draining the swan with "the end of things"; Lumi sings the warm half alone; Kaamos fights Tuoni on the water with the pole; "You can't do both"; he **lowers the pole, takes his father's blow on the shoulder, takes Lumi's hand and sings**; gold light, balance, swan rises fully and sings with them; Tuoni turns his staff on Lumi — **cliffhanger** |
 
+| 18 | Lumi | ~1,600 | Lumi's "love vs right" choice: keeps singing as the staff falls; Kaamos keeps singing too; **swan's wing shields them, Tuoni's staff breaks** ("she was here before the river"); swan sings the final line; sky opens; **the village is singing the midwinter song for the dead** (first time in 20 years, Kerttu leading); Tuoni weeps; Kaamos wounded; **swan cuts his thread: eyes turn brown, skin warm, heart steady**; Lumi kisses him, still unsure she's forgiven him |
+| 19 | Kaamos | ~1,800 | Kaamos shivers for the first time; Tuoni on the beach without his robe: shame, will learn the sleepers' names; "Go and keep it"; Kaamos gives Tuonetar the pole and boat; she'll ferry and train the dog boy; the long way out is north through the forest; Kaamos ends the bargain (last act as Ferryman); Lumi tells Aili she may stay (**chooses what's right**); **Aili chooses to come home**, to study in Turku and write down the dead's stories; Tuonetar sends a box of scrolls; Lumi raises her palm from the boat; Kaamos walks north with his oldest net |
+| 20 | Lumi | ~2,000 | Return the night after midwinter; Aili breathing; "Remember"; door back on the house, birch-bark twists for both; gone 11 days by village count; Kerttu pinches Aili; Eero asks about dogs; Lumi's chest cold is gone, healing now balances; Aili reads the dead's stories to villagers; Turku in spring (Kerttu's money); sun returns 18 days after midwinter; **Kaamos walks down from the ridge, brown-eyed, half-frozen, alive**; "I haven't forgiven you." / "You're letting the warmth out… come inside"; **riders of Pohjola with iron-key pins on the ridge point at Kaamos**: Louhi's men followed him out of the forest. Teaser line for Book 2 |
+
 ## Running threads
 - Lies counted by Lumi: 3 so far (name; cost of taking her cold; "nothing" happened to him at the pool). Feather answer and drowning answer: deflections, not counted.
 - Kaamos ↔ swan: he weakens as she fails, warms when she's healed. Lumi suspects; not confirmed. (Plan: if the swan dies, he dies.)
@@ -45,7 +49,13 @@ Dual first person, past tense; Lumi chatty when afraid, Kaamos formal and dry. S
 ## Length check
 Chapters 1–17 total ~32,200 words (Ch 8–17 average ~1,700). The book is running short: at this pace Book 1 would be ~45–55k words. Plan: expand chapters in revision (more scene detail, a few added scenes, e.g. Lumi's days in Tuonela, Kaamos ferrying) towards 75–85k.
 
-## Remaining Book 1 beats (Ch 18–20)
-- 18: Tuoni's blow; resolution of the fight (Tuonetar? the swan? Lumi's choice 'love vs right'); swan lives; Tuoni defeated or withdraws.
-- 19: Aili's choice (the bargain says home 'whole and breathing'; she wanted to stay); Kaamos pays his mother's price.
-- 20: Return to the living world; Kaamos half-mortal on Lumi's doorstep; Louhi's soldiers see him arrive (hook for Book 2).
+## Threads carried into Book 2 (*The Swan's Lament*)
+- Lumi has not fully forgiven Kaamos; the romance must earn forgiveness in Book 2.
+- Kaamos is no longer bound to the swan: warm, brown-eyed, mortal-ish (exact nature to define: ageing? any river magic left?).
+- Louhi's riders (grey cloaks, iron key pins, the Sampo's sign) want to know what came out of Tuonela through Pohjola.
+- Aili leaves for Turku in spring with the dead's stories (spin-off seed).
+- Tuonetar now ferries; dog-boy apprentice. Tuoni is chastened, counting the sleepers' names.
+- Villages singing to their dead again; the swan healed and free.
+
+## Length
+First draft complete: 20 chapters, ~37,600 words. Romantasy target is 75–85k. Revision pass must roughly double the book: deepen scenes already drafted, and add scenes (Lumi's daily life in Tuonela, more ferrying, the Shore of Waiting, a second Aili visit, the five silent days, the midwinter preparations, the long walk north from Kaamos's side).
