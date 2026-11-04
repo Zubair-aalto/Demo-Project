@@ -1,6 +1,6 @@
 # Book 2 continuity notes — *The Swan's Lament*
 
-Updated after Chapter 10. Read before drafting each new chapter. The outline is in `plan.md`; Book 1 facts are in `../book-1/continuity.md`.
+Updated after Chapter 14. Read before drafting each new chapter. The outline is in `plan.md`; Book 1 facts are in `../book-1/continuity.md`.
 
 ## Chapter log
 | Ch | POV | Words | What happens |
@@ -16,9 +16,14 @@ Updated after Chapter 10. Read before drafting each new chapter. The outline is 
 | 9 | Lumi | ~2,500 | Herder's hut; fever; Kaamos names all his dead in delirium; she sings all night. "This time it *worked*." "Stop saying sorry. Tell me something true." He named/checked on the dog boy's dog; Lumi's midsummer dream at 14 was really a tall man in a boat (unsure if real). **Kaamos: "I love you."** (since she was 13). She asks; he says yes before she asks. **First night together** (moderate, consent explicit, warm hands). "Not there yet… but it isn't all." She hears **shard two ringing in Routa's camp** |
 | 10 | Kaamos | ~2,500 | They realise Lumi's song on the ice called the shard up and Routa took it; shard rings in **Routa's buckled saddlebags**. Routa on the rope: "Somebody has to stay free… to cut it. One man drowned is better than five." Lumi: the difference is that Kaamos told the truth and gave everything up. Return: Kaamos lets Louhi read his face; she grips her iron key and sees the saddlebags. **Routa's speech** to ~200 warriors: Sampo, then **march south**. Louhi's high seat is empty; Tähti doesn't know where she is |
 
+| 11 | Lumi | ~2,300 | Louhi in the archive with the seal lullaby board; three daughters (middle died at 6; **eldest traded to the smith at 17**, never seen again); "Was it worth my daughter?" / "I don't know." Louhi knows Routa has shard 2 but can't confront him openly. Two more shards raised from Pohjola lakes (one thumb-sized; one hand-sized with carved word-marks). **Louhi holds 3, Routa 1, 3 more far south in the black forest.** Kaamos hears a deeper "heartbeat" ringing: **the old forge on a tiny island**, a day north on the ice; Louhi: "I'm afraid of it." Kaamos's heart beats in time with it |
+| 12 | Kaamos | ~2,500 | Louhi keeps Routa in council; Lumi, Kaamos, Aili, Tähti sledge to the forge (Tähti ran away there at 12). Forge: black stones, fallen roof, ash pit, three hammer heads, **unrusted anvil**; Aili recites the forging (crossbow, ship, plough, then Sampo). Lumi's calling song **wakes** the forge: red light from the stone, hammers, and **a feather of red light under Kaamos's skin over his heart**; it pulls him towards the pit; the three drag him out. He tells Lumi everything at once: he is the last swan feather; the forge needs him; he would melt. "I'd rather you hated me for the truth than loved me for anything else." |
+| 13 | Lumi | ~2,500 | Confronts Louhi: "You knew." Louhi: "Yes." Lumi sees a lie **from the other side**. Louhi: she'd have asked him; doesn't know what she'd do if he said no; **won't force him; her word is iron**; warns Routa will work it out. **Lumi: "I forgive you… because I decided." "And I love you."** "Now you have to keep me." Aili and Tähti awake: "About *time*." Routa's lone shard ringing louder |
+| 14 | Kaamos | ~2,300 | **Routa's coup**, 2 h before dawn: Louhi locked in her tower (fire, food, unharmed); Routa takes her 3 shards plus his own = 4; Tähti fights, held by four men; a man with a knife stands loosely near Aili. Routa: "I've never lied to you." Kaamos: **"I'm not deciding alone. I'm telling you… And I'm asking you to come and get me."** Lumi kisses him: "Don't you dare go into that fire before I get there." "I promise." "There's bread… too much salt." Sledge to the forge in the dark |
+
 ## Running threads
-- Shards: #1 in Louhi's keeping (Lumi uses it in the sick room). #2 secretly with Routa. 4 more heard (Kaamos's list in Ch 3). Third planned: under the old forge on the island.
-- Lumi has **not yet said "I forgive you"** (planned Ch 13). Kaamos said "I love you" (Ch 9).
+- Shards: **Routa now has all 4** (Ch 14). 3 more far south (black forest). The forge's 'heart' under the anvil is part of the forge itself.
+- **Forgiveness + mutual "I love you" done (Ch 13).**
 - Louhi lied about the feather (it's needed). Ch 13 confrontation. Her eldest daughter traded for the Sampo (Ch 11).
 - Routa: the rope logic; wants war; coup coming (Ch 14).
 - Lumi's healing costs nothing near a shard (it gives warmth).
