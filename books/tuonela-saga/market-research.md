@@ -40,7 +40,19 @@ villain, rescue of a loved one). → Plan revised (see series-plan.md).
 - **4.2 out of 5 stars, 966 ratings** on Amazon (vs 3.7 on Goodreads, 7,135 ratings)
 - Badge: **Editors' pick, Best Science Fiction & Fantasy**
 - "Book 1 of 1: The Tuonela Duet" — Book 2 not yet listed on Amazon at capture time
-- Not yet captured: Best Sellers Rank, categories, price, Kindle Unlimited status
+- Product details (pasted by author): Erewhon Books · pub. 17 Dec 2024 · 593 pages · Kindle Edition
+- **Best Sellers Rank: #154,037 in Kindle Store**
+  - #262 in Norse & Viking Myth & Legend
+  - #324 in Nordic Myth & Legend Fantasy eBooks
+  - #430 in Folklore (Kindle Store)
+- Not captured: price, Kindle Unlimited status
+
+**Interpretation (judgement, not a sales estimate):** ~23 months after launch it sits far outside
+the top ranks, even within Nordic-myth categories that hold hundreds of better-ranked books. It is
+listed in mythology/folklore categories, not romance ones. Reading: Finnish myth is a good *hook*,
+but the book should be sold first as **dark romantasy / fantasy romance** (where KU binge readers
+browse), with Nordic myth & legend as a secondary category. A BSR snapshot cannot be converted into
+a sales number and says nothing certain about our book's future.
 
 ## 2. Other Finnish-myth fiction found
 Search "tuonela", "kalevala", "finnish mythology fantasy" on Goodreads: mostly translations of the
