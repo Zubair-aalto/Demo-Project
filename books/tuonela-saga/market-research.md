@@ -45,7 +45,13 @@ villain, rescue of a loved one). → Plan revised (see series-plan.md).
   - #262 in Norse & Viking Myth & Legend
   - #324 in Nordic Myth & Legend Fantasy eBooks
   - #430 in Folklore (Kindle Store)
-- Not captured: price, Kindle Unlimited status
+- Formats/prices shown to the author (EUR, amazon.com viewed from Finland, 2026-11-04):
+  Kindle **€5.50** (standard edition, ASIN B0CTM7B2Z1) · Audiobook €0.89 with membership ·
+  Hardcover deluxe €14.07 · Audio CD from €37.09
+- **Edition caveat:** the rank above belongs to the *Deluxe Limited Edition* Kindle listing
+  (B0CZGDCS88). The standard Kindle edition (B0CTM7B2Z1) is a separate listing whose rank was not
+  captured, so total sales of this book may be higher than the deluxe rank suggests.
+- Kindle Unlimited status: not shown in the pasted text (unverified)
 
 **Interpretation (judgement, not a sales estimate):** ~23 months after launch it sits far outside
 the top ranks, even within Nordic-myth categories that hold hundreds of better-ranked books. It is
