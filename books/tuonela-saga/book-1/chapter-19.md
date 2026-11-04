@@ -2,140 +2,126 @@
 
 ## Kaamos
 
-I was cold for the first time in my life on the way home from the pool.
+My father was standing on the water.
 
-Real cold. The cold the living feel. It came into my fingers on the pole, and up my wrists, and into my wet shoulder where my father's staff had struck me, and settled there and ached. My teeth began to chatter halfway down the river, and I didn't know what it was. I thought something had gone wrong with my jaw.
+He stood in the middle of the pool, a little way in front of the swan, with his staff planted on the surface as if it were a floor of black stone. His grey robe hung straight and still. There was no wind. The circle of sky far above us was very dark, the darkest I had ever seen it, and the stars in it had gone small and hard and far away.
 
-Lumi laughed at me. She sat in the bow wrapped in my coat, because she'd made me give it to her and then made me take it back and then, when I refused, made me sit beside her so she could put half of it over both of us, and she laughed until she cried.
+The swan was sinking.
 
-"You're shivering," she said. "Nine hundred years old and you've never shivered. Oh, that's wonderful. That's the best thing that's happened to me in a month."
+She had held herself upright on the water every night since she spread her wings. Now her neck was bent again, lower and lower, and her breast was slipping back under the surface. Her red eyes were dim. All around her, black feathers were falling, faster than I had ever seen them fall, drifting down onto the pool like snow.
 
-"It's very unpleasant."
+My father turned his head as we came in.
 
-"It's supposed to be. It's how you know you're alive." She put her hands, which were warm now, so warm, over mine on the pole. "You told me that. In the boat. The very first night."
+"Ah," he said. "There you are."
 
-"I didn't know what I was talking about."
+The boat rocked under us. It had never rocked in nine hundred years, and now it wouldn't stop. I set the pole against the bottom of the river and held us still, a few lengths from the swan, and felt Lumi stand up in the bow behind me.
 
-"No," she agreed. "You didn't."
+"Get away from her," Lumi said.
 
-The boat rocked under us all the way home. Every stroke of the pole, it rocked. I didn't mind. I'm told the living find it soothing.
+My father looked at her with his mild grey eyes. "My dear," he said. "You're very brave. And you sing so beautifully. I'm sorry it has to end like this."
 
----
+"It doesn't."
 
-My father was sitting on the black sand outside my house when we came in to the shore.
+"It always does," said Tuoni, and lifted his staff.
 
-He'd taken off his grey robe and folded it beside him. Underneath, he wore a plain white shirt, like any old man in any village, and his white beard lay over it, and his hands were empty in his lap. He watched us pull the boat up onto the beach without moving.
+He didn't strike the swan. He didn't have to. He simply raised the staff and held it there, above the water, and the dark came out of it. It came out the way the cold came out of my hands when I drew it from Lumi: slowly, steadily, a long grey pull. But it wasn't cold. It was something older than cold. It was the end of things. The last breath. The moment after the last breath, when the room goes still.
 
-Lumi stopped at the water's edge. She didn't come any further. I went up the beach alone and stood in front of him.
+It poured down onto the swan, and she cried out. A long, broken, terrible cry, worse than anything I had heard from her in three hundred years.
 
-"Father."
+And I felt it in my own chest. My heart stuttered. Missed. Caught again.
 
-"Kaamos." He looked up at me. His eyes were still grey, still mild. But something in them had changed. They looked like windows in a house where someone has finally opened the shutters. "Your eyes are brown."
+"Sing," I said. "Lumi. Sing."
 
-"Yes."
-
-"Your mother's were brown, once. Before she married me." He was quiet for a moment. "I'd forgotten that too."
-
-I didn't know what to say. I sat down on the sand beside him instead, the way I would have sat beside anyone I'd ferried who didn't know where they were yet.
-
-"They were singing," my father said, after a while. "The living. At midwinter. For their dead."
-
-"Yes."
-
-"I thought they'd forgotten." He looked out at the river. "I thought it for three hundred years. I was so certain. And all that time, all they needed was for someone to go missing on the ice, and they remembered." His mouth twisted. "Two girls from a lake village. That's all it took."
-
-"Two girls and a swan."
-
-"And a son," said my father, "who was better made than I meant him to be." He turned and looked at me, and there was something in his face I had never seen there. I think it was shame. "I'm not going to say I'm sorry. I don't know how, and it wouldn't be enough. But I'm going to go back up to my hall, and sit with the sleeping, and count them again. Every one. I think I should know their names."
-
-"That will take a long time."
-
-"I have a long time," said Tuoni. He stood, slowly, picking up his folded robe. He looked down at me sitting on the sand. Then he looked past me, at Lumi standing by the water. "You were right to refuse me, my son. I'd have asked you to put out the only light this shore has seen in three hundred years. Go and keep it."
-
-He went away up through the birches with the robe over his arm. The glass leaves chimed around him. He didn't look back.
+She sang.
 
 ---
 
-My mother came for the pole at dusk.
+I had heard her sing to the swan on more than twenty nights. I had never heard her sing like this.
 
-She stood on the beach in her white gown and held out her hands, and I gave it to her. First-flood driftwood. Nine hundred years. It was heavier than I remembered. She took it and leaned on it a little, the way an old woman leans on a stick.
+She didn't start low and feel her way down. She went straight down, all at once, into the deepest part of her voice, with the kantele ringing under it like a bell. Sanni's song. The warm half. The voice calling across the water. It rose up from the bow of the boat and went out over the pool towards the swan, and where it touched the grey dark pouring from my father's staff, the dark *flinched*.
 
-"The boat as well," she said.
+The swan's head came up. Only a little. But it came up.
 
-"Take it."
+My father turned and looked at Lumi, and for the first time, his face wasn't mild.
 
-"I will." She looked at me with her grey eyes. Then she reached out and touched my face again, very lightly, just under my eye. "Brown," she said. "Well. That's something."
+He moved.
 
-"Who'll ferry them?"
+I'd never seen my father move fast. In nine hundred years, I'd only ever seen him sit, or walk slowly, or lift a cup. Now he came across the water towards our boat in three long strides, his staff swinging up, and the grey dark came with him like a cloak.
 
-"I will, for now." She turned the pole over in her hands. "It's been a long time since I was on the river. I find I'd like to be again. And I'll train someone." She glanced up the beach, towards the birches. "There's a boy who arrived a few days ago, who asks a great many questions about dogs. He might do."
+I met him with the pole.
 
-I found, to my own surprise, that I was smiling.
+First-flood driftwood. Nothing in Tuonela it can't break. I swung it with everything I had and caught his staff in mid-air, and the sound of it was like the ice breaking on the lake in spring, a great high singing crack that went up and up into the dark. My father staggered. I'd never seen him stagger.
 
-"And where do I go?" I asked.
+"Kaamos," he said. Not angry. Almost proud. "You were always well made."
 
-"Wherever you like. You're not dead, so you can't stay here, and you're not quite alive, so you can't take the river. You'll have to walk." She pointed with the pole, away up the beach, past my house, to where the birches ran north along the shore and grew thick and dark and became a forest I had never once entered. "That way. North. The long way out. It comes up through the snow somewhere in the living world, though I couldn't tell you where. It takes as long as it takes."
+Then he struck back.
 
-"How long is that?"
+I don't know how long we fought. I know that we fought on the water, on the surface of the pool, which held us as if it were stone. I know that every time he swung his staff, the dark came off it, and I turned it with my pole, and the pool rang with the sound of wood on wood. I know that behind me, Lumi never once stopped singing.
 
-"For you?" She considered me. "I expect it depends on how much you're carrying."
+And I know that I was losing.
+
+Not because he was stronger. He was, but that wasn't it. It was because every blow I turned took me away from her. Every step I took on the water to meet him, I was a step further from the boat, and I could feel what was happening to her without having to look. The frost climbing her arms. Reaching her throat. Turning her lips blue, and then white.
+
+She was singing Sanni's song alone. The warm half. And there was nothing coming back.
+
+It was taking her, exactly the way it had taken Sanni.
+
+"You can't do both," my father said. He swung at me, and I caught it, and our faces were very close over the crossed wood. His breath was the end of things. "Can you, my son? You can fight me, or you can sing with her. You can't do both."
+
+He was right.
+
+I could hear it in her voice. It was getting thinner. Higher. It was going up when it should have been going down, the way a voice goes when there's nothing left under it. The swan's head was dropping again. Her red eyes were almost out.
+
+And my heart was stuttering in my chest. Every other beat now. Every third.
+
+I looked at my father. I looked at the swan.
+
+I looked back, over my shoulder, at Lumi.
+
+She was standing in the bow of the boat with her face white as snow and frost in her hair and on her lashes, and the kantele in her frozen hands, and she was still singing. She was looking at me. Not at the swan. At me. And her eyes, over the song, were saying something I'd heard her say once before, standing in front of me in the blue firelight with her hair wet down her back.
+
+*I'm asking. Say yes or say no.*
+
+I lowered my pole.
+
+My father's staff came down.
+
+I didn't turn it. I let it come. I stepped back across the water towards the boat and let the blow fall on my shoulder, and it went through me like the end of the world, and I didn't care. I took one more step, and another, with the grey dark pouring over me, and reached the bow of the boat, and Lumi's frozen hand found mine.
+
+Then I opened my mouth and sang.
+
+It wasn't good. It was low and rough and rusty, like a door that hadn't been opened in nine hundred years. But it was the cold half. The voice from the far shore. It rose up from somewhere deep and dark in me, the place where the river lives, and it went out over the water and met hers.
+
+Gold.
+
+The whole pool lit up gold.
+
+Not the silver light along the edges of the swan's feathers. Gold. Warm and ordinary and bright, like a fire in a stove, like a lantern in a window, like the sun on the first day it comes back after the kaamos. It came up out of the place where our voices met, out over the water, and it struck the grey dark pouring from my father's staff, and the dark broke apart like mist in the morning.
+
+Lumi's cold came into me. I felt it go. A long, steady thread of it, out of her hands and her arms and her throat, out of the great cold place under her breastbone, across the gold air and into my voice. And something came back the other way. Warmth. Everything she'd given me, every night, stored up like heat in a stone. It went back into her, and I heard her voice change, deepen, steady, go down again where it belonged.
+
+It didn't take everything. It balanced.
+
+The swan rose.
+
+She came up out of the water all at once, the way a swan does when she takes off from a lake: neck stretched, breast lifting, the water pouring off her in sheets. Her wings came out, and out, and their tips touched both walls of the pool. And under them, the gold light. Under every feather.
+
+She opened her beak and sang with us.
 
 ---
 
-Lumi spoke to her sister at the foot of the hill, among the black birches, with me standing a little way off.
+My father stood on the water and watched it.
 
-I didn't listen. Or I tried not to. But I'd spent eleven winters listening to her across the ice, and I've never been able to stop.
+He had lowered his staff. The grey dark was gone from it. He stood in the middle of the pool in the gold light, an old man in a plain grey robe, and looked up at the swan with her wings spread from wall to wall, and his face was very strange.
 
-"The bargain," Lumi said. "You go home whole and breathing when the year is over. But the swan is well now. She's better than well. So the year doesn't matter." She took a breath. "And Kaamos can end it. He made it. He can unmake it."
+I kept singing. I had Lumi's hand in mine. I didn't dare stop.
 
-"Can he?" Aili looked past her, at me.
+Then my father lifted his staff again.
 
-"Yes," I said. I came closer. "If you want, the bargain's over. Here, now. The swan lives. That was all I asked for. I release you both." I looked at Lumi. "That's my last act as the Ferryman, I think. It seems right."
+Not at the swan. Not at me.
 
-Lumi looked at me for a long moment. Then she turned back to her sister.
+At Lumi.
 
-"So you can stay," she said. "If you want to. In the library. With the Lady. With all the stories." Her voice was very steady, which I knew meant it was costing her everything she had. "You don't have to come home, Aili. I won't make you. I won't ever make you do anything again."
+"I'm sorry, my dear," he said, very gently, over the song. "It always ends like this."
 
-I saw what it took for her to say that. I saw her choose it.
-
-*What you love,* my mother had asked her, *or what's right?*
-
-Aili looked at her sister for a long time. Then she smiled. It was a strange smile in her grey dead face, crooked and fond and exasperated, exactly like Lumi's.
-
-"You idiot," she said. "Of course I'm coming home."
-
-Lumi's face crumpled.
-
-"I've been thinking about it for days," said Aili. "All those stories. Thousands of years of them. Every lullaby, every recipe, every song. And nobody on the other side of the river has heard a single one of them in centuries, because nobody comes back." She took both her sister's hands. "I want to go to Turku. I want to go to the university and sit at the back of the lecture halls and be quiet. And then I want to write it all down. Everything I've read here. So the living remember." She glanced up the hill, towards the hall. "So that nobody ever has to forget their dead again."
-
-"The Lady will let you?"
-
-"The Lady," said a voice behind me, "has already packed her a box of scrolls. And a list."
-
-My mother stood among the black birches with the pole in her hand, smiling her fine sharp frost smile. Behind her, the dead girl in grey with the two long plaits was carrying a wooden box so heavy that she staggered.
-
-"Copy them," said my mother. "All of them. And when you're done, send them back. I'll want to read your notes."
-
----
-
-I watched them go from the beach.
-
-My mother stood in the stern of my boat with my pole in her hands, and the boat sat on the water without rocking, the way it always had for me. Lumi and her sister sat in the bow with the box of scrolls between them and the kantele in its grey shawl on Lumi's knees. The mist lay on the river in long, soft banks.
-
-Lumi hadn't asked me to come with her. I hadn't asked to come.
-
-I didn't know how. I didn't know what to say to a woman whose sister I'd drowned, and who had kissed me anyway, on the water, in the gold light, and then sat in my boat and laughed at me for shivering. I didn't know if she'd forgiven me. I didn't think she knew either.
-
-So I stood on the black sand and said nothing, and she sat in the bow and said nothing, and my mother set the pole against the river and pushed off.
-
-The boat slid out across the water. Lumi turned round in the bow and looked back at me. Her face in the blue light was white and set and very still.
-
-Then, just before the mist closed over them, she raised one hand.
-
-Palm up, in the grey air. The way she'd held it out behind her in the boat for five long nights, without turning round, for me to take the cold.
-
-The mist closed. They were gone.
-
-I stood on the beach for a long time, shivering. Then I went up to the house that had been mine for nine hundred years, and took down the oldest net from the wall, the one I'd taken from the first fisherman I ever ferried, and rolled it under my arm. Someone should keep it. I banked the stove. I closed the door.
-
-And I walked north, into the forest I had never entered, the long way out.
+And he brought the staff down.

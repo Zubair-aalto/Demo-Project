@@ -2,176 +2,144 @@
 
 ## Lumi
 
-The leave was for me alone.
+For three days after the Shore of Waiting, the swan was strong enough that I didn't have to sing until late, and so, for three days, we had time.
 
-"The singer," said the dead girl in grey, when she came for me at the next dusk. "Only the singer. The lord of Tuonela was very clear."
+I didn't know what to do with it. Neither did he. We'd built everything between us out of necessity: the bargain, the swan, the cold, the boat. Now there was a gap in the middle of every evening, an hour or two with nothing in it, and we kept walking into it and stopping, the way you stop in a doorway when you've forgotten why you came into the room.
 
-Kaamos didn't argue. I watched him not argue. He walked with me up through the white birches and the black, the way he had the first night, and when we came out of the trees at the foot of the hill, he stopped.
+On the first evening, I made him eat.
 
-"I'll be here," he said.
+"I don't eat," he said.
 
-"You could come to the door."
+"You never needed to, you told me. Your heart wasn't beating. It is now." I put the bread on the table in front of him, and the butter, and the salt. "So sit down."
 
-"I'll be here," he said again, and something in his face made me not push.
+He sat down. He looked at the bread as if it might bite him.
 
-I went up the hill alone.
+"I don't know how."
 
-I'd been thinking about him all day. I'd lain on the bench under the window, not sleeping, with my fingers on my own lips. I'd thought about the way he'd said *yes*, so quietly, as if it had cost him everything he had. I'd thought about his heart beating under my hand. About the sound he'd made when I kissed him. About *not yet*.
+"You tear off a piece," I said, "and you put butter on it, and you put it in your mouth. Very difficult. I'll show you." I did. He watched me. Then, very carefully, the way he did everything, he tore off a piece of the dark rye, and buttered it with exact precision to the very edges, and put it in his mouth.
 
-I'd thought: *He's nine hundred years old and he's never been warm. Of course he's frightened.*
+He chewed. He went very still.
 
-That was what I'd thought.
+"Well?" I said.
 
----
+He swallowed. He looked down at the bread. Then up at me, and his face was doing something I'd never seen it do. It had come completely undone, all at once, like a child's face.
 
-The servant led me past the great hall with its white fires, down a passage I hadn't seen before. It went into the hill. The walls were black earth held up by black pine beams, and every beam was carved with notches, thousands upon thousands of them. The air smelled of cold soil and, faintly, of birch smoke.
+"It's *sour*," he said.
 
-At the end of the passage there was a room so large I couldn't see the far side of it.
-
-It was full of beds.
-
-Not beds. Biers. Long, low platforms of pale wood, row after row after row, going away into the dark further than the light could reach. On every one of them, someone was sleeping. Men and women, old and young, all of them lying very still with their hands folded on their chests and their faces calm. They gave off that same grey light as the dead in the forest, but dimmer, softer, like embers banked for the night.
-
-"The newly dead," the servant said. "They sleep here until they've let go."
-
-"How long?"
-
-"As long as it takes." She began to walk, down one of the long aisles between the biers. "Some only a few days. Some a hundred years."
-
-I followed her. I didn't want to look at the faces. I looked anyway. I couldn't help it. Every one of them had been warm once. Every one of them had been somebody's.
-
-Halfway down the aisle, I saw my mother.
-
-I knew her by her hands first. Folded on her chest, long-fingered, with the little white scar across the back of the left one where she'd caught it on a fish hook when I was six. Then her hair, dark and thick, plaited the way she always plaited it for sleep. Then her face.
-
-She looked younger than I remembered. All the lines were gone. She looked like someone who had put down something very heavy, at last, and was resting.
-
-I stopped walking.
-
-The servant stopped too, a little ahead of me. She didn't say anything. She waited.
-
-*Let her sleep, Lumi,* said my grandmother. *It'll only hurt you both.*
-
-I stood beside my mother's bier for a long time. I didn't touch her. I didn't speak. I only looked, the way I'd promised Tuoni I would look at Aili: *I won't touch her. I won't speak. I'll only look.* I looked until I had her face by heart again, the way it was now, at peace. Then I made myself walk on.
-
-I didn't cry. I'm still not sure how.
+I put my head down on the table and laughed until I cried.
 
 ---
 
-Aili wasn't on a bier.
+On the second evening, I cut his hair.
 
-The servant led me all the way through that great sleeping room and out through a low door at the far end, and up a narrow stair, and into a place I'd never have imagined in a hundred years of imagining.
+It had grown ragged. I don't think it had ever grown before. In nine hundred years it had stayed exactly the length it was when he was made, frozen like everything else about him. Now it was creeping down past his collar, and there were wet ends of it where the frost melted each night after the pool, and it was driving me mad.
 
-It was full of books.
+"Sit," I said, and pointed at the stool by the stove.
 
-Not books, quite. Scrolls of birch bark, thousands upon thousands of them, rolled tight and stacked on shelves that went up into the dark. There were tables, long and low, with lamps on them that burned with a soft grey flame. And at one of the tables, bent over an unrolled scroll with her chin on her fist and her hair falling over her face, sat my sister.
+"Why?"
 
-She was reading.
+"Because you look like a drowned dog. Sit."
 
-She didn't look up. She never did, when she was reading. Our mother used to say you could set the cottage on fire around Aili with a book in her hand and she'd only complain about the light.
+He sat. I stood behind him with the knife he used for bread and a comb I'd found in the bottom of a chest, made of bone, very old. I pulled the comb through his hair. It was thick and dark and cold to touch, and when I combed it, little flakes of frost fell out and melted on my wrists.
 
-"Aili," I said.
+He held completely still. I could feel how still he was holding, through the comb, through the hair, through my fingers on the back of his neck. Like a deer at the edge of a field.
 
-She looked up.
+"Does this hurt?" I asked.
 
-Her face was grey, the way all the dead faces were. Her lips were pale. But her eyes, when they found me, were exactly her eyes. And they went wide.
+"No."
 
-"Lumi?"
+"Then breathe. You're not breathing."
 
-She got up so fast she knocked her stool over. Then she was across the room, and her arms were around me, and she was cold, she was so cold, cold as the lake. I held on to her anyway. I held on so hard I felt her bones.
+He let out a breath. I felt his shoulders go down, just a little.
 
-"You're alive," she was saying into my shoulder. "You're alive, you're warm, how are you here, how are you warm? Lumi, what did you do? What did you *do*?"
+I cut his hair. I'm not a barber. I've cut my sister's hair for years, and my mother's before that, and Pekka Holma's once on a dare, which he never forgave me for. But I took my time. I cut it to just above his collar, and evened it at the sides, and combed it back from his forehead with my fingers to see how it fell.
 
-"I came to get you."
+He tipped his head back into my hand. Just slightly. As if he couldn't help it.
 
-She went still in my arms.
+I stopped.
 
-Then she pulled back and held me at arm's length and looked at me. Really looked, the way she always had, the way that made me feel like she was reading me off a page.
+Neither of us moved. The fire ticked in the stove. My fingers were in his hair, and his head was resting in my palm, and I could see his face upside down from where I stood: his closed eyes, the dark lashes, the place at the corner of his mouth where the almost-smiles lived.
 
-"You look terrible," she said. "You look so cold. Your lips are blue."
-
-"I'm fine."
-
-"You're not fine, you're never fine, you always say you're fine." Her hands tightened on my arms. "What did you do?"
-
-So I told her. About the river and the boat and the bargain. About the swan, and the year of singing. About last night, the swan rising and spreading her wings, and the light under them. I didn't tell her about Kaamos. Not that part. I didn't know how.
-
-"And when the year's over," I said, "you'll come home. Whole and breathing. He promised. On the river, words are binding."
-
-I waited for her face to change. For the joy. For her to throw her arms round me again.
-
-Her face did change. But not like that.
-
-"Lumi," she said slowly. "I don't want to come home."
-
-The room was very quiet. The grey lamps flickered.
-
-"What?"
-
-"I'm sorry." She let go of my arms. She looked around at the shelves, at the endless rolled scrolls going up into the dark. "Do you know what this place is? It's every story. Every story every dead person has ever told. When they come here, when they sleep, the Lady Tuonetar has them written down, so they're not lost. Every song, every tale, every recipe, every lullaby. Thousands of years of them." Her voice was shaking, but it wasn't with grief. "She lets me read them. She says I can stay and help her keep them. She says I'm good at it."
-
-"Aili—"
-
-"In the village, I was the girl who couldn't cook and read too much," she said. "Here, I'm useful. Here, I *matter.*" She looked at me with our mother's eyes. "I wanted to go to Turku. I wanted to go to the university. You said we'd save for it. We never saved anything, Lumi. We never would have. You'd have kept giving yourself away to every sick child in four villages until there was nothing left, and I'd have kept cooking terrible soup and waiting for you to come home."
-
-I couldn't speak. I couldn't breathe.
-
-"I'm not angry," she said. "I'm not. I love you. But I don't want to go back to that."
-
-I looked at her. My little sister, who I had pulled out of the black water with my own hands and tried to sing back to life on the ice, who I had crossed the river for, who I had been singing myself to death for, night after night after night.
-
-"You drowned," I said. My voice sounded very strange. "You went out on the ice at the one place everyone's told never to go, every winter of our lives. You drowned, Aili. You didn't choose this."
-
-Something changed in her face.
-
-"No," she said quietly. "I didn't."
-
-"Then why did you go out there?"
-
-She looked down at her hands. They were folded together the way our mother's were, down in the sleeping room.
-
-"You'll think I'm mad," she said. "You did, that night."
-
-"I won't. I didn't."
-
-"I heard Mother." She said it very fast, the way she'd always confessed things when she was small. "Calling me. Under the ice. Four nights in a row. You were out at Marja's every night with that boy, and I sat up by the stove waiting for you, and I heard her. Singing. Very low. That old song she used to sing when she was gutting fish, the one she never got the tune right on. Except she got it right." Aili looked up at me. "Every time, she got it right. And on the fourth night, I couldn't bear it anymore. I took the lantern and I went to find her."
-
-*Lumi, it sounds like her.*
-
-She'd told me. She'd sat in the chair by the stove with her hair down and a book she wasn't reading, and told me, and I'd said it was the wind and pulled my hat over my ears and walked out of the door.
-
-The cold came up through the floor of that room. It came up through my boots and into my legs and climbed my spine, step by quiet courteous step, until it reached the hard place under my breastbone and settled there.
-
-"Mother's asleep," I said. "Downstairs. On a bier. She's been asleep for four years. She couldn't have been calling you."
-
-"I know," said Aili. "I know. I saw her, when they brought me through." She was watching my face. "I've been thinking about it ever since. Who it was. Who would want me out there."
-
----
-
-He was waiting where he'd said he would be, at the foot of the hill, among the black birches.
-
-I came down out of the hall and saw him standing there, very tall and very still, with the frost back in his hair and his hands at his sides. He saw me, and his face did something. A crack in the ice. Relief, I'd have said, a day ago. A man who'd been afraid for me, and wasn't anymore.
-
-I walked down the hill towards him. I didn't take his hand.
-
-"Did you see her?" he asked.
+"Lumi," he said, very quietly, without opening his eyes.
 
 "Yes."
 
-"Is she—"
+He didn't say anything else. After a long moment, I took my hand away and stepped back, and he opened his eyes and sat up straight, and we were both very careful not to look at each other for the rest of the evening.
 
-"She's well," I said. "She's reading. She's happy. She doesn't want to come home." I stopped in front of him and looked up into his face, the way I had the night before, in the blue firelight, just before I kissed him. "She heard our mother calling her, Kaamos. Under the ice. For four nights. Singing that old fish-gutting song, and getting the tune right. That's why she went out there."
+But I kept the comb. I put it in my coat pocket, beside the black feather.
 
-I watched his face. I watched it the way I had watched every patient who had ever told me they weren't in pain.
+---
 
-It didn't move. Not on top.
+On the third evening, he asked me about summer.
 
-But I heard it creak.
+We were sitting on the black sand outside the house, waiting for the blue light to deepen enough for the pool. I had my knees drawn up and my coat round me. He sat beside me, not touching, with his long legs stretched out towards the river. He'd been quiet all evening. Quieter than usual, which was saying something.
 
-"Our mother has been asleep on a bier in your father's hall for four years," I said. "So I've been wondering. On the way down the hill. Who in Tuonela can sing in somebody else's voice."
+"What is it like?" he said suddenly. "Summer. In your world."
 
-The black birches stood around us, silent. They never chimed. I had never noticed before how much I hated that.
+I looked at him. "You've never seen it?"
 
-He didn't answer.
+"I've heard it. Through the water." He was looking out at the mist. "It's louder. Everyone's awake all night, and they talk and sing and shout across the lakes, and the fish jump, and there are birds. So many birds. But I've never seen it." He paused. "I don't know what colour it is."
 
-I started counting again.
+So I told him.
+
+I told him about the white nights, when the sun goes down at midnight and comes straight back up again, so that the sky never gets darker than the inside of a shell. I told him about midsummer: the bonfires on every shore, all the way round the lake, so that if you stand on the jetty at midnight you can see them burning on the far side like a necklace of stars. I told him about the birch branches tied to the doorposts for luck, and the girls putting seven kinds of flower under their pillows to dream of the man they'll marry.
+
+"Did you?" he asked.
+
+"Every year. Until I was fourteen."
+
+"What happened when you were fourteen?"
+
+"I dreamed of Pekka Holma," I said, "and it put me off the whole thing."
+
+He made a sound. It was very small, and he tried to stop it, and couldn't. It was a laugh. A real one, short and startled and rusty, as if it had been sitting in him for nine hundred years and had only just found the door.
+
+I stared at him.
+
+"Don't," he said. He'd put his hand over his mouth. His eyes, above it, were bright.
+
+"You laughed."
+
+"I didn't."
+
+"You absolutely laughed. At Pekka Holma." I was grinning so hard my face hurt. "Oh, I'm going to tell him. If I ever get home, I'm going to walk straight up to the forge and tell him the Ferryman of Tuonela laughed at him."
+
+"Please don't."
+
+"Why not?"
+
+"He'll come down the river to fight me," said Kaamos, very seriously, "and I'll have to ferry him back, and he'll be very disappointed."
+
+That was it. I fell over sideways in the sand and laughed until I couldn't breathe, and after a moment, I heard him laughing too, beside me, low and rough and helpless, and the birches chimed over our heads, and the mist moved on the river, and for a little while, in the land of the dead, we were simply two people on a beach being ridiculous.
+
+When I'd stopped, I lay on my back on the sand and looked up at him. He was sitting with his arms round his knees now, watching me, and the laughter was still in his face. It made him look younger. It made him look like someone I could have met at a midsummer bonfire.
+
+"Tell me the rest," he said. "About summer. Please."
+
+So I told him about swimming. About the lake in July, when the top layer goes as warm as bathwater and the bottom stays cold enough to stop your heart, and you dive down through the warm into the cold and come up gasping. About the sauna on the shore, and running straight out of it into the lake, and the steam coming off your skin. About lying on the jetty afterwards in the white midnight with the boards warm under your back and the smell of tar and birch leaves, and the swallows going over, and someone on the far shore playing a kantele, badly.
+
+"That's what I'd want," I said. "If I had one more summer. That. Just one night of it."
+
+He was quiet for a long time.
+
+"I'd like to see it," he said at last. "The lake in summer."
+
+"Maybe you will."
+
+"I don't think so." He was looking at the river. "I'm not made for summer. I think if I stood in the sun I'd melt."
+
+"You'd just get a terrible burn," I said. "That's all. Everyone does, the first time. You go red as a crayfish and peel for a week and everyone laughs at you."
+
+He turned and looked at me.
+
+"I'd like to see you in it," he said. "Summer. Just once. On the jetty, in the white night."
+
+He said it simply, the way he said everything. As if he were telling me the river was cold.
+
+I lay on the sand and looked up at him, and my heart was doing something it hadn't done since I was fourteen and had seven kinds of flower under my pillow. I didn't know what to say. For once in my life, I didn't say anything.
+
+So I reached up, and took his hand, and held it against my chest, over my heart, so he could feel what it was doing.
+
+He didn't move. He didn't take it away.
+
+We stayed like that until the blue light deepened, and it was time to go to the pool.

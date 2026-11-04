@@ -2,174 +2,126 @@
 
 ## Lumi
 
-He told me all of it.
+We found a new shape for things. It was worse than the old one.
 
-He came back down the hill in the deep blue hour and stood in the doorway of his own house as if he needed permission to come in. I was sitting at the table. I didn't give it. He came in anyway, and sat down across from me, which he had never done before, and put his hands flat on the wood, and told me.
+I slept on the bench under the window. He slept nowhere, as far as I could tell. When the blue light deepened, there was tea on the stove and bread on the table, and he was somewhere else: on the beach, at the river, out among the birches. I ate. I wrapped the kantele in its shawl. I went down to the boat. He took me upriver without a word, and I sang until I was white, and on the way home I held my hand out behind me without turning round, and he took the cold.
 
-That his father had made him out of a feather. That he was tied to the swan, and always had been, and always would be. That his father wanted the river to fall so the dead could come home and make the living remember them, and didn't care what happened after. That his father had cut the black birch to kill him, not me. That in three nights, on midwinter, his father would come to the pool himself.
+We didn't speak. Not really. He said "Ready?" and I said "Yes," and that was all.
 
-That his father had offered him a way out.
+I'd thought it would be easier, not speaking. It wasn't. In the village, when I was angry with someone, I could go and be angry somewhere else. I could walk round the bay. I could bang the bread dough on the table. I could stand in the sauna until I couldn't remember what I'd been angry about. Here there was nowhere to go. There was the house, and the beach, and the river, and the pool, and every one of them had him in it.
 
-"One sip from his cup," Kaamos said. "And you'd belong to the river. You'd stay here with me, always. You'd never freeze again." He looked at his hands on the table. "And you'd never sing again. And he'd cut the thread between me and the swan, and when she died, I'd go on."
+And his heart was still beating.
 
-"And you said no."
+I could hear it. That was the worst of all. I'd lie on the bench at night with my back to the room, and the house would be so silent I could hear the frost settling on the beams, and under it, somewhere in the dark, a slow, heavy thud. He'd be standing outside the door, the way he always stood outside the sauna. Keeping watch. And I could hear his heart through the wall.
 
-"Yes."
+It had started beating for the swan, he'd said. Because of the song.
 
-"Why?"
+I lay awake and listened to it and thought about the way it had leapt under my hand when I kissed him. About the way he'd said *yes*, as if it cost him everything. *Because I didn't want you to give me anything else while you didn't know what I'd taken.*
 
-He looked up at me. It was the first time he'd met my eyes in five days.
+I thought: *That isn't what a liar says.*
 
-"Because you'd never sing again," he said.
+Then I thought about my sister's eyes, open under the ice, and stopped thinking anything at all.
 
-I stared at him across the table. The fire ticked in the stove. Somewhere outside, the birches were chiming, very faintly.
+---
 
-"That's the first thing you've ever done," I said slowly, "that was for me. Not for the swan. Not for my village. Not for your river. For me."
+On the fifth evening, Aili came.
 
-He didn't say anything. He didn't have to.
+I didn't hear her. I was sitting at the table with the bread in front of me, not eating it, and when I looked up she was standing in the doorway with the grey-dress servant behind her, and for a moment, in the blue light, she looked so much like our mother that I couldn't breathe.
 
-Then he told me about his mother. About the black birches, and the price.
+"The Lady Tuonetar said I could come," she said. "For an hour. She said you'd need someone."
 
-"You gave up the boat," I said.
+I got up so fast I knocked the chair over. It seemed to be a family habit.
 
-"If the swan lives."
+She was cold when I hugged her. I didn't care.
 
-"You gave up the whole river. Nine hundred years. Everything you are."
+---
 
-"Yes."
+We sat on the bench under the window, side by side, the way we used to sit on the step outside our cottage in summer, with our shoulders touching. She looked around at the nets on the walls, the frost on the beams, the blue-edged fire in the stove.
 
-"For one night of your mother holding a line of trees."
+"So this is where he lives," she said.
 
-"For you to live through midwinter," he said. "Yes."
+I went still.
 
-I got up from the table. I walked to the window and stood there with my back to him, looking out at the chiming forest and the pale dead walking in it, and I put my hand on the cold place under my breastbone. It was very big now. I could feel it every time I breathed.
+"You know," I said.
 
-"I haven't forgiven you," I said.
+"Of course I know." She turned and looked at me. Her eyes in her grey face were very calm. "He told me."
+
+"When?"
+
+"When I woke. In the hall, on the bier." She looked down at her hands. "It's strange, waking there. You're lying in the dark, and you can't remember your name for a while. And then you can, and you can't remember anything else. And then it all comes back at once, like falling through ice." A small, odd smile. "He was there. Sitting on the floor beside me. Waiting."
+
+"Kaamos was?"
+
+"He said he'd been there every day since I came. He said he'd wanted to be the first thing I saw, so that I'd know." She was still looking at her hands. "He told me everything. The voice under the ice. The lantern. The thin place by the point. He told me it was him, and that he'd done it to bring you down the river, and that he'd promised to give me back to you at the end of the year, whole and breathing." She was quiet for a moment. "And then he said he was sorry. And then he asked me what I wanted."
+
+I stared at her.
+
+"Nobody ever asked me that before," said Aili. "Not you. Not Mother. Not anyone in the village. Everybody always told me what I was going to do. Help Lumi with the sick. Learn to cook properly. Marry Pekka Holma's cousin. Nobody ever once asked."
+
+"And what did you tell him?"
+
+"That I didn't know." She looked up. "I didn't. Not then. I only knew I didn't want to wake up on that bier and go straight back to being the girl by the stove. And he said that was all right. He said I could take as long as I liked to know. And then he went and asked his mother if there was anything here for someone who liked to read." She smiled again, very slightly. "That's how I found the library. He found it for me."
+
+"Aili." My voice didn't sound like mine. "He *killed* you."
 
 "I know."
 
-"I don't know if I ever will."
+"He drowned you on purpose. To use you. To use me."
+
+"I know." She reached over and took my hand. Her fingers were cold as river stones, like our grandmother's. "I'm not saying it was right. I'm not saying I forgive him. I don't know if I do. Some days I think I do and some days I'm so angry I go and sit in the dark at the back of the library and pull birch bark into little pieces." She squeezed my hand. "But Lumi. He didn't have to tell me. He didn't have to tell *you*. He could have let it go on forever, and you'd never have known."
+
+I didn't say anything.
+
+"And I've been thinking," she went on, more quietly. "About what I'd have done. If I'd waited three hundred years for something, and I could see the whole world ending if I didn't get it, and the only way was to do something terrible." She looked at me sideways. "What would you have done?"
+
+"Not that."
+
+"No," she said. "You'd have done something else terrible. You'd have sung yourself to death in four villages one sick child at a time, and called it the right thing." Her mouth twisted. "You're doing it now."
+
+"That's not the same."
+
+"Isn't it?" She lifted my hand and turned it over in the blue light, the way old Kerttu had, the night I lost her. She looked at the faint dead blue under my nails, the tightness of the skin across my knuckles. "He's keeping you alive. You know that, don't you? Every night. You'd have frozen to death a week ago without him."
 
 "I know."
 
-"But I'm going to sing on midwinter night. And you're going to keep me alive while I do it." I turned around. "And after that, if we're both still here, we'll see."
+"Do you thank him?"
 
-He looked at me for a long moment. Then he nodded once, the way his mother did, as if we'd agreed the price of fish.
+I didn't answer.
 
-It was the most hopeful thing I'd felt in five days.
-
----
-
-Aili came the next evening, running.
-
-I'd never seen the dead run. They don't, much. They drift, or they walk, slowly, as if they have all the time in the world, which I suppose they do. But my sister came down through the white birches at a dead run, with her grey skirts bunched up in one fist and something clutched against her chest in the other, and her face was alight.
-
-"I found her," she said, as soon as she was through the door. She was out of breath, which I didn't think the dead could be either. "I found Sanni. Lumi, I found her."
-
-She spread it on the table. A scroll of birch bark, very old, rolled so tightly it had to be held down at each corner with a cup. The writing on it was faded brown and so small I could barely read it.
-
-"She dictated it," Aili said. "Every night, after she sang, she went up to the hall and told the Lady's scribes what she'd found. Everything. Every verse. She wanted it kept, in case she didn't finish." Aili's finger traced the lines, quick and sure, the way it always moved over a page. "It's all here. The whole song. Every word of it."
-
-Kaamos had come in behind her. He stood at the end of the table, looking down at the faded brown lines, and his face had gone very still.
-
-"She never told me," he said.
-
-"She told the Lady not to tell you." Aili looked up at him. Her voice was quite steady. "It's in the last part. Read it."
-
-She turned the scroll to the very end. There was a line of writing there, separate from the rest. The hand was different: shakier, as if the scribe had been writing fast, or as if Sanni had dictated it in a hurry.
-
-I bent close and read it aloud.
-
-"*I have found all of it now. I know why it fails. It was never meant for one voice. It is a crossing-song, like the one that opens the river. One must sing it from the warm shore and one from the cold, and the two voices meet in the middle, over the water, and that is where she lives. I have no one to sing the other half. I will sing it alone tomorrow, and I think it will be the end of me. Do not tell the Ferryman. He would try to sing it with me, and he would only make her worse, because he has no warmth to meet me with. He is all cold. He cannot help it. Tell him I was glad of the sauna.*"
-
-Nobody said anything for a long time.
-
-I looked up at Kaamos. He was standing very still at the end of the table, and his face was wet. The frost had melted out of his hair again. I hadn't seen it happen.
-
-"*He has no warmth to meet me with,*" I said quietly.
-
-He looked at me.
-
-"You do now," I said.
+"Lumi," my sister said gently. "He's nine hundred years old and he'd never been warm. You told me that yourself, without telling me, every time you said his name. Then you came, and now he is." She put my hand back in my lap and folded it, the way you fold someone's hands on a bier. "That doesn't fix what he did. Nothing fixes that. But it's not nothing, either."
 
 ---
 
-He said he couldn't sing.
+Before she went, I asked her for something.
 
-"You sang well enough under the ice," I said. "You sang my mother's song better than she ever did. Well enough to drown my sister."
+"The library," I said. "All those stories. Everyone who's ever slept in that hall."
 
-It was cruel. I knew it was cruel while I was saying it. I watched it go into him like a knife, and I didn't take it back. Aili, standing between us at the table, closed her eyes.
+"Yes?"
 
-"Yes," he said, after a moment. "I did."
+"Sanni sang here for a hundred and nine nights. Your Lady keeps everything. Did she keep Sanni?"
 
-"Then you can sing this."
+Aili looked at me for a long moment. Then something lit in her face, the way it always did when she was given something to find. I hadn't seen that look since before our mother died.
 
-So we practised.
+"I'll look," she said.
 
-For two nights, we sat on opposite sides of the stove with Sanni's scroll between us, and I taught him the song. Not the swan's half. His half. The cold half, the half that was meant to be sung from the far shore. It went down where mine went down, into that deep falling place under everything, but it came at it from the other direction, from below, rising. Where my half was a voice calling across the water, his was a voice answering.
+She went away up the beach with the grey-dress servant, into the birches, and I watched her light go small among the trees. Then I turned back to the house.
 
-He was terrible at first. His voice was low and rough and rusty, like a door that hasn't been opened in nine hundred years. He kept stopping. He kept looking at me as if I were going to laugh at him.
+He was standing at the end of the beach, by the water.
 
-I didn't laugh. I made him go on.
+He wasn't looking at me. He was looking up, past the white birches and the black, towards the long dark shape of his father's hall on the hill. And as I watched, the dead girl in grey, who had left with Aili, came back out of the trees alone and walked down to him and curtsied, and said something I couldn't hear.
 
-On the second night, somewhere in the small hours, he stopped stopping.
+He stood very still for a moment. Then he nodded once.
 
-I was singing my half, low and steady, with the kantele in my lap, and he came in under it. I felt it before I heard it. His voice rose up from somewhere deep and dark and met mine in the air between us over the stove, and where they met, something happened.
+He walked up the beach towards the birches. He passed within ten paces of me. He didn't look at me, and I didn't speak to him, and he went on up the slope into the trees, tall and dark against the white trunks, alone.
 
-The fire flared. Not blue. Gold. A bright, warm, ordinary gold, like the fire in my mother's stove, like a candle in a window at the end of a long walk home over the ice.
+Towards the hall. Towards the old man with the mild grey eyes who had cut down a black birch to let the hungry dead out, and who had raised a cup of beer to me and smiled.
 
-And the cold under my breastbone, the cold the size of a fist that never warmed, *moved*.
+*Not everybody,* he'd said. *Not everybody wants the swan to live.*
 
-Only a little. But it moved. It went out of me, a thread of it, across the space between us, into his voice. And something came back the other way. Something warm, that had come into him from my song every night for weeks and had been stored up in him like heat in a stone. It came back across the space between us and into me, and the cold place under my breastbone grew, for the first time in a month, a little smaller.
+I stood on the black sand and watched him go. I put my hand over the cold place under my breastbone. It had grown, these last five nights. It was the size of a fist now.
 
-I stopped singing.
+I was still angry with him. I was so angry I could barely see.
 
-He stopped too. We sat on opposite sides of the stove, staring at each other. The fire was still gold.
+And I was afraid. Not for me.
 
-"Did you feel that?" I whispered.
-
-"Yes."
-
-"It went both ways. Your cold and my warmth. They went both ways." I put my hand on my chest. "Sanni didn't have that. She sang alone, and it took everything she had, because there was nothing coming back. But if there are two of us—"
-
-"It doesn't take everything," he said slowly. "It balances."
-
-I looked at him. He looked at me. The gold firelight was on his face, and his eyes were the colour of the river, and his heart was beating so loudly I could hear it from across the room.
-
-I still hadn't forgiven him. I still didn't know if I ever would.
-
-But I got up from my side of the stove and went round to his, and sat down beside him on the floor, close enough that our shoulders touched.
-
-"Again," I said. "From the beginning."
-
----
-
-Midwinter came on the third night.
-
-You could feel it. The blue light, which never changed, changed. It went dimmer, and darker, until it was almost the real dark of the kaamos at home, the bruise-coloured dark that swallows everything. The birches stopped chiming. The pale dead in the forest went still where they stood, all of them, like candles in a room where someone has opened a door.
-
-And the river went silent.
-
-I hadn't known it made a sound until it stopped. A low, endless murmur under everything, under the chiming and the wind and my own heart. When it stopped, the silence was so huge I put my hands over my ears.
-
-We went down to the boat together. I carried the kantele. He carried his pole. At the water's edge, he stopped and held out his hand to me, the way he had on the very first night, on the ice of Kalmanselkä.
-
-I took it. I stepped down into the boat.
-
-It rocked.
-
-For the first time, it rocked under me. Only a little. But I felt it, and so did he. He looked down at the black water with something like fear.
-
-"It knows," he said. "That I'm leaving it."
-
-"Then let's make it count," I said.
-
-He pushed off. We slid out into the silent river, into the dark.
-
-Behind us, up the slope, where the white birches met the black, a long line of pale grey light was spreading through the trees from left to right, steady and cold. His mother, holding the line.
-
-And beyond it, in the forest, something was howling. A great many somethings.
-
-Ahead of us, up the river, past the bend, where the swan waited in her pool under the circle of faraway stars, a single light was moving. Dim and grey, like dust, like ash, like the colour of plain wool.
-
-It was already there.
+For him.

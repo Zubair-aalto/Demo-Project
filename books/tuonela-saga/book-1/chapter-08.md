@@ -1,143 +1,149 @@
 # Chapter Eight
 
-## Lumi
+## Kaamos
 
-I slept for two days after the attack, and when I woke up, I couldn't feel my toes.
+In the nights that followed, we found a shape for things.
 
-Not the way I hadn't felt my fingers on the ice. This was different. They were there, and they moved when I told them to, and they were pink. But when I pressed them, there was nothing. As if they belonged to somebody else and I was only borrowing them.
+She slept through what passed for day in Tuonela, curled on the bench under the window with her coat over her, because she refused to take the bed. ("It's your bed." "I don't sleep." "Then why do you have a bed?" "It came with the house." "That's the saddest thing I've ever heard.") When the blue light deepened, I woke her with tea and bread, and she complained about both, and ate both. On the days she was strong enough, she came ferrying with me first, and sat in the bow, and watched me ask the dead what they wanted someone to know. I was getting better at it. She said so, which I suspected was a kindness. Then I took her upriver to the pool.
 
-I didn't tell Kaamos. He'd only look at me with that frozen-lake face and draw more cold out of me, and I'd seen what it did to him, even if he pretended I hadn't. Every time he took the frost from my hands, he went quieter afterwards. Stiller. Like someone carrying a weight up a hill and refusing to put it down.
+She sang. Every night, she sang, and every night she found a little more of the shape at the bottom of her voice, the edge of the lost song. And every night the swan lifted her head a little higher. On the fourth night, she held it up for the space of ten breaths. On the sixth, she turned her great dark eye towards the boat and kept it there, watching Lumi, the red coal in it burning steady.
 
-And healing him had cost more than I'd let him see. There was a place under my breastbone now that didn't warm, no matter how long I sat in the sauna. A small, hard place, about the size of a coin. I could feel it when I breathed.
+And every night, I felt it. The warmth that came off that song as it reached her. It didn't stop at the swan. It ran through the water and up the pole and into my hands, and into the rest of me, and every night there was a little less frost in my hair when we came back down the river.
 
-*Every song is paid for,* said Kerttu.
+Lumi noticed. Of course she noticed. She didn't ask again. She only watched me, sometimes, when she thought I wasn't looking, with that healer's face of hers, quick and thorough and without pity, the way she must have watched a hundred patients who said they were fine.
 
-I knew. I'd always known. I just hadn't thought about what I'd do when I ran out of money.
+Every night, she sang until she was half frozen, and every night I drew the cold back out of her on the beach. And every night I broke the oldest law in Tuonela again, and told myself it was necessary, and that it meant nothing.
 
----
+Then I heated the sauna and stood outside the door, and she talked to me through it.
 
-He was gone when I woke properly. There was bread on the table, and tea keeping warm on the stove, and a note in a hand so neat it looked engraved: *Ferrying. Back at dusk. Stay inside.*
+She told me about her village. About the boy with the fever, whose name was Eero, and who would be well by now, unless he wasn't. About Pekka Holma, who'd tried to kiss her behind the sauna when they were fourteen. ("What did you do?" "I told him he smelled like a horse." "Did he?" "He was the blacksmith's son. Everyone smelled like a horse.") About her mother. Not how she'd died. How she'd lived. How she'd sung while she worked, and how she'd been terrible at it, always off the note, and how it hadn't mattered at all.
 
-I read it twice. Then I turned it over and wrote on the back with a bit of charcoal from the stove: *It's always dusk.* And then, because that seemed unkind, *Thank you for the bread.*
+She asked about me, sometimes. I didn't have much to tell. Nine hundred years is a very long time, and most of it had been the river.
 
-I didn't stay inside.
+"What do you do," she asked on the seventh night, "when you're not ferrying?"
 
-I didn't go far. Only to the end of the beach, where the sand gave way to rocks and the birches came down to the water. I sat on a stone there in my coat and watched the river and tried to think.
+"I'm always ferrying."
 
-Someone had let the hungry dead out. I'd heard Kaamos come back up the beach that night, alone, slower than he'd gone. I'd heard him stand in the doorway without coming in for a long time. When I'd asked him in the morning, he'd said only, "The line was broken."
+"Not right now."
 
-"Broken by what?"
+"Right now," I said, "I'm standing outside a sauna in the dark, listening to a woman tell me about a boy who smelled like a horse."
 
-"Not what," he'd said. And then nothing else, no matter how I pushed.
+There was a short silence on the other side of the door. Then she laughed. It was a real laugh, startled out of her, loud in the small dark building, and it came through the planks and into me the way the swan's song did, warm, and I had to put my hand flat against the door to stay where I was.
 
-So: a who. In Tuonela, there weren't many whos who could break something that had held for nine hundred years.
+"You made a joke," she said.
 
-Tuoni, who wanted the swan to live. Who'd raised his black cup to her. Who'd said, *When the swan rises from the water, you may see your sister.*
+"I'm told I don't."
 
-*Not everybody,* Kaamos had said, when I asked if everyone wanted the swan to live.
+"Who tells you that?"
 
-I was turning that over when a voice behind me said, "You shouldn't sit on cold stones, child. You'll take a chill."
+"Everyone," I said. "For nine hundred years."
 
-I didn't scream. I'd like that noted too.
+"Well, they're wrong." I heard her move on the bench. The hiss of water on the stones. "That was a terrible joke. But it was definitely a joke."
 
-The Lady Tuonetar stood among the birches, all in white, her long grey hair loose over her shoulders. The glass leaves chimed around her. She was smiling the same smile she'd smiled at the hall, fine and sharp as frost on a window, and in her arms she was holding something wrapped in an old grey shawl.
+I stood in the cold with my hand on the door of the sauna and my eyes closed, and for one moment, one short moment, I let myself forget what I'd done to bring her here.
 
-"My lady," I said, and stood up too fast, and had to put a hand on the rock.
-
-"Sit, sit." She came down to the stones without seeming to walk at all. "You've been ill. I heard." She settled on the rock beside mine, arranging her white skirts, and looked out at the river. "My son fought very bravely, they tell me."
-
-"He did."
-
-"And you sang him whole again." She turned her head and looked at me. Her eyes were the grey of old ice. "That was a very foolish thing to do."
-
-"He'd have died."
-
-"Perhaps." She didn't seem troubled by the idea. "Perhaps not. It's hard to kill what's already part of the river. But you didn't know that. You didn't stop to ask." Her smile changed, very slightly. "The last singer was like that, too."
-
-My heart did something painful.
-
-"You knew her," I said.
-
-"Oh, yes. She lived in that house you're sleeping in. She sang to the swan for a hundred and nine nights." Tuonetar looked down at the bundle in her lap. "Her name was Sanni. She was from a village by a lake. Rather like yours. She came down to the river because she'd lost someone, and she couldn't bear it." Her voice was quite gentle. "That's the only reason anyone ever comes."
-
-"What happened to her?"
-
-"She sang."
-
-I waited. She didn't say anything else. The leaves chimed. Out on the river, the mist drifted in long, slow banks.
-
-"My lady," I said carefully. "Why are you here?"
-
-"To give you something." She held out the bundle. "And to ask you something. One, and then the other."
-
-I didn't take it. "On the river, words are binding. Your son told me."
-
-"My son is very wise, for a boy of nine hundred." Her smile widened. "Very well. I give you this freely. No price. No bargain." She set the bundle on the stone between us. "Is that better?"
-
-I looked at it. Then, slowly, I unwrapped the shawl.
-
-It was a kantele. A small one, the old kind, with five strings, carved from a single piece of pale birchwood. The top was worn smooth and dark where hands had rested on it, and there were tiny marks scratched into the side, rows and rows of them, like the notches on the beams of Tuoni's hall. I touched the strings, very lightly, and they gave a sound so sweet and so thin that I felt it in my teeth.
-
-"It was hers," said Tuonetar. "She played it every night when she sang. She said the song lived in the strings as much as in her throat." She looked at the river. "When she died, they buried it with her. I had it dug up."
-
-"Why?"
-
-"Because you're failing," she said simply. "And the swan is failing, and my son is failing with her. And because I have been watching this river for a great deal longer than he has, and I'm tired of watching things die."
-
-I stared at her. "He's failing with her? What does that mean?"
-
-She didn't answer. She rose from the rock, smoothing her skirts.
-
-"Now my question," she said. "You may answer or not, as you choose. I won't hold you to it." She looked down at me, and there was nothing gentle in her face now, nothing at all. "When the time comes, and you have to choose between what you love and what's right, which will you choose?"
-
-"I don't know what that means."
-
-"No," she said. "But you will."
-
-She turned and went up into the birches, and her white gown moved among the white trunks until I couldn't tell which was which. Then she was gone.
-
-I sat on the stone with the kantele in my lap until the cold came up through my legs. Then I wrapped it in the grey shawl and carried it back to the house, and sat down on the bench by the window, and put my fingers on the strings.
-
-I didn't play it. Not yet.
-
-But I could feel them humming under my fingertips, very faintly. As if someone had touched them a long time ago and the sound had never quite stopped.
+That was when I heard the birches stop chiming.
 
 ---
 
-He came back at dusk, as he'd said. I heard the boat grind on the sand. I heard his steps up the beach, and then a pause at the door, the way there always was.
+It isn't a sound you notice, the chiming. It's always there, the way your own heartbeat is there. You only hear it when it stops.
 
-Then he came in and saw what was in my lap, and stopped dead.
+I opened my eyes.
 
-"Where did you get that?"
+The white forest was silent. The glass leaves hung still on their branches, every one of them, though I could feel the faint breeze against my face. And the pale lights of the wandering dead, which I'd seen among those trees every night for nine hundred years, were gone. All of them. As if they had fled.
 
-"Your mother gave it to me."
+Then, up the slope, where the white birches met the black, a light I didn't know.
 
-His face did something I'd never seen it do. It went completely blank. Not still. Blank, like a pond when a cloud goes over and you suddenly can't see what's underneath.
+It wasn't grey-white, like the rest of the dead. It was dim and greenish, like rotten wood that glows in the dark, and it was moving fast. Too fast. And behind it came another, and another, and then I couldn't count them anymore, a whole tide of that sick green light pouring down through the silent trees towards the beach.
 
-"What did she ask for it?"
+Towards the warmth.
 
-"Nothing. She gave it freely. I made her say so." I held it up. "It was Sanni's. The last singer. She said the song lived in the strings."
+"Lumi," I said. "Stay inside. Bar the door."
 
-He took a step towards me, and another. He reached out and touched the kantele, just the edge of it, with one finger, and his hand was not quite steady.
+"What is it? What's happening?"
 
-"I know whose it was," he said very quietly. "I carried it to her grave myself."
+"Bar the door."
 
-"Kaamos." I looked up at him. "What does it mean, that you're failing with the swan?"
+I heard the beam drop into place. I didn't wait for anything else.
 
-He took his hand away.
+The hungry dead don't live on this shore. They're the ones who never let go. The ones who died raging, or starving, or so afraid of the dark that they fought the river all the way across and arrived with nothing left but the fighting. My father keeps them beyond the black birches, in the deep forest where no light reaches, and they never cross that line. They can't. The black birches won't let them. They've held for nine hundred years.
 
-"Did she say that?"
+They weren't holding now.
 
-"She did."
+The first of them came out of the trees and onto the sand, and in the green glow of its own light, I could see it plainly. It had been a man, once. It still had a man's shape, more or less. But it moved like something else, low and quick on all fours, and where its face had been there was only a mouth. It smelled the warmth coming from the sauna and threw back its head and howled.
 
-He looked at me for a long time. I counted my breaths. I got to eleven.
+I met it halfway down the beach.
 
-"It means," he said, "that you should eat something. And then we'll go upriver. And you'll try the strings."
+My pole isn't only for the river. It's driftwood, but the drift it came from was the first flood of the first spring in the first world, and there is nothing in Tuonela it can't break. I swung it in a wide arc and took the thing across the chest, and it came apart into green mist and was gone.
 
-"That's not an answer."
+Then the rest of them reached me.
 
-"No," he agreed, and went to the stove, and put the kettle on, and didn't say another word.
+I don't remember much of it clearly. I remember the sick light everywhere, and the howling, and the smell, and the weight of them, pressing in from all sides. I remember the pole in my hands, sweeping and turning, and the bursts of green mist where it struck. I remember that I didn't once let any of them past me, not one, between them and the small dark building at the end of the beach where the smoke still rose from the cracks in the walls.
 
-But it wasn't a lie, either. I didn't count it.
+And I remember the one that got under my guard.
 
-I was starting to understand that with him, the things he wouldn't say were a kind of honesty too.
+It came in low, from the side, while I was turning to meet two others. I felt it before I saw it, a hard cold rake across my ribs, and then a strange looseness, as if something inside me had been unlaced. I struck it down. I struck down the two in front of me. Then I looked down and saw that my coat was open from my arm to my hip, and what was running out of me wasn't blood. It was water. Black water. River water, cold and dark and endless, pouring out of my side onto the sand.
+
+I hadn't known I could bleed.
+
+The last of them came at me, and I broke it, and then there was nothing left on the beach but drifting green mist, settling slowly like ash. The birches began, very faintly, to chime again.
+
+I sat down on the sand. I didn't mean to. My legs simply decided it for me.
+
+I heard the beam on the sauna door lift. Running feet.
+
+"I told you," I said, "to stay inside."
+
+"Shut up." She was on her knees in front of me, in nothing but her shift and her boots, with steam still rising off her skin into the cold. Her hands were already on me, pulling my coat aside. I heard her breath catch. "Oh. Oh, no. What is that? Why is it water?"
+
+"It's what I'm made of." My voice sounded very far away. "It doesn't matter. It'll stop."
+
+"It is not going to stop. Look at it." Her hands were pressed flat against my side, and the black water was running out between her fingers. "Can you die? Can you actually die?"
+
+"I don't know."
+
+"You don't know?"
+
+"No one's ever tried quite this hard before," I said. "Lumi. Go back inside. You'll freeze."
+
+She didn't answer me. She put her mouth close to her own hands, close to the wound, and began to sing.
+
+"No," I said. "No. Stop. You can't. I'm made of cold, it'll take everything you've got, stop—"
+
+She didn't stop.
+
+I felt it go into me. Her warmth. It went in through her hands and into the wound like a fire lit in an empty house, and it hurt, it hurt more than the claws had, and I'd never felt anything so good in nine hundred years. I felt the edges of the wound draw together. I felt the black water slow, and slow, and stop. I felt the cold go out of her and into me in a long, terrible pull, and I couldn't stop it, I couldn't stop her, I didn't have the strength to take her hands away.
+
+And I felt something else go into me with her song.
+
+She was a healer. Healers don't only mend the body. They go inside. I'd heard her talk about it through the sauna door: *You have to know where it hurts. You have to find the place.* She went looking for the place in me. She went in through the wound and down into the cold and the dark, and she found things there.
+
+I felt her find the river.
+
+I felt her find the ice, seen from underneath. A great grey ceiling of it, and above it, small and gold and far away, a lantern.
+
+Her song broke off.
+
+She sat back on her heels. Her hands were trembling. Her lips were blue. In the faint light of the birches, her face had gone as white as frost.
+
+"I saw ice," she whispered. "From underneath. And a light on top of it." She stared at me. "Kaamos. Were you there? The night Aili drowned?"
+
+The wound in my side had closed. There was nothing left of it but a thin silver line. I could have told her everything, then. I think, if she had touched me again, I would have.
+
+She didn't touch me.
+
+"I'm there every time anyone drowns," I said. "I'm the Ferryman."
+
+It was true. It was all true. That was the trouble with it.
+
+She looked at me for a long time. Then she nodded, slowly, and got to her feet, and swayed. I caught her. I drew the cold out of her hands, right there on the beach, with the green mist settling around us, and she let me. She didn't say anything. She didn't look at me while I did it.
+
+When she'd gone into the house, I walked up the beach alone, to the place where the white birches met the black.
+
+The line had held for nine hundred years. Nothing in Tuonela could break it. Nothing, except one.
+
+One of the black birches was down. It lay across the path with its smoked-glass leaves shattered on the ground around it, and its trunk hadn't fallen. It had been cut. Cleanly. With a single stroke, at the height of a tall man's hand.
+
+There was frost on the stump, soft and grey as dust, the colour of plain wool. The colour of an old man's robe, as he sits very still in a black stone chair and waits. I knew it.
+
+My father had been very patient for a very long time.

@@ -68,3 +68,10 @@ First draft complete: 20 chapters, ~37,600 words. Romantasy target is 75–85k. 
 - Ch 4: added the **nets on the walls**, taken from drowned fishermen with their small treasures, kept for 900 years.
 - Ch 5: added the **dead child** Lumi warms on the path (Kaamos had never thought to); added Tuonetar asking how Lumi's mother died ("I wonder who taught them that it was the right thing to do").
 - Knock-on edits: Ch 12 (Lumi remembers Aili told her that last evening); Ch 19 (the oldest net came from the first fisherman he ferried).
+
+**Pass 2: Ch 6–10 + two new chapters (2026-11-04)**
+- NEW chapter (now **Ch 7**, Lumi): *ferry day*. Lumi rides along; the near shore is a wall of grey with hundreds of doors; old woman from the coast; the young man who won't get in ("the good bread is in the cupboard"); Lumi asks "Is there anything you want her to know?"; the man who waited on the jetty 19 years; **Kaamos learns to ask the dead what they want said**.
+- NEW chapter (now **Ch 12**, Lumi): *the three free evenings*. Kaamos eats bread for the first time ("It's *sour*"); Lumi cuts his hair (keeps the bone comb beside the feather); he asks about **summer** (white nights, midsummer bonfires, lake swimming); **his first laugh** (at Pekka Holma); "I'd like to see you in it. Summer."; she holds his hand over her heart.
+- Small additions: Kaamos asks the dog boy what he wants known ("That I fed the dog"); Lumi tries the kantele alone (third string sounds like the swan); grandmother plaits Lumi's hair on the Shore of Waiting; Ch 8 (old 7) notes she came ferrying.
+
+**Renumbering (after pass 2):** old 1–6 = new 1–6 · NEW = 7 · old 7–10 = new 8–11 · NEW = 12 · old 11–20 = new 13–22. The chapter log table above still uses the OLD numbers.

@@ -1,173 +1,133 @@
 # Chapter Ten
 
-## Lumi
+## Kaamos
 
-*Then so do I.*
+I ferried eleven souls that day.
 
-He said it the way he said everything, low and plain, as if he were telling me the river was cold. And then he picked up his pole and took us home, and didn't say anything else for the whole journey, and neither did I.
+An old man from the coast, who had died in his sleep and was mostly annoyed about it. Two brothers from a logging camp, killed under the same falling pine, who held hands in the boat without looking at each other. A woman who had been ill for a long time and stepped into the boat with her face turned up, as if into sunlight. A boy of six who asked if there would be dogs.
 
-I lay awake on the bench under the window long after he'd gone out to stand on the beach, the way he did through the hours I slept. I listened to the birches chime. I put my hand on the hard cold place under my breastbone, the coin-sized place that never warmed anymore, and I thought: *I'm not only singing for Aili now.*
+"Some," I told him.
 
-I'd known that before, I suppose. But I hadn't let myself know it.
+"Is there anything you'd like someone to know?" I asked him, the way Lumi had taught me.
 
----
+He thought about it, very seriously. "That I fed the dog," he said. "Before. So he's not hungry."
 
-"I want to go to the Shore of Waiting," I said, the next evening.
+"I'll make sure," I said, though I didn't know how.
 
-He looked up from the stove. "Why?"
+"Good," he said, and sat very straight in the bow for the rest of the crossing, looking for them.
 
-"Because I've watched it from the boat every night, and there are people there from my world, and I want to talk to them." I was lacing my boots. "You said I could go anywhere on this side of the black birches."
+It is the work. It has always been the work. Every day for nine hundred years, I have stood in the stern of that boat and carried them over, and most of them have not remembered the water, and I have not minded. You don't mind the river. You don't mind the snow for falling. It's simply what it does.
 
-"I said you'd be safe anywhere on this side of the black birches. That was before."
+But that day, for the first time, I minded.
 
-"Before your father cut one down."
+I didn't know why at first. I stood in the stern and pushed the pole down into the dark and watched the boy look for dogs, and I felt it like a stone in my boot. Then the boat touched the far shore, and he jumped out onto the black sand and ran up into the birches, shouting, and I understood.
 
-He went still.
+He had been warm, once. All of them had. And I had never thought about it before. I had never thought about what it was to be warm, because I had never been warm, not for one moment of my long life.
 
-"You never said who it was," I said. "But you never said who it wasn't, either. And there aren't many people here who could break something that's held for nine hundred years, and one of them looked at me over a cup of beer that would have killed me and smiled." I stood up. "I'm not stupid, Kaamos."
+Not until a girl from a lake village put her hands on a wound in my side and sang.
 
-"I never thought you were."
+I stood on the river after he had gone, holding the pole, and I thought about Lumi's hands. The heat that had come off them, so much heat it had hurt. I thought about the way she laughed, startled and loud, in the dark of the sauna. I thought about her holding on to my sleeve among the black birches.
 
-"Then come with me," I said. "If you're worried. Come and stand behind me and look terrifying. You're very good at it."
+*Close enough?*
 
-He looked at me for a long moment. Then he put down the wood he was holding and picked up his coat.
+And I thought about her sister, standing at the edge of the hole in the ice with the lantern in her hand, turning, looking for the voice she thought was her mother's.
 
----
+I went home at dusk. I stood at my own door for a long moment, the way I always did now, trying to arrange my face.
 
-The Shore of Waiting was a long, curving beach downriver from his house, where the birches thinned and the black sand ran wide and flat to the water. The dead stood along it in their hundreds. They didn't talk to each other. They didn't move, much. They simply stood at the edge of the river, looking across the mist at a world they could no longer see, and waited.
-
-"What are they waiting for?" I asked.
-
-"Someone," said Kaamos. "Everyone here is waiting for someone. Someone still living, whom they loved. They stand here until that person crosses. Then they go up into the birches together." He looked out over the silent crowd. "Some of them have been waiting a very long time."
-
-I walked among them. They turned their pale faces towards me as I passed, the way the dead always did, drawn by the warmth. Kaamos walked a step behind me with his hands at his sides, and they looked at him, and they didn't come closer. But they watched.
-
-I didn't know what I was looking for. I knew when I found it.
-
-She was standing near the water, a little apart from the others, a small bent figure in a dark headscarf with her hands folded over her stomach. I knew that headscarf. I knew those hands. I had watched them knead bread and gut fish and tie up my hair in plaits every morning until I was nine.
-
-"Mummo," I said.
-
-My grandmother turned around.
-
-Her face was grey and calm, the way all the dead faces were. But when she saw me, something moved in it, slowly, like a fish rising in dark water.
-
-"Lumi?" she said. "Little Lumi? Oh, no. Oh, no, no. What are you doing here?"
-
-"I'm not dead."
-
-"I can see you're not dead, you're shining like a lamp." She reached out and took my hands, and hers were as cold as river stones, and she squeezed them hard. "You foolish girl. You foolish, foolish girl. You came down the river. Didn't your mother teach you anything?"
-
-"She taught me everything," I said. "That's why I'm here."
-
-She looked past me then, at Kaamos standing a step behind. Her old eyes narrowed.
-
-"And you came with *him*," she said.
-
-"He's helping me."
-
-"Is he." My grandmother had never in her life used a tone like that about anyone she approved of. "The Ferryman. Tuoni's son. Born of frost and the black river, my mother used to say. Cold as the bottom of the lake." She tugged my hands, pulling me close, and lowered her voice. "Listen to me. The river takes, Lumi. It doesn't give. Whatever he's promised you."
-
-"He promised me Aili."
-
-My grandmother's grip tightened. "Aili?"
-
-"She drowned. Two weeks ago. Through the ice by the point." My voice didn't break. I was very proud of it. "I made a bargain. I sing to the swan for a year, and if she lives, Aili goes home."
-
-My grandmother was silent for a long time. Behind me, I heard Kaamos shift, very slightly, on the sand.
-
-"Sanni made that bargain too," my grandmother said at last.
-
-I stared at her.
-
-"Everyone in Tuonela knows about Sanni. You can't stand on this shore for fifteen years and not hear the stories." She looked out at the river. "She sang to the swan for a hundred and nine nights. And on the last night, she found the whole song. All of it, every word. She sang it straight through, and the swan rose up on the water and spread her wings, and the river ran clean for the first time in a thousand years." Her old cold hands held mine very tightly. "And then Sanni froze. Right there, in the boat. The song took the last of her. They say her body sank into the pool, and the ice closed over it, and she's still there now, under the swan. Holding her up."
-
-The birches chimed. The dead stood silent all along the shore.
-
-"It didn't last," my grandmother said. "The song. Sanni gave everything she had and it held for a while, and then the swan began to fail again. Because one song isn't enough, is it, child? You know that. You've always known that. You can sing someone back from the edge, but you can't sing them forever."
-
-I couldn't speak.
-
-My grandmother let go of one of my hands and reached up and touched my cheek. Her fingers were so cold.
-
-"Your mother's here," she said, very softly. "Up in the hall, sleeping. She's forgotten nearly everything. She's at peace." Her thumb moved on my cheek. "Let her sleep, Lumi. Don't go looking. It'll only hurt you both."
-
-"I wasn't going to," I whispered.
-
-"Good girl." She dropped her hand. "Now go home. Go back across the river while you still can. And don't you ever love anything that can't be warm."
-
-She turned away, back to the water, and folded her hands over her stomach, and looked out into the mist, waiting. As if I'd already gone.
+Then I went in, and saw what she had in her lap.
 
 ---
 
-I walked back along the shore without seeing it.
+Sanni's kantele.
 
-Kaamos walked beside me. Not behind me. Beside me. He didn't say anything for a long while, and neither did I, and the black sand squeaked very faintly under our boots, and the birches chimed, and the mist moved on the river.
+I'd made it for her. I had never told anyone that, and I didn't tell Lumi then. Three hundred years ago, I had cut it out of a birch that grew at the edge of the river, the only living tree on this shore, and shaped it with my own hands over the hundred and nine nights she sang, and given it to her on the last of them. She had laughed and said it was a strange gift from a man who had no music in him. Then she'd played it.
 
-"Is it true?" I asked at last. "About Sanni?"
+I had carried it to her grave on the morning after. I had laid it on her breast myself.
+
+And now my mother had dug it up and given it, freely, to the girl I'd brought here with a lie.
+
+I didn't understand what my mother wanted. I had never understood what my mother wanted. But I understood that nothing she did was ever free.
+
+---
+
+At the pool that night, Lumi sat in the bow of the boat with the kantele across her knees and looked at the swan for a long time without singing.
+
+"What if I break it?" she said. "What if it's the only thing left of her, and I break it?"
+
+"You won't break it."
+
+"You don't know that."
+
+"It was made to be played," I said. "Whoever made it would want it played."
+
+She looked at me sharply. I looked at the swan.
+
+Then she bent her head and set her fingers on the strings.
+
+The first notes were clumsy. She didn't know the instrument, and her fingers were stiff, and they slipped. The sound came out thin and wavering, like a voice trying to remember a tune from childhood. But she kept going. She found the shape of it, slowly. She tuned her voice to the strings, and the strings to her voice, and then she began to sing.
+
+I'd heard her sing to the swan every night for nine nights. I knew her voice now better than I knew my own. This was different.
+
+The strings caught her song and held it. They gave it something to stand on. Where before her voice had gone down into the dark on its own, feeling for the edges of the lost song, now it went down with the kantele beneath it like a lantern. Five thin notes, over and over. And her voice went deeper than I had ever heard it go. Deeper than the falling note. Down into a place I didn't know existed, under the river, under everything.
+
+The swan opened her eyes.
+
+Both of them, for the first time in three hundred years. She lifted her head, and kept lifting it, her long black neck straightening, rising, until her head was held high above the water. And then her chest came up out of the pool. Her breast, black and shining, rose clear of the water with a sound like a long breath let out, and the water ran off her feathers in silver threads, and for the first time in my long life, I saw the swan of Tuonela sit up on the river like a living thing.
+
+The warmth hit me like a wave.
+
+I couldn't have stood if I'd tried. I went to my knees in the stern of the boat with the pole across my lap, and it came into me, it came through the water and the wood and my hands, and I felt something in my chest that I had never felt before. A thud. Then another. Slow and heavy and strange, like someone knocking on a door that had been shut for nine hundred years.
+
+My heart. Beating.
+
+Lumi's song broke. The kantele went silent.
+
+The swan sank back slowly into the water, her neck curving down, until only her head was above the surface. But she didn't lie flat again. She stayed there, upright, watching us, with her two red eyes burning in the dark.
+
+Lumi turned around in the bow and stared at me.
+
+"You're on your knees," she said.
 
 "Yes."
 
-"She found the song, and it killed her."
+"Your face." She put the kantele down very carefully and climbed back along the boat towards me, and the boat didn't rock under her. It never did. "Kaamos. Your face is wet."
+
+I put my hand up and touched it. The frost had melted, all of it, out of my hair and my lashes, and it was running down my cheeks.
+
+I hadn't known I could weep. It seemed I could do a great many things I hadn't known.
+
+She knelt in front of me in the bottom of the boat. She put both her hands on my face, and her palms were freezing cold, colder than I had ever felt her, and she wiped the water away with her thumbs.
+
+"What's happening to you?" she whispered.
+
+My heart beat again. I could feel it under her hands, somehow. I could feel it everywhere.
+
+I could have told her then. I think I almost did. She was close enough that I could see the frost forming in her own hair, could see her breath clouding between us, could see the bruise-blue of her lips. She was close enough that if I'd leaned forward, even a little, I could have—
+
+The swan cried out.
+
+Not the cracked, broken cry from before. A long, high, clear note, like a horn blowing across a frozen lake. It rang off the stone walls of the pool and up and up into that circle of faraway sky, and the stars seemed to shiver with it.
+
+Lumi jerked back. She turned to look at the swan. When she turned back to me, the moment was gone, and her face was a healer's face again, quick and thorough and careful.
+
+"She's better," she said. "Much better."
 
 "Yes."
 
-"And it didn't even work."
+"Is that what's happening to you? When she's better, you're better?"
 
-"It worked," he said. "For a while. The swan was stronger for a hundred years after. Then she began to fail again." He was looking straight ahead. "I've wondered every night since then whether it would have been different. If Sanni had been stronger. If I'd done something. If I'd stopped her."
+I looked at her. My heart was still beating. I didn't know how to make it stop, and I didn't want to.
 
-"Did you try?"
+"Yes," I said.
+
+It was the first true thing I had told her in a long time. I watched it go into her, the way her warmth had gone into me, and settle.
+
+"And when she's worse," she said slowly, "you're worse."
 
 "Yes."
 
-"And she wouldn't stop."
+"And if she dies?"
 
-"No."
+The swan watched us from the water with her two red eyes. Somewhere far above, in the faraway sky, a star fell.
 
-I thought about that. I thought about the kantele, and the marks scratched into its side, row after row of them. A hundred and nine nights. I thought about a body under the ice in the pool, under the swan, holding her up.
-
-"Will that happen to me?" I asked.
-
-He stopped walking.
-
-I stopped too, and turned to look at him. The blue light lay along his face, and the frost had come back into his hair since the night before, a little, but not as much as there had been. His eyes were the colour of the river.
-
-"I don't know," he said. "But I won't let it."
-
-"You couldn't stop her."
-
-"I'm not who I was then." He said it very quietly. "And you're not Sanni."
-
-I looked at him for a long time.
-
-"Did you love her?" I asked.
-
-I hadn't meant to. It came out of me the way the crossing song had, without asking permission. I felt my face go hot, which in Tuonela was a remarkable thing for a face to do.
-
-He didn't look away.
-
-"No," he said. "I was her friend. She talked to me through the sauna door. She tried to teach me to make jokes." Something happened at the corner of his mouth. "I was very bad at it."
-
-"You still are."
-
-"So I'm told."
-
-I laughed. I didn't mean to do that either. It came out of me shaky and wet and wrong, and I put my hand over my mouth, and he watched me with that river-coloured stillness, and he didn't say anything at all.
-
-"You didn't lie to me," I said through my fingers. "Not once. All of that, and you didn't lie."
-
-"No."
-
-I dropped my hand. Then I did something I had been not-doing for two weeks. I reached out and took his hand. Not his sleeve. His hand. It was cold, the clean cold of a stone in a stream, and I laced my fingers through his and held on.
-
-He looked down at our hands. He didn't move at all.
-
-"Is this all right?" I asked.
-
-There was a very long silence.
-
-"Yes," said Kaamos.
-
-We walked home like that. All the way down the long black beach, through the chiming birches, past the silent waiting dead. Neither of us said a word.
-
-He didn't let go until we reached the door.
+"Then so do I," I said.
