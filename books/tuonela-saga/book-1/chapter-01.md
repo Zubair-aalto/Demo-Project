@@ -38,6 +38,40 @@ She'd been right about that. She hadn't been able to save herself.
 
 I straightened, wiped my nose on my mitten, and looked across the bay towards home. A lantern burned in our window, a small square of gold in all that blue-black. Aili would be waiting up, pretending she wasn't. She'd be curled in the chair by the stove with a book she'd already read twice, and when I came in she'd pretend to be asleep, and then she'd open one eye and tell me I smelled like other people's sickness and that she'd kept the soup warm, and the soup would be terrible, and I would eat all of it.
 
+She'd been strange that evening, before I left. I remember that now. I didn't think about it then.
+
+I'd been pulling on my boots by the door, and she'd been sitting in that chair with her knees drawn up and the book open on them, not reading it. Just holding it. Her hair was down. She always wore it down at night, a dark mess of it over her shoulders, and she'd been twisting one strand round and round her finger the way she had since she was small.
+
+"Lumi," she'd said. "Do you ever hear things? Under the ice?"
+
+"All the time." I was looking for my other mitten. "It groans. It settles. It's very rude."
+
+"Not that." She was quiet for a moment. "Singing."
+
+I found the mitten under the bench. It was damp. I put it on anyway. "That's the wind. It gets under the snow along the shore and whistles. Mother used to say the lake was practising."
+
+"It doesn't sound like the wind." Aili wound the strand of hair tighter. "It sounds like a person. Low down, a long way off. Last night and the night before. I sat here till you came in and I could hear it the whole time." She looked at me then, and her eyes were very dark in the lamplight. "Lumi, it sounds like her."
+
+I stopped with one arm in my coat.
+
+I should have sat down. I know that now. I should have taken my arm out of my coat and sat down on the floor by her chair, the way I used to when she had nightmares, and taken her hand and asked her what she meant. I should have asked what song.
+
+But Pekka had come across the ice an hour before to say that Marja's boy was worse, and I'd been on my feet since dawn, and I had nothing left over for anything that wasn't a fever.
+
+"It's the wind," I said. "You're tired. You've been sitting in the dark too long with that book. Go to bed."
+
+"I'm not tired."
+
+"Then sit up and be not tired. But keep the stove going, and don't you dare go out." I pulled my hat down over my ears. "I'll be back before midnight. Probably."
+
+She didn't answer. When I looked back from the door, she'd lifted the book again, and her face was hidden behind it.
+
+"Aili."
+
+"Go," she said, from behind the book. "Go and save somebody. You're no use to me like this anyway."
+
+So I went.
+
 Then the lantern moved.
 
 I watched it, not understanding. It swung out of the window, which meant someone had picked it up. It appeared again in the doorway, then went down the steps. Down the path towards the shore. It was bobbing fast, too fast, the way a light moves when the person holding it is running.
@@ -108,11 +142,19 @@ The women came. They washed her and combed her hair and laid her on the bench by
 
 She looked at me for a long time. Her eyes were pale and cloudy, but they missed very little.
 
-"It's in your chest too," she said. It wasn't a question. "The cold. How long?"
+"It's in your chest too," she said, more quietly. It wasn't a question. "The cold. How long?"
 
 I didn't answer. She sighed, and patted my useless hands, and let them go.
 
-"Your mother had it," she said. "At the end. I told her what I'm telling you. Every song is paid for. You can pay with warmth, for a while. Then you pay with the rest." She nodded at the bench where my sister lay. "You can't sing that one back. No one can. Don't you go breaking yourself trying."
+Behind her, by the bench, the women had begun to lament.
+
+It isn't singing, not really. My grandmother called it *itku*, weeping, and that's closer. One woman starts, low, speaking to the dead as if they could hear: *Why did you go out, little bird, why did you go out on the cold water, who will braid your hair now.* And then another takes it up, and then another, until the whole room is full of it, a long wavering river of grief that goes on and on with no tune at all. You're meant to join in. It's how the dead know they were loved.
+
+I opened my mouth, and nothing came. I'd used every scrap of voice I had on the ice.
+
+So I sat with my useless hands in Kerttu's and listened to them weep for my sister, and couldn't weep for her myself.
+
+"Your mother had it," Kerttu said. "At the end. I told her what I'm telling you. Every song is paid for. You can pay with warmth, for a while. Then you pay with the rest." She nodded at the bench where my sister lay. "You can't sing that one back. No one can. Don't you go breaking yourself trying."
 
 She left. The others left. Pekka was the last, hovering in the doorless doorway with snow on his shoulders, his big hands opening and closing.
 
@@ -127,6 +169,12 @@ I sat on the floor by the bench with my back against the stove, which was going 
 She was seventeen. She was stubborn and lazy and kind, and she couldn't cook, and she had read every book in the village twice and every book in the next village once. She'd wanted to go south, to Turku, to the university where they let girls sit in the back of lecture halls if they were quiet. I had told her we'd save for it. I'd told her that for three years. We'd never saved anything.
 
 Why had she gone out on the ice? Why there, of all places, with every child in the village warned?
+
+*It sounds like a person,* she'd said. *Low down, a long way off.*
+
+*It sounds like her.*
+
+And I'd told her it was the wind, and pulled my hat down over my ears, and gone to save somebody else.
 
 I made myself look at her properly, the way I looked at a patient. Her hands, folded around the birch bark. Her face, which was very calm. Her hair, still damp, spread over the bench like dark weed.
 

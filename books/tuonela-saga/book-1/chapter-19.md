@@ -136,6 +136,6 @@ Palm up, in the grey air. The way she'd held it out behind her in the boat for f
 
 The mist closed. They were gone.
 
-I stood on the beach for a long time, shivering. Then I went up to the house that had been mine for nine hundred years, and took down the oldest net from the wall, the one I'd made the first winter, and rolled it under my arm. I banked the stove. I closed the door.
+I stood on the beach for a long time, shivering. Then I went up to the house that had been mine for nine hundred years, and took down the oldest net from the wall, the one I'd taken from the first fisherman I ever ferried, and rolled it under my arm. Someone should keep it. I banked the stove. I closed the door.
 
 And I walked north, into the forest I had never entered, the long way out.

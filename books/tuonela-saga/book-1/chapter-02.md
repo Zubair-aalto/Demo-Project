@@ -16,6 +16,30 @@ It was louder out here. Or perhaps not louder, but closer, the way a voice in th
 
 My hands had stopped hurting. That frightened me more than anything. I had treated frostbite every winter since I was twelve, and I knew what it meant when the pain stopped. I pushed them inside my coat and kept walking.
 
+Somewhere past the third island, I noticed the lights.
+
+They were under the ice. Small and pale, like candles seen through frosted glass, drifting a little way beneath my feet. At first I thought they were fish, the way the whitefish sometimes gleam in the shallows in summer. But fish don't follow you. These did. When I stopped, they stopped. When I walked on, they came with me, sliding along under the ice, two and three and then a dozen of them, gathering.
+
+I knelt down and wiped the snow away with my sleeve.
+
+There was a face under the ice.
+
+It was an old man's face, bearded, with the eyes open and calm. He was looking up at me through the grey-green dark, the way you'd look up at a window from the bottom of a well. I knew him. It was old Matti Holma, Pekka's grandfather, who had gone out to his nets on Kalmanselkä the winter I was eight and never come home. They'd found his sled and his dog and the hole in the ice, and that was all.
+
+He lifted one hand and laid it flat against the underside of the ice, right below mine.
+
+I didn't scream. I don't know why not. I looked at the others, the dozen pale lights drifting below me, and I saw that they were all faces, and that I knew some of them. A woman who'd drowned washing clothes off the jetty the spring I was eleven. Two boys from the next village who'd gone through on their skates. A fisherman whose name I'd never known, with a beard full of ice.
+
+They were drawn to me. I could feel it. The way moths come to a lantern. The warmth of me was shining down through the ice, and they'd been cold for a very long time.
+
+"I'm sorry," I whispered. "I'm sorry. I can't stay."
+
+Matti Holma's hand stayed flat against the ice. His eyes, open and calm, never left mine.
+
+So I did the only thing I could think of. I put my own hand down on the snow above his, and I sang the lullaby our mother used to sing us, the one about the little grey wolf who goes to sleep in the snow and dreams of summer. I sang it low and slow, the way you'd sing to a child with a fever. I don't know if they could hear it. I don't know if it helped.
+
+But when I stood up and walked on, the lights didn't follow me. They stayed where they were, gathered in a pale ring under the place where I'd knelt, and when I looked back from a hundred paces off, they were still there. Glowing very faintly. Like a ring of candles left burning in a window for someone who isn't coming home.
+
 Above me, the sky began to move.
 
 At first it was only a paleness in the north, as if someone very far away had opened a door. Then the paleness lengthened, and brightened, and became a curtain of green light that rippled across the stars from one edge of the world to the other. Revontulet. The fox-fires. My grandmother said they were sparks thrown up by a fox running across the snow at the top of the world, and my mother said that was nonsense, they were the souls of the dead dancing, and then she'd look at my face and laugh and say that was nonsense too.
@@ -139,6 +163,16 @@ I waited.
 "And if she dies?"
 
 "Then it won't matter," he said. "Nothing will."
+
+"Will she remember?" I asked. "Aili. When she comes back. Will she remember being dead?"
+
+He considered that, as if no one had ever asked it before. Perhaps no one had. "Some of it. The dead sleep, at first, and forget. If she's woken, it will come back to her. The way a dream comes back, a little at a time, over a long while."
+
+"Will it hurt her?"
+
+"I don't know." A pause. "I'll ask her, if you like. When she wakes."
+
+It was such a strange thing for him to say, the Ferryman of Tuonela, standing in his boat with frost in his eyelashes, that I didn't know how to answer it. So I didn't.
 
 I thought about Kerttu's papery hands turning mine over. *Every song is paid for.* I thought about the cold walking up my arms, step by courteous step, and the mornings I'd woken already shivering. A year of singing in the land of the dead. I'd be lucky to last a season.
 

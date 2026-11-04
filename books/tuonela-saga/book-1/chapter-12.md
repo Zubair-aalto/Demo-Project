@@ -130,11 +130,15 @@ Something changed in her face.
 
 She looked down at her hands. They were folded together the way our mother's were, down in the sleeping room.
 
-"You'll think I'm mad," she said.
+"You'll think I'm mad," she said. "You did, that night."
 
-"I won't."
+"I won't. I didn't."
 
 "I heard Mother." She said it very fast, the way she'd always confessed things when she was small. "Calling me. Under the ice. Four nights in a row. You were out at Marja's every night with that boy, and I sat up by the stove waiting for you, and I heard her. Singing. Very low. That old song she used to sing when she was gutting fish, the one she never got the tune right on. Except she got it right." Aili looked up at me. "Every time, she got it right. And on the fourth night, I couldn't bear it anymore. I took the lantern and I went to find her."
+
+*Lumi, it sounds like her.*
+
+She'd told me. She'd sat in the chair by the stove with her hair down and a book she wasn't reading, and told me, and I'd said it was the wind and pulled my hat over my ears and walked out of the door.
 
 The cold came up through the floor of that room. It came up through my boots and into my legs and climbed my spine, step by quiet courteous step, until it reached the hard place under my breastbone and settled there.
 

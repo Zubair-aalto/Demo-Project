@@ -10,6 +10,12 @@ I had heard all of it. The river carries sound the way it carries souls. Any voi
 
 Hers had always come through clearer than the rest.
 
+There are a great many voices on the river. People think the dead are silent, and the dead are, mostly. It's the living who are loud. Every mother calling a child in from the snow. Every fisherman cursing a tangled net. Every lover whispering on a jetty in the white summer nights, when the sun never sets and nobody sleeps. It all comes down to me, in time, through the water. I hear the whole north talking in its sleep.
+
+After nine hundred years, you stop listening. It becomes like the murmur of the current, or the chiming of the birches. A sound that's always there, that means nothing.
+
+Then, one winter, there was a girl.
+
 "Is it always this dark?" she was saying now. She sat in the bow with her hands tucked inside her coat and her knees drawn up, and she was looking out into the mist as if she could argue it into showing her something. "I mean, I live in the kaamos. I'm used to dark. But this is different. This is like being inside a closed hand."
 
 "It lightens on the far shore," I said.
@@ -115,6 +121,52 @@ That was the first rule I broke. There are many laws in Tuonela, and the oldest 
 She looked at me for a long moment, flexing her fingers, and I could see her not believing me.
 
 "Of course," she said. "That's all."
+
+---
+
+Further on, the river filled with lights.
+
+They rose up from below as we passed, the way they always do when the boat goes over the deep places: small and pale and drifting, like the seeds of a dandelion caught in still air. Hundreds of them. They came up around the boat and hung in the mist at the level of the gunwales, glowing very softly, and Lumi gasped and sat up straight.
+
+"What are they?"
+
+"The ones who've crossed," I said. "Not their souls. Those are on the far shore. These are what they leave behind in the water. A little light, for each one." I pushed the pole down. "The river keeps them."
+
+She reached out, very slowly, and one of the lights drifted into her open palm and sat there, glowing, like a snowflake that refused to melt.
+
+"Do you know whose this is?"
+
+I looked at it. I knew every one of them. That's the work. "A charcoal burner from the hills above your lake. Two hundred years ago. He fell asleep by his kiln and didn't wake."
+
+She looked at the little light in her hand. Then up at the hundreds of others, drifting round us in the mist.
+
+"You know all of them," she said. "Don't you."
+
+"Yes."
+
+She was quiet for a long time. The light in her palm pulsed gently. When she spoke again, her voice was very small, smaller than I'd ever heard it across the ice.
+
+"My mother crossed. Four winters ago. Did you..." She stopped. "Were you the one who brought her?"
+
+I had known she would ask. I'd known since the moment she stepped into the boat.
+
+"Yes," I said.
+
+"Was she frightened?"
+
+I could have said no. It would have been kinder, perhaps. But she'd caught me in one lie already that night, and she was holding a dead man's light in her bare hand, and I found that I didn't want to give her a third.
+
+"Yes," I said. "She was very frightened. She was cold, the way you're cold, all the way through. She sat where you're sitting and shook. And she asked me to promise her something."
+
+Lumi's hand closed, very gently, around the light. "What?"
+
+"That I would never tell her daughters she was afraid." I looked out at the mist. "I've kept it until now."
+
+For a long moment there was nothing but the sound of the pole in the water.
+
+Then Lumi opened her hand, and the charcoal burner's light drifted up out of it and away into the mist to join the others, and she put her face down on her knees and didn't make a sound.
+
+I didn't speak. I didn't touch her again. There are some things you carry across alone.
 
 ---
 

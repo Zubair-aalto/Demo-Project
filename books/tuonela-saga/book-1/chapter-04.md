@@ -44,6 +44,28 @@ He looked up at me. In the blue light, his eyes were the colour of the river aga
 
 I moved away from the window.
 
+Instead I went and looked at the nets.
+
+Up close, they weren't all the same. Some were coarse and brown, the old kind, knotted from bast fibre. Some were fine and grey, for whitefish. Some had floats of birch bark still tied along the top, and some had stones for sinkers along the bottom, and one, near the door, was so old it had gone almost black and crumbled when I breathed on it. Each one had something tucked into its knots. A carved wooden float. A child's mitten. A twist of red wool. A copper ring.
+
+"Whose are they?" I asked.
+
+He didn't look up from the stove. "Fishermen's."
+
+"From my lake?"
+
+"From every lake." He fed another piece of wood into the fire. "When they drown in their nets, sometimes the net comes down with them. I take it off them before they cross. It seems unkind to let them carry it."
+
+"And you keep them."
+
+"Someone should."
+
+I looked along the wall at the layers and layers of them, grey and brown and black, going up into the frosty dark under the roof beams. Hundreds. Thousands, maybe. Every one with its little treasure tucked into the knots.
+
+I thought of the kitchen in our cottage, and the shelf above the stove where our mother had kept things that had belonged to our grandmother. A cracked cup. A wooden spoon. A pair of scissors so blunt they wouldn't cut butter. Nobody used them. Nobody ever would. But you don't throw away the things that belonged to your dead. You keep them on a shelf, where you can see them.
+
+He'd done that. For nine hundred years. For people who weren't his.
+
 "How long was I asleep?"
 
 "Long enough." He fed the stove another piece of wood. "This is my house. You'll stay here. It's the only place on this shore where you'll be safe."

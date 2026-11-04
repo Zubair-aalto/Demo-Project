@@ -59,3 +59,12 @@ Chapters 1–17 total ~32,200 words (Ch 8–17 average ~1,700). The book is runn
 
 ## Length
 First draft complete: 20 chapters, ~37,600 words. Romantasy target is 75–85k. Revision pass must roughly double the book: deepen scenes already drafted, and add scenes (Lumi's daily life in Tuonela, more ferrying, the Shore of Waiting, a second Aili visit, the five silent days, the midwinter preparations, the long walk north from Kaamos's side).
+
+## Expansion pass log
+**Pass 1: Ch 1–5 (2026-11-04)**: 10,900 → 13,800 words (+2,900). Book total ~40,500.
+- Ch 1: added the evening scene before Lumi leaves, where **Aili says she hears singing under the ice that "sounds like her"** and Lumi dismisses it as the wind (guilt + planted clue); added the women's lament (itku) at the wake; Lumi recalls Aili's words over the body.
+- Ch 2: added the **drowned under the ice** of Kalmanselkä following Lumi's warmth (old Matti Holma, Pekka's grandfather); she sings them the grey-wolf lullaby; added "Will she remember?" and Kaamos's "I'll ask her, if you like" (pays off in Ch 14).
+- Ch 3: added Kaamos hearing the whole north through the river; added the **river of lights** (what the crossed leave behind) and his confession that **Lumi's mother was frightened** and asked him never to tell her daughters.
+- Ch 4: added the **nets on the walls**, taken from drowned fishermen with their small treasures, kept for 900 years.
+- Ch 5: added the **dead child** Lumi warms on the path (Kaamos had never thought to); added Tuonetar asking how Lumi's mother died ("I wonder who taught them that it was the right thing to do").
+- Knock-on edits: Ch 12 (Lumi remembers Aili told her that last evening); Ch 19 (the oldest net came from the first fisherman he ferried).

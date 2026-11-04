@@ -16,6 +16,52 @@ I had no answer to that. I have discovered that I seldom do, with her.
 
 So I walked with her up through the birches as the blue light deepened towards something that was almost evening. The glass leaves chimed over our heads. The dead turned to watch her pass, their pale faces lifting one after another like flowers turning towards a lamp, and I walked close at her side, closer than I needed to, and let them see me there. Most of them looked away. A few didn't.
 
+One of them was a child.
+
+She came out from between the birches when we were halfway up the slope: a small girl, five or six, in a nightdress that came down to her bare feet. She had the faint grey light of the dead about her and a look on her face I'd seen a thousand times and never once thought about. A look of being lost in a crowd, and not knowing how long you've been lost, and not quite remembering what you were looking for.
+
+She walked straight up to Lumi and stopped in front of her and held up her hands.
+
+I moved. The rule is simple: the dead don't touch the living. Not because of what it does to the dead. Because of what it does to the living. Every one of them would drink the warmth out of a living body without meaning to, the way a dry field drinks rain, and not stop until there was nothing left.
+
+But Lumi was already kneeling.
+
+"Hello," she said softly. "Are you cold?"
+
+The child nodded.
+
+"Me too," said Lumi. "It's very cold here, isn't it? Shall we warm our hands?"
+
+And before I could reach her, she took the child's small grey hands between her own and held them.
+
+I saw it go out of her. A little warmth, a small steady thread of it, out of her palms and into the child's. I saw her flinch. I saw the colour go out of her lips, just slightly. And I saw the child's face change.
+
+It's hard to describe. The dead don't smile, mostly. They forget how. But something came into that small face that hadn't been there before. A kind of surprise. As if she'd opened a door into a room she'd thought was empty and found a fire burning.
+
+"There," said Lumi. "Is that better?"
+
+"Yes," said the child. Her voice was a thin whisper, like wind through a crack in a wall. "Mama used to do that."
+
+"Did she? She must have loved you very much."
+
+The child nodded again. She looked down at her hands in Lumi's. Then, very carefully, she took them away, as if she knew. As if, somewhere under all the forgetting, she understood exactly what she'd been given and what it had cost.
+
+She turned and walked back into the birches. The glass leaves chimed around her. She didn't look back.
+
+Lumi knelt on the path a moment longer, looking after her. Then she stood up, brushing the snow off her knees, and found me staring at her.
+
+"What?"
+
+"That was very foolish," I said.
+
+"She was cold."
+
+"They're all cold. Every one of them. If you warm the hands of every dead child in Tuonela, there'll be nothing left of you by morning."
+
+"I know." She tucked her hands back into her sleeves. Her lips were faintly blue. "I didn't warm every one. I warmed that one."
+
+I opened my mouth to tell her all the reasons that was worse. Then I shut it again. Because I had stood on that river for nine hundred years and carried every one of those children across, and not once, in all that time, had it occurred to me to warm anybody's hands.
+
 Where the white birches ended, the black ones began. They stood in a wide, dark ring around the hill, their trunks the colour of charcoal and their leaves like shards of smoked glass, and they did not chime. Lumi slowed as we reached them.
 
 "This is the line," she said. "The one I'm not to cross."
@@ -83,6 +129,26 @@ They put her at the high table, between my mother and me.
 I'd have given a great deal to put her anywhere else. I watched every dish they set in front of her. The household dead brought bread and fish and dark berries, and something in a covered bowl that steamed, and Lumi looked at all of it and ate none of it. She'd listened to me, then. Some of the knot in my chest loosened.
 
 My father spoke to her. He asked about her village, her lake, her work. He asked how long she had been a healer and how many she'd saved. She answered him carefully, and I watched her watching him, and I could see her trying to understand him the way she would understand a patient: the shape of the sickness, the place where it hurt.
+
+My mother spoke to her too, after a while. She leaned in close, all white silk and frost, and asked questions in a low, pleasant voice, the way a cat might ask a bird about the weather.
+
+"Your mother was a healer too, I think?"
+
+"Yes, my lady."
+
+"And her mother before her?"
+
+"And hers. All the way back, my grandmother used to say. As far as anyone remembers."
+
+"How lovely. A line of singers." My mother turned her wine cup slowly on the cloth. She hadn't drunk from it either, I noticed. "And how did your mother die, my dear?"
+
+The question fell into the noise of the hall like a stone into a well. Lumi's hand went still on the table.
+
+"She was cold," she said, after a moment. "At the end. She'd sung too much."
+
+"Ah," said my mother softly. "They do, don't they? The good ones. They always sing too much." She looked at Lumi for a long moment, and there was something in her face I couldn't read at all. Then she looked at me. "I wonder who taught them that it was the right thing to do."
+
+I didn't answer. Lumi glanced between us, quick and sharp, and said nothing. But I saw her file it away, the way she filed away everything, to be taken out later and looked at in a better light.
 
 "And your sister," he said at last. "The reason you came."
 
