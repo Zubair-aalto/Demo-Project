@@ -174,5 +174,5 @@ Swan as the ticking clock; a male main villain.
 ## 8. Open decisions
 
 - [x] **Spice level:** moderate (a few on-page scenes, not graphic) — chosen by author
-- [x] Pen name: **Aava Halla** (proposed by Claude, delegated by author; no existing author found under this name in a web search)
+- [x] Pen name: **Aava Halla**, confirmed by the author on 2026-11-04 after discussing options. The real name stays on the KDP account and copyright page. The bio must stay truthful and must not invent a persona.
 - [ ] Approve voice sample → `voice-sample-v1.md`
