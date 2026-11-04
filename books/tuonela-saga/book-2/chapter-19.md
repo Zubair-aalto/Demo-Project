@@ -34,7 +34,7 @@ I sat on the floor of the sick room with my empty hands in my lap and stared at 
 
 "Kerttu," he said quietly. "She told your mother, once. Through the ice. When you were small and had the same fever. I heard it." He looked at me. "I've heard every remedy every old woman in the north has ever told anyone. Through the water. For nine hundred years. I never thought they'd be any use."
 
-I didn't say anything. I couldn't. But I put my face in my hands, there on the floor of the sick room in Pohjola, and wept without a sound.
+I said nothing. I couldn't. But I put my face in my hands, there on the floor of the sick room in Pohjola, and wept without a sound.
 
 ---
 
@@ -104,7 +104,7 @@ In my voice.
 
 We went home across the lakes in the last week of winter, Kaamos and Aili and I, in one sledge behind two of Louhi's reindeer, with Tähti riding alongside on her shaggy horse and a box of carved song-boards wedged between Aili's knees.
 
-Tähti was coming south. She'd told her mother the night before, and her mother had looked at her for a long time, and then said, "Yes." Just that. Tähti said afterwards it was the first time her mother had ever let her go anywhere.
+Tähti was coming south. She'd told her mother the night before, and her mother had looked at her, and then said, "Yes." Tähti had given the iron key back to her the same night, and the mill went on grinding in its locked room for the Mistress of the North. "I'll still be here when she isn't," Tähti told me in the sledge. "But not yet. She's not done yet." Just that. Tähti said afterwards it was the first time her mother had ever let her go anywhere.
 
 "I want to see Turku," said Tähti. "Aili says there's a university, where they let girls sit at the back of the lecture halls if they're quiet."
 
@@ -116,7 +116,7 @@ Tähti was coming south. She'd told her mother the night before, and her mother 
 
 They argued about it all the way across the black forest. I didn't listen. I sat in the sledge with Louhi's grey shawl round my shoulders and the thumb-sized shard in my fist, humming my own lullaby to me, and watched the iron-grey pines give way to black pines, and the black pines to birches, white and bare and beautiful, the first birches I'd seen since the north.
 
-Kaamos sat beside me. He didn't say anything either.
+Kaamos sat beside me. He said nothing either.
 
 But every so often, he took my hand. And turned it over, palm up. And wrote on it, slowly, one letter at a time, with his finger.
 
@@ -136,7 +136,7 @@ I wrote back on his palm. One word.
 
 *J. E. T. T. Y.*
 
-He went very still. Then he turned and looked at me, and his brown eyes were bright.
+He went still. Then he turned and looked at me, and his brown eyes were bright.
 
 "Yes," he said. "The jetty. In the white night. I remember."
 

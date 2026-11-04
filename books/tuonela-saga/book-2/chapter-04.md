@@ -12,7 +12,7 @@ We went north across the lakes.
 
 That's how you travel in winter, in the north. You don't go round. You go across. The lakes are the roads. The ice is three feet thick in January, and smooth where the wind has swept the snow off it, and the reindeer can run on it all day. We went out across the bay at first light, past the point, past Kalmanselkä, and Lumi turned round in the sledge to look back at her village until it was a grey smudge on the white, and then nothing.
 
-I didn't say anything. I'd done the same thing myself, eighteen days ago, looking back at the shore of Tuonela.
+I said nothing. I'd done the same thing myself, eighteen days ago, looking back at the shore of Tuonela.
 
 ---
 

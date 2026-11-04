@@ -1,6 +1,6 @@
 # Book 2 continuity notes — *The Swan's Lament*
 
-Updated after Chapter 14. Read before drafting each new chapter. The outline is in `plan.md`; Book 1 facts are in `../book-1/continuity.md`.
+Updated after Chapter 21 (first draft complete). Read before drafting each new chapter. The outline is in `plan.md`; Book 1 facts are in `../book-1/continuity.md`.
 
 ## Chapter log
 | Ch | POV | Words | What happens |
@@ -21,6 +21,14 @@ Updated after Chapter 14. Read before drafting each new chapter. The outline is 
 | 13 | Lumi | ~2,500 | Confronts Louhi: "You knew." Louhi: "Yes." Lumi sees a lie **from the other side**. Louhi: she'd have asked him; doesn't know what she'd do if he said no; **won't force him; her word is iron**; warns Routa will work it out. **Lumi: "I forgive you… because I decided." "And I love you."** "Now you have to keep me." Aili and Tähti awake: "About *time*." Routa's lone shard ringing louder |
 | 14 | Kaamos | ~2,300 | **Routa's coup**, 2 h before dawn: Louhi locked in her tower (fire, food, unharmed); Routa takes her 3 shards plus his own = 4; Tähti fights, held by four men; a man with a knife stands loosely near Aili. Routa: "I've never lied to you." Kaamos: **"I'm not deciding alone. I'm telling you… And I'm asking you to come and get me."** Lumi kisses him: "Don't you dare go into that fire before I get there." "I promise." "There's bread… too much salt." Sledge to the forge in the dark |
 
+| 15 | Lumi | ~2,500 | **Oskari** (young guard; Lumi healed his son) given Kaamos's salty bread; drops his knife. Tähti freed. **The mothers of Pohjola** (30) come up the north stair; guards stand aside. Aili reads **the Origin of Iron** and Lumi finds its tune: the tower lock opens. Louhi gives Lumi **her iron key: it opens the Sampo's lid; the Sampo grinds for whoever holds it**. "I'm not going to trade a son." Six sledges north |
+| 16 | Kaamos | ~2,500 | Tied by Routa (not cruel; wants him to walk in willingly). Bellows; four shards fuse in the fire; the forge's heart beats; the feather of red light rises out of his chest. He realises the forge wants **the last cold thing in him**, not him. Sings the cold half alone to resist; not enough; noon; Routa reaches for him; **Lumi's calling song across the ice** |
+| 17 | Lumi | ~3,000 | Louhi turns Routa's men home ("Go home and eat with them"). Kaamos greying, feather rising. Louhi vs Routa ("Let *me* decide"). Lumi understands: **the forge needs the swan's *song***, and she is the only living voice that sang it whole. Hand in the fire (doesn't burn); she **gives every song she has**; the Sampo forms (hand-mill of copper and gold, **many-coloured lid like the northern lights, keyhole**); feather settles back in Kaamos. **Lumi's voice is gone** (only a cracked whisper). Floor cracks; Routa slides; **Kaamos catches his wrist** ("nobody's on your rope"); **Routa lets go** and drowns |
+| 18 | Kaamos | ~2,700 | Kaamos's guilt; Lumi's hand over his mouth: *Don't you dare.* Aili binds Louhi's ribs. Lumi holds the key and the Sampo grinds **barley, salt, a few drops of gold**; the mothers weep. Grinding all the way home. Lumi writes on his palm: **WORTH / IT**. Feast in the hall; Aaro asleep on his bread; Lumi realises what she has lost |
+| 19 | Lumi | ~2,800 | Can't heal the girl **Inkeri**; Kaamos uses Kerttu's remedies (willow bark), heard through the ice for 900 years. Louhi governs; riders take grain everywhere. Lumi gives **the key to Tähti** (Tähti later gives it back to her mother before leaving). **Louhi's grey shawl** for Lumi; village grain every autumn confirmed; **a thumb-sized shard that fell from the mill sings Lumi's lullaby in Lumi's voice**: Lumi wears it on a cord. Home in late winter with Aili and Tähti (going to Turku). Palm-writing: LOVE / HOME / SOON / SUMMER / JETTY |
+| 20 | Kaamos | ~2,600 | Ice goes out 9 May; he sings her pike song for her. **Kerttu teaches him herbs**; Lumi guides his hands ("find the place"); they heal together. Eero's wrist: "You don't need to sing, Lumi. You can just do that." **Aili and Tähti leave for Turku** by boat; Aili to Kaamos: **"I forgive you. I decided."** |
+| 21 | Lumi | ~2,900 | **Midsummer**: his first sunburn (grandmother's birch salve on the shelf all along); bonfires round the lake ("The whole world is gold"); the midnight swim together, he comes up shouting with joy; the jetty; **he gives her a new kantele he made (one feather mark)**; she plays the grey wolf lullaby. The **swan's cry from Kalmanselkä**; mist; **Tuonetar ferrying**: the swan is failing again (Lumi's songs went into the Sampo). **One falling note, the swan's, comes out of Lumi's throat.** "She's calling you home, singer." Teaser: *The Song of Endless Night* |
+
 ## Running threads
 - Shards: **Routa now has all 4** (Ch 14). 3 more far south (black forest). The forge's 'heart' under the anvil is part of the forge itself.
 - **Forgiveness + mutual "I love you" done (Ch 13).**
@@ -29,3 +37,14 @@ Updated after Chapter 14. Read before drafting each new chapter. The outline is 
 - Lumi's healing costs nothing near a shard (it gives warmth).
 - Bargain terms (Ch 3) must be honoured or broken visibly.
 - Aili + Tähti friendship (Turku spin-off seed).
+
+## Threads carried into Book 3 (*The Song of Endless Night*)
+- Lumi is voiceless except for the swan's falling note; the swan is failing again and calling her.
+- Kaamos is mortal; the swan-feather still sits over his heart (cold).
+- Tuonetar ferries the dead; Tuoni counting the sleepers.
+- The Sampo grinds in Pohjola for Louhi (key returned by Tähti). Three shards still lie in the black forest lakes.
+- Aili and Tähti in Turku with the dead's stories and Pohjola's song-boards.
+- Village grain arrives every autumn from Pohjola.
+
+## Length
+First draft ~39,200 words (21 chapters). Shorter than Book 1 (~52,900).

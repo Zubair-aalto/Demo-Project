@@ -134,7 +134,7 @@ The steam rolled between us. Outside, very faintly, I could hear Tähti and Aili
 
 "But I'm closer," I said. "I want you to know that. I'm closer than I was."
 
-He didn't say anything. He reached out across the bench and put his hand on top of mine, where it lay on the fur between us. His palm was hot from the steam. His fingers were steady.
+He said nothing. He reached out across the bench and put his hand on top of mine, where it lay on the fur between us. His palm was hot from the steam. His fingers were steady.
 
 We sat like that until the stones went cold.
 

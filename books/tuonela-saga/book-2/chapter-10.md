@@ -36,7 +36,7 @@ We looked at each other.
 
 ---
 
-We didn't say anything to Routa. Not then.
+We said nothing to Routa. Not then.
 
 We came out of the hut into the grey morning, and the riders were packing the sledges, and Routa was standing by the reindeer with a pipe in his mouth, looking out across the frozen sea towards the north. He turned when he saw us. His eyes went to Lumi, and then to me, and then, very briefly, to the space between us, where my hand was holding hers.
 
@@ -96,7 +96,7 @@ It was the truth. I could hear it. He said it the way he said everything: gently
 
 "I know." She was lying on her side, facing me, in the dark. Her hand was on my chest. "That's the worst kind of person, isn't it? The one who does terrible things and knows exactly why, and is sure they're right." She was quiet for a moment. "I've met one of those before."
 
-I didn't say anything. I didn't have to.
+I said nothing. I didn't have to.
 
 "Kaamos," she said. "I didn't mean you."
 
@@ -104,7 +104,7 @@ I didn't say anything. I didn't have to.
 
 "No." Her hand pressed flat against my heart. "You did a terrible thing, and you knew exactly why, and you were sure you were right. And then you told me. And you told Aili. And you gave up everything you were to make it right." She was looking at me in the dark. "He'll never do that. Not ever. He'll go to his grave sure he was right about every rope he ever cut. That's the difference."
 
-I lay very still under her hand.
+I lay still under her hand.
 
 "Thank you," I said. It came out rough.
 
@@ -114,7 +114,7 @@ I lay very still under her hand.
 
 We came in under the iron key at dusk on the second day, and Louhi was standing in the gateway waiting for us.
 
-She looked at the sledges. She looked at Routa. She looked at me, and Lumi, and at our hands, and at the bruises on Lumi's arms. She didn't say anything. She didn't have to. I could see her counting: one rider missing, no shard, two people who'd gone out separate and come back together.
+She looked at the sledges. She looked at Routa. She looked at me, and Lumi, and at our hands, and at the bruises on Lumi's arms. She said nothing. She didn't have to. I could see her counting: one rider missing, no shard, two people who'd gone out separate and come back together.
 
 "The sea took a man," said Routa. "And the shard is still under the ice. We'll go back for it when the weather turns."
 

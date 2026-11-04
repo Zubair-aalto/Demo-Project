@@ -54,7 +54,7 @@ The first log jumped off the block and hit me in the shin. The second split, but
 
 I was standing there with both hands on the handle, pulling, when Pekka Holma came round the corner of the house.
 
-He stopped. He looked at me, and at the axe, and at the scattered pieces of birch lying in the snow. He looked for a long time.
+He stopped. He looked at me, and at the axe, and at the scattered pieces of birch lying in the snow. He looked.
 
 "You've never done this before," he said.
 
@@ -74,7 +74,7 @@ I tried. The log split clean in two and fell away on either side.
 
 I stood there holding the axe and staring at the two halves in the snow.
 
-"There," said Pekka. "That's all it is." He stood back and folded his arms, and watched me split six more, and corrected my feet twice, and didn't say anything else until the pile was done. Then he said, without looking at me:
+"There," said Pekka. "That's all it is." He stood back and folded his arms, and watched me split six more, and corrected my feet twice, and said nothing else until the pile was done. Then he said, without looking at me:
 
 "Is it true what she says? That you laughed at me?"
 
@@ -116,7 +116,7 @@ I saw her from the woodpile: a small dark figure on the white bay, walking quick
 
 "He showed me where to stand."
 
-She looked at me for a long moment, and something happened at the corner of her mouth. Then it went away, and she walked past me into the house, and I followed her.
+She looked at me for a moment, and something happened at the corner of her mouth. Then it went away, and she walked past me into the house, and I followed her.
 
 She sat down at the table across from her sister. She took off her mittens and laid them on the wood. Her fingers were pink and steady. No frost. No blue under the nails. I'd noticed it the moment I saw her on the shore yesterday: the cold was gone out of her, all of it, the great hard place under her breastbone that had grown all through the winter in Tuonela. It had gone into me, on the water, in the gold light. I'd felt it go.
 

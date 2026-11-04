@@ -20,7 +20,7 @@ I sang until my voice was raw. Kaamos brought me water and honey, and sat on the
 
 He thought about it. "I carried a great many children across the river," he said. "They all wanted to be held. It's the one thing they always wanted." He looked down at the girl asleep in his lap. "I never thought about it. I just held them."
 
-I didn't say anything. I couldn't.
+I said nothing. I couldn't.
 
 ---
 
@@ -110,6 +110,6 @@ I didn't answer. I looked at Kaamos, standing two steps below me in the dark wit
 
 "You wait," I said. "And you watch. And you give them a reason to."
 
-He didn't say anything. But I saw something move in his face, quick and sharp, like a fish rising in dark water, and then go still again.
+He said nothing. But I saw something move in his face, quick and sharp, like a fish rising in dark water, and then go still again.
 
 Aili looked between us. Then she sighed, the long-suffering sigh she'd been sighing at me since she was four, and went on down the stairs alone.

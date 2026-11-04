@@ -30,7 +30,7 @@ On the other bed, Tähti was sitting up in the furs with her long knife already 
 
 The door of our room opened before any of us could move.
 
-Routa stood in it, filling it, with a lamp in one hand and his long knife in the other. Behind him on the stair there were men. Six. Eight. More below. Their grey cloaks, their iron keys. Their faces in the lamplight were very still and very tired.
+Routa stood in it, filling it, with a lamp in one hand and his long knife in the other. Behind him on the stair there were men. Six. Eight. More below. Their grey cloaks, their iron keys. Their faces in the lamplight were still and very tired.
 
 "Good," said Routa. "You're awake."
 

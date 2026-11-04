@@ -4,7 +4,7 @@
 
 We found the Mistress of the North in the song-archive, sitting on the cold stone floor among the carved boards, alone in the dark.
 
-Tähti had looked everywhere else first. Her mother's bare little room at the top of the stair. The kitchens. The walls. The stables, where the reindeer stood steaming in their stalls. Nobody had seen her since the afternoon, when the sledges came in under the iron key. Then Aili, who had been quiet for a long time, said, "The archive," and we went down the narrow steps cut into the rock, the four of us with one lamp, and there she was.
+Tähti had looked everywhere else first. Her mother's bare little room at the top of the stair. The kitchens. The walls. The stables, where the reindeer stood steaming in their stalls. Nobody had seen her since the afternoon, when the sledges came in under the iron key. Then Aili, who had been quiet, said, "The archive," and we went down the narrow steps cut into the rock, the four of us with one lamp, and there she was.
 
 She had a board in her lap. Not the forging song. A different one, small and very old, the marks on it worn almost smooth. She was running her thumb along them, over and over, the way you'd stroke the hair of someone sleeping.
 
@@ -22,7 +22,7 @@ She didn't look up when we came in.
 
 "Go to bed. Take the other girl with you. I want to talk to the singer."
 
-Tähti looked at her mother for a long moment. Then she took Aili's hand and pulled her towards the steps. Aili went, looking back at me over her shoulder.
+Tähti looked at her mother for a moment. Then she took Aili's hand and pulled her towards the steps. Aili went, looking back at me over her shoulder.
 
 Kaamos didn't move.
 
@@ -60,7 +60,7 @@ I waited.
 
 "You know the song," said Louhi. "Your sister told you. The smith came north to forge the Sampo, and I promised him my daughter if he could." She looked down at the board. "She was seventeen. Like your sister. She had my eyes, and her father's laugh, and she hated sewing, and she could ride a horse faster than any man in my hall. And I promised her to a smith from the south, whom she'd never met, in exchange for a mill."
 
-The lamp hissed. By the door, Kaamos stood very still.
+The lamp hissed. By the door, Kaamos stood still.
 
 "She went," said Louhi. "I made her go. I put her in the sledge myself, in her wedding furs, and she looked at me the whole time, and she didn't say a word. And then she went south with him, and I never saw her again." She ran her thumb over the worn marks. "I heard she died young. I don't know how. I never asked."
 
@@ -132,7 +132,7 @@ She stopped.
 
 "What's under the anvil?" Kaamos asked quietly.
 
-The Mistress of the North looked at him for a long time. In the last of the light, her pale eyes were very bright.
+The Mistress of the North looked at him. In the last of the light, her pale eyes were very bright.
 
 "I don't know," she said. "But it's been ringing since midwinter. And I'm afraid of it."
 

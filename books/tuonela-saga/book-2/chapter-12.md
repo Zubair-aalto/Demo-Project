@@ -154,7 +154,7 @@ I looked at her.
 
 She closed her eyes.
 
-When she opened them again, the thing moving behind her face had gone very still. And very bright.
+When she opened them again, the thing moving behind her face had gone still. And very bright.
 
 "Get in the sledge," she said. "All of you. We're going back."
 

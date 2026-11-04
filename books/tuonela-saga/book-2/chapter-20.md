@@ -64,7 +64,7 @@ But one morning in early June, I set Eero's broken wrist, after he fell out of t
 
 And Eero looked at her, with his serious eyes, and said, "You don't need to sing, Lumi. You can just do that."
 
-She went very still.
+She went still.
 
 Then she laughed. Silently. All the way down. With her hand pressed over her mouth and her eyes streaming, kneeling on the floor of Marja's house beside the boy whose fever she'd broken on the night the lantern went out.
 
@@ -76,7 +76,7 @@ They went by boat, down the long chain of lakes to the south, with a box of song
 
 The whole village came down to the jetty to see them off.
 
-Aili hugged me so hard my ribs creaked. She didn't say anything. She didn't need to. She stood back, holding my arms, and looked at me, reading me off a page the way she always had. Then she looked at Kaamos.
+Aili hugged her sister so hard I heard Lumi's ribs creak. She didn't say anything. She didn't need to. She stood back, holding Lumi's arms, and looked at her, reading her off a page the way she always had. Then she looked at me.
 
 "Keep her warm," she said.
 
@@ -88,13 +88,13 @@ Aili hugged me so hard my ribs creaked. She didn't say anything. She didn't need
 
 "And make her eat. She forgets."
 
-"I know," said Kaamos. "I'll make bread. With too much salt."
+"I know," I said. "I'll make bread. With too much salt."
 
-Aili laughed. Then she hugged him too, quickly and hard, and he stood there with my sister's arms round his neck and his face doing something I'd never seen it do before, and didn't know what to do with his hands.
+Aili laughed. Then she hugged me too, quickly and hard, and I stood there with her arms round my neck, the girl I had sung out onto the ice by the point, and I didn't know what to do with my hands.
 
-"I forgive you," Aili said into his shoulder. Very quietly. So only he and I could hear. "I decided. On the ice, when she pulled you out. I just hadn't told you."
+"I forgive you," Aili said into my shoulder. Very quietly. So only Lumi and I could hear. "I decided. On the ice, when she pulled you out. I just hadn't told you."
 
-He didn't say anything. He couldn't. He put his arms round her, very carefully, as if she might break, and held on.
+I couldn't say anything. I put my arms round her, very carefully, as if she might break, and held on.
 
 Then Tähti whistled from the boat, sharp and impatient, and Aili let go, and climbed down into it, and Matti the fisherman pushed off from the jetty. The boat went out across the bay with the two of them sitting in the bow, already arguing about something, their voices carrying back across the water. Tähti's sharp. Aili's exasperated. Arguing about the duck.
 

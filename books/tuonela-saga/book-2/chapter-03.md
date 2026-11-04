@@ -108,7 +108,7 @@ She listened to all of it without interrupting. When I'd finished, she was quiet
 
 "Yourself." She tilted her head. "You've bargained for your village, your sister, him. You haven't asked for anything for yourself at all."
 
-I didn't answer. Across the table, I felt Kaamos go very still.
+I didn't answer. Across the table, I felt Kaamos go still.
 
 "Interesting," said the Mistress of the North. Then she set down her cup and held out her hand across my mother's table. Her fingers were long and lean and warm. "I, Louhi of Pohjola, accept."
 
@@ -124,7 +124,7 @@ Nothing happened. No cold flared on my wrist. No mark. I looked down, half expec
 
 The riders left that afternoon, the way I'd asked. All of them except a handful who would ride with the sledges in the morning. I stood on the shore and watched them go up the path to the ridge in a long grey line against the last of the light, and I counted them. Twenty went up. None stayed in the village.
 
-Routa went last. At the top of the ridge, he turned his horse and looked back down at the bay, at the cottages, at me. He sat there for a long moment, very still, a dark shape against the gold.
+Routa went last. At the top of the ridge, he turned his horse and looked back down at the bay, at the cottages, at me. He sat there for a long moment, still, a dark shape against the gold.
 
 Then he turned and rode over the ridge and was gone.
 
@@ -168,7 +168,7 @@ I stared at him.
 
 "It was very bad," he said. "I was very grateful for it. I thought you should know."
 
-I put my face in my hands, and laughed until I had to bite my sleeve to keep from waking Aili, and he lay there beside me in the firelight and watched me, and didn't say anything at all.
+I put my face in my hands, and laughed until I had to bite my sleeve to keep from waking Aili, and he lay there beside me in the firelight and watched me, and said nothing at all.
 
 When I'd stopped, I lay down on the floor beside him, on top of the blankets, not touching. Close enough that I could feel the warmth of him through the wool.
 

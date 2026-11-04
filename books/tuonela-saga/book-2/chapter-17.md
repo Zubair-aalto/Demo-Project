@@ -72,7 +72,7 @@ She came past me into the forge and stopped, and looked at Routa across the burn
 
 "Let *me* decide," said Louhi. "That was all I ever asked. To decide. Not you. Not the song. Not the forge. Me." Her voice cracked. "I traded my daughter once because I let a song decide for me. I won't trade a son."
 
-Routa looked at her for a long moment. Then he looked down at the long knife in his belt. Then back at her.
+Routa looked at her for a moment. Then he looked down at the long knife in his belt. Then back at her.
 
 And I stopped watching them, because I'd seen what I needed to see.
 
@@ -104,7 +104,7 @@ It was in me.
 
 I walked across the forge to the edge of the pit.
 
-Nobody stopped me. Louhi and Routa were standing very still on the other side of the fire, looking at each other. Aili was in the doorway with Tähti, saying my name. I didn't look at any of them. I knelt down on the hot black stone beside Kaamos, where he knelt with the red feather rising out of his chest, and I put my hand on his heart.
+Nobody stopped me. Louhi and Routa were standing still on the other side of the fire, looking at each other. Aili was in the doorway with Tähti, saying my name. I didn't look at any of them. I knelt down on the hot black stone beside Kaamos, where he knelt with the red feather rising out of his chest, and I put my hand on his heart.
 
 He opened his eyes. They were grey now, almost. The brown going out of them like colour out of a winter sky.
 

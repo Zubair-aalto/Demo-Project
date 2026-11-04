@@ -56,7 +56,7 @@ I was sitting by the fire, feeding it birch, when I felt him looking at me. I tu
 
 "No," I agreed. "It's not."
 
-He didn't say anything. I fed another stick into the fire.
+He said nothing. I fed another stick into the fire.
 
 "When I was pulling Aili out," I said, after a while, "that night, by the point. I had my arms in the water up to the shoulders, like that. And I couldn't feel anything at all, and then I felt her shawl. The green one. And I pulled, and it came up empty." I watched the fire. "And then I put my arms back in and sang, and I felt her hair, and I pulled her out by it. And she was already gone. Her eyes were open. There was ice in her eyelashes."
 
@@ -158,7 +158,7 @@ His hand didn't stop moving.
 
 He didn't answer. But his arms tightened round me in the dark. And after a while, his breathing went slow and even, and he slept.
 
-I lay awake for a long time, listening to his heart.
+I lay awake, listening to his heart.
 
 Then, just before I fell asleep myself, I heard something else. Very faint. Through the turf walls of the hut, through the snow, from somewhere outside, where Routa's riders had made their camp in the lee of the sledges.
 

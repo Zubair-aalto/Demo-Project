@@ -10,7 +10,7 @@ But the Holma dog was barking, and the sun had just come back for the first time
 
 They came down to the shore instead.
 
-Old Kerttu first, in her best headscarf, stumping through the snow with her stick. Then Marja, with Eero hanging on her skirts. Then the Holma brothers, and their wives, and their children, and Matti the fisherman with his net-needle still in his hand, and a dozen others. They didn't say anything. They just came and stood, in a loose ragged line between the path and the shore, between the riders and us.
+Old Kerttu first, in her best headscarf, stumping through the snow with her stick. Then Marja, with Eero hanging on her skirts. Then the Holma brothers, and their wives, and their children, and Matti the fisherman with his net-needle still in his hand, and a dozen others. They said nothing. They just came and stood, in a loose ragged line between the path and the shore, between the riders and us.
 
 And Pekka Holma came last, out of the forge, still in his leather apron, with a hammer in his fist.
 

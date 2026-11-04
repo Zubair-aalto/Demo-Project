@@ -16,7 +16,7 @@ The sky to the north had gone the colour of slate. Not cloud. Something lower th
 
 "Snow," said one of the riders. "Snow and wind. Mother of the north."
 
-Routa looked at it for a long moment from his sledge. Then he looked at me.
+Routa looked at it for a moment from his sledge. Then he looked at me.
 
 "How far?" he said.
 

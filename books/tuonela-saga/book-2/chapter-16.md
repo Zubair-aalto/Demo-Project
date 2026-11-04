@@ -26,7 +26,7 @@ They worked the bellows in shifts. Six men, two at a time, pumping the great lea
 
 Routa put the shards in the fire one at a time.
 
-He did it with the old tongs, the ones that had rusted into a single lump. When he picked them up out of the ash, they weren't rusted anymore. They came apart in his hand, black and clean, as if they'd been forged yesterday. He looked at them for a long moment, very still. Then he used them to lift each shard out of its box and lay it in the heart of the fire.
+He did it with the old tongs, the ones that had rusted into a single lump. When he picked them up out of the ash, they weren't rusted anymore. They came apart in his hand, black and clean, as if they'd been forged yesterday. He looked at them for a moment, still. Then he used them to lift each shard out of its box and lay it in the heart of the fire.
 
 The first one, the size of my palm, from the lake on the way north.
 
@@ -92,7 +92,7 @@ It was the last cold thing in me.
 
 And I understood something, sitting there against the wall of the forge with my eyes shut, that I don't think I could have understood any other way.
 
-The forge wanted the feather. Not me. It had never wanted me. It wanted the cold thing in my chest that my father had dipped in the river nine hundred winters ago, the thing that had made me the Ferryman. The warm thing round it, the heart that had started beating on the river the night the swan first sat up, the blood, the hunger, the fever, the bread with too much salt, the hands that had learned to split wood, the body that had lain all night with Lumi asleep on its chest in a herder's hut on the edge of the ice—none of that was any use to it at all.
+The forge wanted the feather. Not me. It had never wanted me. It wanted the cold thing in my chest that my father had dipped in the river nine hundred winters ago, the thing that had made me the Ferryman. The warm thing round it, the heart that had started beating on the river the night the swan first sat up, the blood, the hunger, the fever, the bread with too much salt, the hands that had learned to split wood, the body that had lain all night with Lumi asleep on its chest in a herder's hut on the edge of the ice: none of that was any use to it at all.
 
 It wanted to pull the cold out of me.
 

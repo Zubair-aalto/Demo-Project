@@ -18,7 +18,7 @@ I don't know if that's true. I'll never know. But it's what I tell myself, when 
 
 ---
 
-Lumi didn't let go of me for a long time.
+Lumi didn't let go of me.
 
 She knelt beside me on the tilting stone with the mill in her arms and her forehead pressed against my shoulder, and she shook. Not from cold. There was no cold in the forge anymore. The fire had spilled when the floor cracked, and most of it had gone hissing into the sea, but what was left still burned gold in the ruined pit, and the heat of it lay over everything.
 
@@ -110,7 +110,7 @@ We went home across the ice at dusk, seven sledges in a line, and the mill sang 
 
 It didn't stop grinding. Lumi had tried to stop it, halfway across, and couldn't work out how. It ground and ground, slowly, steadily, into the sacks the mothers held under its spout, and the sacks filled, and were tied off, and new ones held out, until the sledges behind us were heavy with grain. It ground while the sun went down in the south. It ground under the stars. It ground under the northern lights, which came up over the frozen sea in long green curtains and lay their light across the ice, and Lumi looked up at them with the mill in her lap and her face wet, and didn't make a sound.
 
-I sat beside her with my arm round her shoulders. I didn't say anything either.
+I sat beside her with my arm round her shoulders. I said nothing either.
 
 I'd learned something on the ice, on the walk north, and in the forge, and on the floor of the herder's hut. Some things you don't need to say. Some things you just carry, together, side by side, until you've carried them far enough to put them down.
 
@@ -140,9 +140,9 @@ Not porridge. Not dried fish. Bread. Real bread, made with the Sampo's barley, b
 
 Aaro, the boy from the gate, ate four pieces and fell asleep at the table with his face on the fifth.
 
-Oskari sat with his son in his lap, and his wife beside him, and didn't eat at all for a long time. He just watched his boy eat.
+Oskari sat with his son in his lap, and his wife beside him, and didn't eat at all. He just watched his boy eat.
 
-And in the high seat at the head of the hall, where Routa had stood to tell them about the south, Louhi sat with her ribs bound and her daughter beside her, and didn't make a speech. She didn't say anything at all. She sat there, very straight, and watched her people eat, and every so often she closed her eyes.
+And in the high seat at the head of the hall, where Routa had stood to tell them about the south, Louhi sat with her ribs bound and her daughter beside her, and didn't make a speech. She said nothing at all. She sat there, very straight, and watched her people eat, and every so often she closed her eyes.
 
 Lumi sat beside me on the bench at the back of the hall. She had a piece of bread in her hands. She hadn't eaten it.
 

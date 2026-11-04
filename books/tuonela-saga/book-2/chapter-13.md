@@ -4,7 +4,7 @@
 
 We came in under the iron key an hour after dark, and I went straight up the long winding stair without taking off my furs.
 
-Kaamos came with me. I didn't ask him to. He just came, a step behind me, the way he'd walked behind me on the Shore of Waiting, and when I stopped outside the door at the top of the stair to catch my breath, he stopped too, and didn't say anything.
+Kaamos came with me. I didn't ask him to. He just came, a step behind me, the way he'd walked behind me on the Shore of Waiting, and when I stopped outside the door at the top of the stair to catch my breath, he stopped too, and said nothing.
 
 I opened the door without knocking.
 
@@ -78,7 +78,7 @@ She stood. She went to the window and looked out at the dark, at the fires round
 
 ---
 
-We went back down the stair to our room, and I didn't say anything all the way.
+We went back down the stair to our room, and I said nothing all the way.
 
 Aili and Tähti were asleep, curled together on one of the beds under a heap of furs like two puppies. I didn't wake them. I went to the window and stood there, looking out at the dark.
 

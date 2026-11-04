@@ -42,7 +42,7 @@ Aili sat on the edge of one of the beds and looked at the food.
 
 "I've read about this," she said. "In the Lady's library. The famine winters. There are songs." She picked up a piece of the black bread and turned it over in her fingers. "There's a whole cycle of them, from the north. Hundreds. All about the same thing. Children going to sleep in the snow and not waking up."
 
-I didn't say anything.
+I said nothing.
 
 "I always thought they were exaggerating," said Aili. "That's what songs do." She put the bread down. "They weren't."
 
@@ -96,9 +96,9 @@ That did change her face. Just slightly. A sharpening, round the eyes.
 
 "By my father. From a feather." I looked at my hands. "The first feather that fell from the swan of Tuonela, nine hundred winters ago. He dipped it in the river and breathed on it, and there I was. A ferryman. Something to tend her. Tied to her, so that if she died, I'd die with her." I looked up. "She cut the thread at midwinter. When Lumi sang her well. I'm not tied to her anymore."
 
-Louhi had gone very still.
+Louhi had gone still.
 
-She didn't move for a long time. She sat by the window with her hands folded in her lap, and her eyes on my face, and I had the strangest feeling that she was looking past me. At something a very long way back. Something she'd seen once and had never stopped seeing.
+She didn't move. She sat by the window with her hands folded in her lap, and her eyes on my face, and I had the strangest feeling that she was looking past me. At something a very long way back. Something she'd seen once and had never stopped seeing.
 
 "A swan's feather," she said at last. Very softly. "The tip of a swan's feather."
 
@@ -162,4 +162,4 @@ After a while, she leaned her head against my shoulder.
 
 She didn't say anything. Neither did I.
 
-But I sat there very still, for the rest of the night, so as not to wake either of them.
+But I sat there still, for the rest of the night, so as not to wake either of them.
