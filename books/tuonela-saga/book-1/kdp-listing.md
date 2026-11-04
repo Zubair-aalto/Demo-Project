@@ -57,12 +57,14 @@ Readers search by trope. Mix trope phrases with setting phrases. Don't repeat wo
 **Limit:** these are informed by trope and competitor research, **not** checked against live Amazon search suggestions (Amazon blocks automated access). Spend 5 minutes typing the start of each into Amazon's Kindle search bar and swap any phrase that brings up no autocomplete suggestion. The skill's listing check treats them as content fit, not verified search demand.
 
 ## Categories (KDP lets you pick up to 3)
-In the KDP category picker, choose the closest matches to:
-1. **Romance › Fantasy** (main home: where Kindle Unlimited romantasy readers browse)
-2. **Fantasy › Romantic** (sometimes listed as Romantic Fantasy)
-3. **Fantasy › Myths & Legends** (pick Norse/Nordic if offered; that is where *North Is the Night* ranks)
+Updated 2026-11-04 from the author's live KDP picker (marketplace Amazon.com):
+1. **Science Fiction & Fantasy › Fantasy › Romantic** (confirmed in picker)
+2. **Romance › Fantasy** (to confirm: switch Category to *Romance* and look for *Fantasy*)
+3. **Science Fiction & Fantasy › Fantasy › Dark Fantasy** (confirmed in picker)
 
-Romance comes first on purpose: the competitor sat only in myth and folklore categories and sold modestly despite a big author platform.
+Fallbacks: *Fantasy › Fairy Tales* (retellings), *Fantasy › Epic*. Avoid *Fantasy › Indigenous*: the book uses Finnic folklore, not an Indigenous people's culture. The picker's Fantasy list has no *Myths & Legends* entry.
+
+Keep at least one Romance category: the competitor sat only in myth and folklore categories and sold modestly despite a big author platform.
 
 ## Pricing and programme
 | Setting | Value |
