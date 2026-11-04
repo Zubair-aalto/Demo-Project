@@ -35,6 +35,13 @@ villain, rescue of a loved one). → Plan revised (see series-plan.md).
 | Hard to track unfamiliar names (audiobook) | Few names, easy spellings, pronunciation guide |
 | Marketed as sapphic, romance underdelivered | Market the romance honestly; deliver it on the page |
 
+### Amazon listing (pasted by author, 2026-11-04, ASIN B0CZGDCS88)
+- Title on Amazon: *North Is the Night: Deluxe Limited Edition (Tuonela Duet Book 1)*, Kindle Edition
+- **4.2 out of 5 stars, 966 ratings** on Amazon (vs 3.7 on Goodreads, 7,135 ratings)
+- Badge: **Editors' pick, Best Science Fiction & Fantasy**
+- "Book 1 of 1: The Tuonela Duet" — Book 2 not yet listed on Amazon at capture time
+- Not yet captured: Best Sellers Rank, categories, price, Kindle Unlimited status
+
 ## 2. Other Finnish-myth fiction found
 Search "tuonela", "kalevala", "finnish mythology fantasy" on Goodreads: mostly translations of the
 Kalevala, Finnish-language books, Tolkien's *The Story of Kullervo* (3.44, 4,619 ratings), and
