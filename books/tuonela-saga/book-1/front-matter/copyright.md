@@ -3,7 +3,7 @@
 *The Ferryman's Bargain*
 Songs of the Black River, Book One
 
-Copyright © 2026 [AUTHOR LEGAL NAME, to confirm], writing as Aava Halla.
+Copyright © 2026 Muhammad Zubair Farooqi, writing as Aava Halla.
 All rights reserved.
 
 No part of this book may be reproduced in any form without written permission from the author, except for brief quotations in reviews.
