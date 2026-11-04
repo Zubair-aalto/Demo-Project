@@ -75,3 +75,11 @@ First draft complete: 20 chapters, ~37,600 words. Romantasy target is 75–85k. 
 - Small additions: Kaamos asks the dog boy what he wants known ("That I fed the dog"); Lumi tries the kantele alone (third string sounds like the swan); grandmother plaits Lumi's hair on the Shore of Waiting; Ch 8 (old 7) notes she came ferrying.
 
 **Renumbering (after pass 2):** old 1–6 = new 1–6 · NEW = 7 · old 7–10 = new 8–11 · NEW = 12 · old 11–20 = new 13–22. The chapter log table above still uses the OLD numbers.
+
+**Pass 3: second half + three new chapters (2026-11-04)**: book now **25 chapters, ~49,500 words**.
+- NEW **Ch 16** (Kaamos): *the silent days*. Visits Lumi's grandmother on the Shore of Waiting and confesses; she tells of five-year-old Lumi singing a bullfinch back to life and nearly freezing; "Don't ask her to forgive you… keep her warm and tell her the truth, every day"; he bakes bread (note back: "Too much salt."; he keeps it over his heart); Aili: "She's still holding her hand out. Isn't she."
+- NEW **Ch 20** (Lumi): *midwinter day*. Kaamos asleep for the first time (snores "like a cat"); "Ask me after."; Aili: "Let him stop you" / "I'll promise for you"; Tuonetar: "Anyone who's decided already hasn't understood the question", reveals he made Sanni's kantele; **sauna together** (his first heat, sweating "I'm melting"); "I'm not asking… if you forgive me it has to be because you decided"; "I'm not afraid of you"; second kiss; "After. If there's an after." Ends with the midwinter section moved here from Ch 19.
+- NEW **Ch 24** (Kaamos): *the long way north*. Black pine forest, real cold, first hunger, catches perch through the ice with the old fisherman's net (bleeds red), eats raw fish; iron-grey pines with **iron key plates (Pohjola)**; **a woman in grey furs with hawk eyes and a small iron key at her throat** feeds him fish-and-barley stew and asks "What are you?" (likely Louhi; Book 2 hook); he slips away; riders follow nine days; first sunrise of his life on the ridge above Lumi's village.
+- Ch 25: Kaamos now says the riders followed him "for nine days".
+
+**Current numbering:** 1–6 (orig 1–6) · 7 NEW ferry day · 8–11 (orig 7–10) · 12 NEW three evenings · 13–15 (orig 11–13) · 16 NEW silent days · 17–19 (orig 14–16) · 20 NEW midwinter day · 21–23 (orig 17–19) · 24 NEW walk north · 25 (orig 20).
