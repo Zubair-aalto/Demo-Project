@@ -108,6 +108,24 @@ So we practised.
 
 For two nights, we sat on opposite sides of the stove with Sanni's scroll between us, and I taught him the song. Not the swan's half. His half. The cold half, the half that was meant to be sung from the far shore. It went down where mine went down, into that deep falling place under everything, but it came at it from the other direction, from below, rising. Where my half was a voice calling across the water, his was a voice answering.
 
+I had to teach him to breathe first.
+
+"You're singing from your throat," I told him, on the first night, after he'd stopped for the ninth time. "Like you're afraid of it. It has to come from lower down. Here." I leaned across and put my hand flat on his stomach, just under his ribs, before I'd thought about it. "Breathe in. Push my hand out."
+
+He went very still under my palm.
+
+"Breathe," I said. "You keep forgetting."
+
+He breathed. I felt it: the slow rise under my hand, the muscle tightening, his whole body going taut as a drawn bow. His shirt was thin. His skin, under it, was cool, but not cold anymore. Not the stone-in-a-stream cold of the first night on the river.
+
+"Now let it out," I said, "on the note."
+
+He let it out. The note came up from somewhere deep in him, under my hand, rough and low and wavering, and it was the first sound he'd made all night that sounded like singing.
+
+I took my hand away. Neither of us mentioned it.
+
+On the second night, I didn't have to. He put his own hand there.
+
 He was terrible at first. His voice was low and rough and rusty, like a door that hasn't been opened in nine hundred years. He kept stopping. He kept looking at me as if I were going to laugh at him.
 
 I didn't laugh. I made him go on.

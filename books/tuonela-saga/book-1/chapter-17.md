@@ -24,6 +24,22 @@ Then I thought about my sister's eyes, open under the ice, and stopped thinking 
 
 ---
 
+There were four evenings when I stood at the window.
+
+I'd told myself I wouldn't. I'd told myself I'd sit on the bench with my back to it and eat my bread and wrap the kantele and wait for him to say *ready*. But on the second evening, when he didn't come back at dusk, I found myself at the window anyway, standing back in the shadow the way he'd taught me, looking down the black beach.
+
+The boat came in late. Very late. It came from downriver, not up, round the long bend where the birches thin. He stepped out onto the sand and stood there for a long time with the pole in his hand, looking back the way he'd come.
+
+Towards the Shore of Waiting.
+
+I didn't ask him. I didn't ask on the third evening either, when there was bread on the table that was flat and heavy and burnt on one side, with far too much salt in it, and I ate half of it standing up and wrote three words on the back of his note before I could stop myself.
+
+I didn't ask on the fourth evening, when he came back from the hill and stood in the doorway with that look on his face, the crack-in-the-ice look, and said only, "Ready?"
+
+I said yes. I always said yes. That was the trouble.
+
+---
+
 On the fifth evening, Aili came.
 
 I didn't hear her. I was sitting at the table with the bread in front of me, not eating it, and when I looked up she was standing in the doorway with the grey-dress servant behind her, and for a moment, in the blue light, she looked so much like our mother that I couldn't breathe.

@@ -83,3 +83,13 @@ First draft complete: 20 chapters, ~37,600 words. Romantasy target is 75–85k. 
 - Ch 25: Kaamos now says the riders followed him "for nine days".
 
 **Current numbering:** 1–6 (orig 1–6) · 7 NEW ferry day · 8–11 (orig 7–10) · 12 NEW three evenings · 13–15 (orig 11–13) · 16 NEW silent days · 17–19 (orig 14–16) · 20 NEW midwinter day · 21–23 (orig 17–19) · 24 NEW walk north · 25 (orig 20).
+
+**Pass 4: deepening Ch 15, 17, 19, 21–25 (2026-11-04)**: book now **~53,000 words**.
+- Ch 15: Lumi asks "Did she call for me?" Kaamos: yes, twice; the one true thing he said on the first night; his interior on holding her hand down the river.
+- Ch 17: Lumi's four evenings at the window (sees him return from downriver, eats the salty bread, writes "Too much salt").
+- Ch 19: Lumi teaches him to breathe from the diaphragm, hand on his stomach.
+- Ch 21: the silent river and screaming forest on the way up; "Do you love her?" (his mother) "Yes. I think I do."; first time he defies his father; the pole cracks.
+- Ch 22: Aili (told afterwards) saw every dead soul in Tuonela lift their faces to the living singing; grandmother looks up; mother smiles in sleep; the dead child holds up her hands; Kaamos now **bleeds red**, Lumi heals him with the plain bleeding song and the cold leaves her on its own.
+- Ch 23: his first **fever**; Lumi nurses him, lies beside him for body heat ("Don't read anything into it."); he writes down every net's name for Aili; Tuoni scene moved to the next evening.
+- Ch 24: the woman in furs on midwinter ("every river in the north running clean"; "I lost something once… that I made… the pieces scattered"): the Sampo, Book 2.
+- Ch 25: Lumi tells Pekka the Ferryman laughed at him ("Tell him the dream was mutual. And tell him I'll fight him."); Aili's grave with the green shawl on a birch pole (no one asks); Lumi at her mother's grave, sings the fish-gutting song off the tune.

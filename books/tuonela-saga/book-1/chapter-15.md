@@ -54,6 +54,16 @@ It wasn't the laugh from the sauna. It wasn't any sound I'd ever heard her make.
 
 "No," I said. "I watched it from under the ice."
 
+She went very still.
+
+"Did she call for me?" Her voice had dropped almost to nothing. "At the end. Under the water. Did she call for me?"
+
+I could have said no. It would have been a mercy, perhaps. But I had promised myself, standing there among the black birches, that I would not tell her one more thing that wasn't true.
+
+"Yes," I said. "She called your name. Twice. The water took the sound, but I heard it." I made myself keep looking at her. "On the river, the first night, I told you your sister said your name. That she was worried about you. That part was true. It was the only part of that night that was."
+
+Lumi made a sound I will never forget. It wasn't a sob. It was smaller than that, and worse. The sound of something giving way inside a wall.
+
 She hit me.
 
 Not hard. She didn't have the strength left for hard. Her fist came up and struck me in the chest, right over my heart, and then the other one, and then she was hitting me over and over, weakly, with her frozen hands, and I stood there and let her, and she was crying so hard she couldn't breathe.
@@ -133,3 +143,15 @@ Then, without turning round, without looking at me, she held one hand out behind
 I knelt and took it. I drew the cold out of her fingers, and then her wrist, and then the rest of her, slowly, all the way down the river. She didn't look at me once. She didn't say thank you.
 
 I didn't want her to.
+
+Because I knew what that hand cost her.
+
+I'd watched her hold out her hand to the dying in four villages for eleven winters. I'd heard her do it through the ice: the soft rustle of her sleeve as she reached across a sickbed, the change in her voice as she took someone's fingers in hers. It was the thing she did. It was the thing she was. She held out her hand to people who were frightened and cold, and she didn't ask whether they deserved it.
+
+Now she held it out to me. Behind her back. Without looking. Because she was freezing, and she was a healer, and a healer knows when she needs help even if she hates the hand that gives it.
+
+I held it all the way down the river. Her fingers were stiff and white. When the warmth began to come back into them, they twitched once in mine, the way a sleeper twitches, and then went still again.
+
+She didn't pull away. Not until the boat touched the black sand.
+
+Then she got up and walked into my house without a word, and I stood on the beach until the blue light deepened and the birches began to chime, holding the memory of her hand, the way I held the frost: carefully, without complaint, because it was mine to carry.

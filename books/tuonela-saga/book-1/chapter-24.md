@@ -90,6 +90,20 @@ The woman smiled. It wasn't a kind smile. It wasn't an unkind one either. It was
 
 I lay down by the fire with my net under my head. I closed my eyes.
 
+"Something happened in the south," she said, across the fire, when I thought she'd gone to sleep. "On midwinter night."
+
+I opened my eyes.
+
+"The whole north felt it," said the woman. "Every lake in my country. The ice sang from one end of Pohjola to the other, all night, like a bell. My people came running to tell me the world was ending." She was looking into the embers, not at me. "And then, in the morning, every river in the north was running clean. Even the ones that haven't run clean in three hundred years."
+
+I said nothing.
+
+"I lost something once," she said, very softly. "A long time ago. Something that was mine, that I made, that was stolen from me and broken, and the pieces scattered. Since then I've listened. To every lake. Every river. Every change in the ice. Because when something changes in the world, that's when lost things come to light." She lifted her pale hawk's eyes and looked at me across the fire. "And then, nine days after midwinter, a man walks out of the black forest. Where nothing ever comes out."
+
+"I'm only cold," I said. "And lost."
+
+"Yes," said the woman. "So you said." She smiled again, that not-kind, not-unkind smile. "Sleep, stranger. We'll talk again in the morning."
+
 I didn't sleep. I'd learned how, in the last weeks, but I didn't. I lay there and listened to her breathe across the fire, slow and even, and I listened to the iron pines creak in the cold, and when the fire had burned down to embers, I got up without a sound and walked away into the dark.
 
 I didn't look back. But a long way off, in the grey hour before what passed for morning, I heard horses.

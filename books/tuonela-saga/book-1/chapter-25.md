@@ -58,6 +58,62 @@ And Aili would read it to them. And they'd go home humming.
 
 ---
 
+I told Pekka Holma, in the end.
+
+I hadn't meant to. But he came across the ice a week after we got home with a load of birch logs for our stove, which nobody had asked him to do, and stood on our step stamping the snow off his boots and not looking at me, and I found I couldn't help it.
+
+"Pekka," I said. "Somebody laughed at you."
+
+He looked up, alarmed. "Who?"
+
+"Someone very old and very serious. Who has never laughed at anything in his whole life." I folded my arms in the doorway. "I told him I dreamed of you at midsummer when I was fourteen, and it put me off the whole business. And he laughed so hard he couldn't stop."
+
+Pekka went red to the roots of his hair. "You told someone that?"
+
+"I did."
+
+"Who? Who was it?"
+
+"You wouldn't believe me if I said."
+
+He stared at me for a long moment. Then something in his big honest face changed. I don't know what he saw in mine. But he dropped his eyes, and stacked the birch logs very carefully by our door, and when he'd finished, he straightened up and said, without quite looking at me:
+
+"Is he coming back? This someone?"
+
+I didn't answer. I didn't know.
+
+"Well," said Pekka. "If he does. Tell him the dream was mutual." He touched his cap. "And tell him I'll fight him."
+
+I laughed so hard I had to sit down on the step.
+
+---
+
+On the first clear night after that, I went up to the graves.
+
+They're on the hill behind the village, under the birches, where the snow lies deep and blue. You can see the whole lake from up there: the bay, the point, Kalmanselkä beyond it, and the far dark line of the forest. Someone had left candles on every grave at midwinter. They'd burned down to stubs in the snow, little puddles of grey wax with black wicks standing up out of them.
+
+There were stubs on our mother's grave too. And on our grandmother's. And on a new mound, with no stone yet, where somebody had planted a birch pole with a strip of green wool tied to it. Aili's shawl, the one I'd dropped on the ice. Someone had gone back for it.
+
+That was Aili's grave. Aili, who was alive, and breathing, and sitting at home by the stove copying out a lullaby from four hundred years ago. Nobody had dug it up to look. Nobody ever would. In the north, there are things you don't ask about.
+
+I knelt on our mother's grave in the snow.
+
+I didn't sing. Not at first. I knelt there with my hands on my knees and looked at the candle stubs, and thought about her lying on a bier in the dark under the notched beams, her face young and calm and smoothed of every line, at peace.
+
+*She was very frightened,* he'd said. *She asked me to promise that I would never tell her daughters.*
+
+"I know," I said out loud, to the snow. "I know you were frightened. He told me. Don't be angry with him. I asked."
+
+The wind moved in the birches. Somewhere down the hill, the Holma dog barked once and was quiet.
+
+"I was frightened too," I said. "The whole time. All of it. And I did it anyway, because you taught me to." My voice cracked. "You were never on the note. Not once. I miss it so much."
+
+Then I sang her the fish-gutting song. Badly. Off the tune, the way she always had.
+
+It was the right way to sing it. I understand that now.
+
+---
+
 She was going to Turku in the spring. Kerttu had found the money. I didn't ask where. Kerttu had lived a very long time and had a great many secrets, and I had a feeling at least one of them was buried under her floor in a pot.
 
 I was glad for her. I was so glad I could barely stand it.

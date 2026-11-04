@@ -22,11 +22,43 @@ The boat rocked under us all the way home. Every stroke of the pole, it rocked. 
 
 ---
 
-My father was sitting on the black sand outside my house when we came in to the shore.
+That night, for the first time, I was the one who was ill.
 
-He'd taken off his grey robe and folded it beside him. Underneath, he wore a plain white shirt, like any old man in any village, and his white beard lay over it, and his hands were empty in his lap. He watched us pull the boat up onto the beach without moving.
+It came on as we pulled the boat up the beach: a shaking that wouldn't stop, and a heat in my face, and an ache in every bone as if I'd been beaten with sticks. I didn't know what it was. I thought I was dying. I said so, sitting on the bench in my own house with my teeth chattering, and Lumi laughed at me again, though more gently this time.
 
-Lumi stopped at the water's edge. She didn't come any further. I went up the beach alone and stood in front of him.
+"It's a fever," she said. "You've been half frozen all night and lost a lot of blood and found out you're alive. Your body doesn't know what to do with itself. That's all." She put her hand on my forehead. Her palm was cool, which was the strangest thing of all. "You're not dying. You're just new."
+
+"It's horrible."
+
+"It's very ordinary." She pushed me back on the bench, and pulled the blanket over me, the heavy soft one she'd slept under every night since she came. "Lie down. I've nursed a hundred fevers. You'll be bad-tempered and sorry for yourself, and in the morning you'll be fine."
+
+"I'm not bad-tempered."
+
+"You're already bad-tempered," said Lumi, and went to put the kettle on.
+
+She sat with me through the night. I don't remember all of it. I remember the fire, gold now, not blue, burning steady in the stove. I remember her voice, singing very low, not to heal me, just to sing: the lullaby about the little grey wolf who goes to sleep in the snow. I remember her hand on my hair.
+
+And I remember, in the small hours, when the fever was at its worst and I was shaking so hard the bench creaked, that she lifted the edge of the blanket and lay down beside me.
+
+"Body heat," she said, into my shoulder. "It's the oldest medicine there is. Don't read anything into it."
+
+"I won't."
+
+"Good."
+
+She put her arm across my chest. Her heart was beating against my back, and mine was beating under her palm, and between them, for the first time in nine hundred years, I was warm all the way through.
+
+I didn't read anything into it. I lay very still in the gold firelight with her breath on the back of my neck and didn't think anything at all.
+
+In the morning, the fever was gone. And so was she, already up, already at the stove, already complaining about the bread.
+
+---
+
+My father was sitting on the black sand outside my house the next evening, when I went down to look at the boat.
+
+He'd taken off his grey robe and folded it beside him. Underneath, he wore a plain white shirt, like any old man in any village, and his white beard lay over it, and his hands were empty in his lap. He watched me come down the beach without moving.
+
+Lumi had followed me out. She stopped by the boat at the water's edge and didn't come any further. I went on alone and stood in front of him.
 
 "Father."
 
@@ -79,6 +111,28 @@ I found, to my own surprise, that I was smiling.
 "How long is that?"
 
 "For you?" She considered me. "I expect it depends on how much you're carrying."
+
+---
+
+Before that, I went to say goodbye to my nets.
+
+It seemed foolish. They were only nets. But I stood in the long hall of my house and looked at them, layered on the walls from the floor to the frosty beams, every one with its small treasure tucked into the knots, and I found that I couldn't simply walk away.
+
+"Who'll keep them?" Lumi asked. She was standing in the doorway, watching me.
+
+"My mother, I suppose. Or no one."
+
+"Aili might." Lumi came in and stood beside me, looking up at them. "When she's finished copying the scrolls. She'd want to know whose they were." She reached out and touched a net near the door, very gently: a fine grey one, for whitefish, with a child's red mitten tucked into a corner. "Do you remember all of them? Every one?"
+
+"Yes."
+
+"Then tell her," said Lumi. "Before you go. Write it down. Someone should."
+
+So I did. I sat at my own table for the last time with a sheet of birch bark and a stick of charcoal from the stove, and wrote down every name I could remember, and every net, and every treasure. It took a long time. Lumi sat across from me and didn't say anything, and refilled my tea, and when my hand cramped she took the charcoal and wrote for me while I said them aloud.
+
+When it was done, she rolled the bark and tied it with a thread from her own sleeve.
+
+"There," she said. "Now they're remembered."
 
 ---
 

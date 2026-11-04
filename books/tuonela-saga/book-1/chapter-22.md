@@ -86,6 +86,24 @@ The midwinter song came down through the sky, thin and clumsy and stubborn, and 
 
 The lord of the dead sat down on the surface of the water, the way an old man sits down on a bench when his legs won't hold him anymore, and put his face in his hands, and wept.
 
+And it wasn't only him.
+
+I didn't see it then. Aili told me afterwards, a long time afterwards, sitting by our own stove with the scrolls spread across her knees. She'd been on the hill, the way she'd promised. Standing at the window of the Lady's room, above the library, looking out over the whole of Tuonela.
+
+She said that when the singing came down through the sky, the dead stopped.
+
+All of them. The household dead in the great hall, with their white fires. The wanderers in the glass birches. The thousands upon thousands on the long biers in the sleeping room, under the notched beams. Even, she said, the hungry dead at the black birch line, which had been howling and throwing themselves at the Lady's light all night. They stopped. They went quiet. And they lifted their faces, every one of them, towards the sky.
+
+"They could hear it," Aili said. "All of them. Every dead soul in Tuonela, Lumi. They could hear the living singing to them."
+
+On the Shore of Waiting, our grandmother turned away from the river for the first time in fifteen years and looked up.
+
+In the sleeping room, our mother smiled in her sleep.
+
+And on the path between the white birches, a small girl in a nightdress, with bare feet and the faint grey light of the dead about her, stood still and held up her hands. As if to warm them.
+
+"I watched it from the window," said my sister. "I've read thousands of their stories. I've never seen anything like their faces." She looked down at the scroll in her lap. "It was as if they'd all been holding their breath for a hundred years. And someone finally let them breathe out."
+
 ---
 
 I don't remember the song ending. I remember the gold light going soft, and the swan folding her wings, and the sky above the pool closing slowly back into the blue of Tuonela. I remember the river beginning to murmur again under the boat, low and endless, like something breathing in its sleep.
@@ -117,6 +135,22 @@ Then she turned and swam away into the mist on the far side of the pool. I'd nev
 "What does that mean?"
 
 "It means if she dies, I don't." He looked down at his own hands as if he'd never seen them. They were shaking. "It means I'm not hers anymore."
+
+His shoulder was still bleeding. I looked down at it, where his father's staff had struck him, and put my hands over the wound, and they came away wet. And it wasn't black anymore. It wasn't river water.
+
+It was red. Bright, ordinary, living red, steaming faintly in the cold air, the colour of every cut finger and split lip and childbirth I had ever tended. It ran over my hands and dripped onto the bottom of the boat, and the boat rocked under us, and I knelt there with his blood on my hands and couldn't think of a single thing to do.
+
+Then I could. Because it was the only thing I had ever known how to do.
+
+I put my mouth close to my hands, and sang.
+
+Not the swan's song. Not Sanni's song. The bleeding song, the plain old one my mother taught me when I was twelve, the one you sing over a man who's put an axe through his foot. It isn't beautiful. It goes round and round on four notes like someone pacing a floor. I'd sung it a hundred times.
+
+I'd never sung it to him. There had been no point. He'd been made of cold, and when cold bleeds, it bleeds the river, and no song of mine could close that.
+
+It took almost nothing from me. That was the strangest part. A little warmth, a thread of it, the way it always went with the ordinary living. I felt the edges of the wound draw together under my palms, and the blood slow, and stop. The cold came into my fingers, step by courteous step, and settled there.
+
+And then, for the first time, it left again. On its own. Like a guest who knows when it's time to go.
 
 "Then whose are you?"
 

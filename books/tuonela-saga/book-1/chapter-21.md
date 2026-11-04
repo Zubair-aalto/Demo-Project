@@ -2,6 +2,34 @@
 
 ## Kaamos
 
+The river was silent all the way up. That was the worst of it. For nine hundred years, the river had murmured under my boat like something breathing in its sleep, and now it said nothing at all. The pole went into the water without a sound. The mist didn't move. Even the boat, which had begun to rock under us for the first time, rocked in silence, as if the world had been stuffed with wool.
+
+And behind us, on the shore, the forest was screaming.
+
+I'd never heard the hungry dead in such numbers. They came up against my mother's line of grey light where the white birches met the black, and they threw themselves at it, and the sound they made came down the slope and out across the water and filled the whole of Tuonela. Howling. Shrieking. Something lower than either, like ice grinding in a spring flood. I could see the line from the river: a long thin thread of grey along the hill, flickering, every time they struck it, like a candle in a draught.
+
+It held. Every time, it held.
+
+"Will she be all right?" Lumi asked. She was sitting in the bow with the kantele in her lap, looking back at the shore. "Your mother. Holding all of that."
+
+"I don't know."
+
+"Do you love her?"
+
+The question surprised me so much I almost missed a stroke. "I don't know that either," I said at last. "I've never thought about it."
+
+"Think about it now," said Lumi. "In case."
+
+So I did. I stood in the stern of my boat with the river silent beneath me and the forest screaming behind, and thought about my mother. About her fine sharp smile and her cold hands and the way she'd laid one of them against my face on the night she named her price. About the three hundred years she'd spent quietly writing down the stories of the dead, so that they wouldn't forget who they'd been.
+
+"Yes," I said. "I think I do."
+
+Lumi nodded, as if that were a perfectly ordinary thing to discover on the way to fight the lord of the dead. Then she turned round in the bow to face the way we were going, and set her fingers on the strings.
+
+"Then let's make sure she gets to hear you say it," she said.
+
+---
+
 My father was standing on the water.
 
 He stood in the middle of the pool, a little way in front of the swan, with his staff planted on the surface as if it were a floor of black stone. His grey robe hung straight and still. There was no wind. The circle of sky far above us was very dark, the darkest I had ever seen it, and the stars in it had gone small and hard and far away.
@@ -50,13 +78,25 @@ I'd never seen my father move fast. In nine hundred years, I'd only ever seen hi
 
 I met him with the pole.
 
+I'd never fought him. In nine hundred years, I'd never once raised my hand to my father, never once said no to him, never once questioned why the swan was failing or why he sat so still in his black chair while she did. He made me. That's what I'd always believed made a son: you were made, and so you obeyed.
+
+I thought about Aili, saying, *Nobody ever once asked me what I wanted.*
+
+Nobody had ever asked me either. I'd never thought to ask myself.
+
+I knew now.
+
 First-flood driftwood. Nothing in Tuonela it can't break. I swung it with everything I had and caught his staff in mid-air, and the sound of it was like the ice breaking on the lake in spring, a great high singing crack that went up and up into the dark. My father staggered. I'd never seen him stagger.
 
 "Kaamos," he said. Not angry. Almost proud. "You were always well made."
 
 Then he struck back.
 
-I don't know how long we fought. I know that we fought on the water, on the surface of the pool, which held us as if it were stone. I know that every time he swung his staff, the dark came off it, and I turned it with my pole, and the pool rang with the sound of wood on wood. I know that behind me, Lumi never once stopped singing.
+I don't know how long we fought.
+
+I know that the pole cracked, somewhere in the middle of it. A long splitting sound, and a jolt up my arms, and when I looked down there was a pale line running through the driftwood from one end to the other, like a vein of frost through dark ice. First-flood driftwood. Nothing in Tuonela can break it. But my father was older than Tuonela, and he knew exactly where to strike.
+
+I kept fighting with it anyway. It held. Just. I know that we fought on the water, on the surface of the pool, which held us as if it were stone. I know that every time he swung his staff, the dark came off it, and I turned it with my pole, and the pool rang with the sound of wood on wood. I know that behind me, Lumi never once stopped singing.
 
 And I know that I was losing.
 
