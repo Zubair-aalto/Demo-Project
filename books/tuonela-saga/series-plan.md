@@ -1,14 +1,17 @@
-# The Tuonela Saga — Series Plan
+# Songs of the Black River — Series Plan
+
+(Working series name changed from "The Tuonela Saga" on 2026-11-04 to avoid confusion with Emily Rath's *The Tuonela Duet*. See `market-research.md`.)
 
 Status: **draft plan v1** (planning stage, nothing published yet)
 Genre: dark romantasy (romance + fantasy) rooted in Finnish mythology (Kalevala, public domain)
 Format: English ebook, Amazon KDP, enrolled in KDP Select / Kindle Unlimited, worldwide
 Reader: Kindle Unlimited romantasy readers, mostly women 18–45, discovering books via BookTok/Bookstagram
 
-> Research caveat: this concept was picked from 2026 trend coverage and reader discussion
-> (readers tired of generic fae courts; demand for darker, morally grey, more original stories).
-> Amazon listings, reviews and samples could not be inspected from this session, so demand for
-> a Finnish-myth hook is **unverified**. Test the hook (see "Validation before writing") first.
+> Research update 2026-11-04: a traditionally published Finnish-myth romantasy already exists,
+> *North is the Night* (The Tuonela Duet #1, Emily Rath, Erewhon 2024): 7,140 Goodreads ratings,
+> 3.71 average, reportedly in Kindle Unlimited. Evidence of reader interest, and a clear list of
+> complaints we can do better on. Amazon itself blocks automated access, so Amazon ranks and
+> "Look Inside" samples are still not inspected. Details: `market-research.md`.
 
 ---
 
@@ -61,10 +64,19 @@ Secret: if the Swan dies, he dies with it — and so does the border holding the
 **Aili Haukka (sister, 17)** — the soul Lumi crosses to save. Not a passive prize: in Tuonela she
 has found a purpose, which complicates the rescue.
 
-**Tuonetar (queen of the dead)** — Kaamos's mother. Wants the Swan to die so the dead can rise and
-she can rule both worlds. Velvet-voiced main antagonist of Book 1.
+**Tuoni (lord of the dead)** — Kaamos's father and the **main antagonist of Book 1**. Ancient,
+courteous, tired of the border. He is letting the Swan die on purpose so the dead can reclaim the
+living world. (Changed from Tuonetar: the competitor was criticised because all its villains were women.)
 
-**Louhi (witch-queen of the North)** — offstage threat in Book 1, central in Books 2–3.
+**Tuonetar (queen of the dead)** — Kaamos's mother. Cold, unreadable, and secretly working against
+her husband. Lumi mistrusts her; she turns out to be a reluctant ally with her own price.
+
+**Louhi (mistress of the North)** — offstage in Book 1; in Books 2–3 a complex ruler with real
+reasons, not a cartoon witch, opposed by her own ambitious war-chief.
+
+**Representation rules:** stay within Finnic myth; no Sámi characters or culture used as villains
+or set dressing; treat Kalevala figures (Väinämöinen, Aino, Louhi) with care and keep them in the
+background rather than rewriting them carelessly.
 
 ---
 
@@ -82,6 +94,15 @@ spin-off books in the same world with new couples (lets you keep publishing inde
 
 Target length: **85,000–100,000 words** per book (typical for romantasy; also good page-read income).
 POV: **dual first person, past tense** (Lumi + Kaamos) — popular in the genre.
+
+**Craft rules from competitor reviews:** rich sensory winter (snow, ice, polar night, auroras,
+sauna, birch smoke) and a vivid, specific Tuonela; show feelings through action, not characters
+announcing them; chapters 3,000–4,500 words with cliffhangers only at act breaks; few names, easy
+to say, with a short pronunciation guide at the front.
+
+**How we differ from *North is the Night*:** a woman–man enemies-to-lovers with the Ferryman (not a
+marriage to the death god); the heroine crosses by choice; magic that costs her warmth; the dying
+Swan as the ticking clock; a male main villain.
 
 ---
 
@@ -112,7 +133,7 @@ POV: **dual first person, past tense** (Lumi + Kaamos) — popular in the genre.
 14. She doesn't forgive him — but she chooses to finish saving the Swan anyway.
 
 **Act 3 — The Song (≈25%)**
-15. Tuonetar makes her move to kill the Swan.
+15. Tuoni makes his move to kill the Swan; Tuonetar's help comes at a price.
 16. Lumi sings the hardest song of her life; the freezing magic nearly takes her.
 17. Kaamos breaks his father's law to save her — the price is his place in Tuonela.
 18. The Swan lives. Aili chooses to go home with Lumi.
@@ -143,8 +164,9 @@ POV: **dual first person, past tense** (Lumi + Kaamos) — popular in the genre.
 
 ## 7. Validation before writing
 
-1. Allow `www.amazon.com` in the session network settings so comparable books can be inspected.
-2. Check: are there Finnish-myth romantasy books, how do they rank, what do reviews praise/complain about?
+1. ~~Find Finnish-myth romantasy competitors and their reviews~~ done (Goodreads), see `market-research.md`.
+2. Amazon blocks automated access: author to look up *North is the Night* on Amazon once and note its
+   Best Sellers Rank and categories (2 minutes).
 3. Post 2–3 hook test videos on TikTok (scripts provided) and watch which hook gets most saves/comments.
 
 ---
