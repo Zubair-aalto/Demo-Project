@@ -44,7 +44,7 @@ Paste into the description box. KDP allows basic formatting; bold the first two 
 - Check the ending line once Book 2 is planned: Book 1 ends with Kaamos at Lumi's door and Louhi's riders on the ridge, so "happy-for-now with a hook" is accurate.
 
 ## Keywords (7 boxes, up to 50 characters each)
-Readers search by trope. Mix trope phrases with setting phrases. Don't repeat words already in the title or series name.
+Readers search by trope. Mix trope phrases with setting phrases. Don't repeat words already in the title or series name. **Don't** use Amazon programme names (e.g. "Kindle Unlimited"), "free", or other authors' names or titles; KDP's keyword rules forbid them.
 
 1. `enemies to lovers fantasy romance`
 2. `slow burn romantasy morally grey hero`
@@ -52,7 +52,7 @@ Readers search by trope. Mix trope phrases with setting phrases. Don't repeat wo
 4. `finnish mythology kalevala fantasy`
 5. `nordic folklore retelling winter fantasy`
 6. `bargain with a god forbidden love`
-7. `kindle unlimited romantasy new adult`
+7. `new adult romantasy series black swan magic`
 
 **Limit:** these are informed by trope and competitor research, **not** checked against live Amazon search suggestions (Amazon blocks automated access). Spend 5 minutes typing the start of each into Amazon's Kindle search bar and swap any phrase that brings up no autocomplete suggestion. The skill's listing check treats them as content fit, not verified search demand.
 
