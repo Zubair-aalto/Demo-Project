@@ -4,7 +4,7 @@
 
 The forest north of my house had no birches in it.
 
-I'd known that, the way you know the far side of a hill you've never climbed. I'd seen it from the river for nine hundred years: a dark line along the shore beyond the last of the white trunks, too dense for any light to get into. I'd never wondered what was in it. There was always another soul on the near shore, another crossing.
+I'd known that, the way you know the far side of a hill you've never climbed. I'd seen it from the river all my life: a dark line along the shore beyond the last of the white trunks, too dense for any light to get into. I'd never wondered what was in it. There was always another soul on the near shore, another crossing.
 
 Now I walked into it with a net under my arm and nothing else, and found out.
 
@@ -26,7 +26,7 @@ I'd left the bread behind. I hadn't thought to bring it. I had never in my life 
 
 On the third day, I came to a lake.
 
-It was small and round and frozen, set down in the middle of the pines like a coin dropped in a dark coat. I stood at the edge of it and looked at the ice, and then at the net under my arm. The oldest net in my house, from the first fisherman I ever ferried. Coarse brown bast, knotted by hands that had been dust for nine hundred years, with a little carved wooden float still tied to one corner.
+It was small and round and frozen, set down in the middle of the pines like a coin dropped in a dark coat. I stood at the edge of it and looked at the ice, and then at the net under my arm. The oldest net in my house, from the first fisherman I ever ferried. Coarse brown bast, knotted by hands that had been dust for centuries, with a little carved wooden float still tied to one corner.
 
 I'd taken it because someone should keep it. I hadn't thought about what it was for.
 
@@ -34,7 +34,7 @@ It took me most of the day. I had to break the ice with a rock, and then with my
 
 But in the blue hour before dark, when I pulled the net up out of the hole, there were three small perch in it, cold and silver and kicking.
 
-I sat in the snow by the hole in the ice and looked at them for a long time. I didn't know how to make a fire. I had never needed one. In the end, I ate the smallest one raw, the way the bears do, and it was the worst thing I had ever tasted, and I was so grateful for it I nearly wept.
+I sat in the snow by the hole in the ice and looked at them. I didn't know how to make a fire. I had never needed one. In the end, I ate the smallest one raw, the way the bears do, and it was the worst thing I had ever tasted, and I was so grateful for it I nearly wept.
 
 I put the net back in the water. I thought of the fisherman who'd knotted it. I hoped, wherever he was, he knew it was still catching fish.
 
@@ -46,7 +46,7 @@ Their bark went grey, and then a dull iron colour, and their needles went from b
 
 A key. A great iron key, the kind that locks a storehouse, or a treasure, or a mill.
 
-I knew that mark. Everyone on the river knows it. It came down the water with the souls of every soldier and every sorcerer and every frozen trapper from the far North for nine hundred years. The sign of Pohjola. The sign of the Mistress of the North, who once owned a mill that could grind out salt and grain and gold from nothing, and who lost it, and who has never stopped looking.
+I knew that mark. Everyone on the river knows it. It came down the water with the souls of every soldier and every sorcerer and every frozen trapper from the far North, for as long as I'd held the pole. The sign of Pohjola. The sign of the Mistress of the North, who once owned a mill that could grind out salt and grain and gold from nothing, and who lost it, and who has never stopped looking.
 
 My mother had said: *It comes up through the snow somewhere in the living world.* She hadn't said where.
 
@@ -56,7 +56,7 @@ I should have guessed. There's only one country between Tuonela and the living w
 
 On the ninth night, there was a fire.
 
-I saw it from a long way off: a small orange glow between the iron-grey trunks, the first warm light I had seen in nine days. I stood and looked at it for a long time. Then I walked towards it, because I was so cold I'd stopped shivering, and I knew from Lumi what that meant.
+I saw it from a long way off: a small orange glow between the iron-grey trunks, the first warm light I had seen in nine days. I stood and looked at it. Then I walked towards it, because I was so cold I'd stopped shivering, and I knew from Lumi what that meant.
 
 There was a woman sitting by it.
 

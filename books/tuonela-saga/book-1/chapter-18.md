@@ -74,7 +74,7 @@ Lumi, who would never sing again.
 
 "No," I said.
 
-My father looked at me for a long moment. Then he sighed, and looked away down the long aisle, and was an old man on a stool again.
+My father regarded me in silence. Then he sighed, and looked away down the long aisle, and was an old man on a stool again.
 
 "Three nights," he said. "Go home, Kaamos. Listen to your heart while it lasts."
 

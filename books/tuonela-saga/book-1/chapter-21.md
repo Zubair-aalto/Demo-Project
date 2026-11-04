@@ -42,7 +42,7 @@ My father turned his head as we came in.
 
 "Ah," he said. "There you are."
 
-The boat rocked under us. It had never rocked in nine hundred years, and now it wouldn't stop. I set the pole against the bottom of the river and held us still, a few lengths from the swan, and felt Lumi stand up in the bow behind me.
+The boat rocked under us. It had never rocked before tonight, and now it wouldn't stop. I set the pole against the bottom of the river and held us still, a few lengths from the swan, and felt Lumi stand up in the bow behind me.
 
 "Get away from her," Lumi said.
 
@@ -74,11 +74,11 @@ My father turned and looked at Lumi, and for the first time, his face wasn't mil
 
 He moved.
 
-I'd never seen my father move fast. In nine hundred years, I'd only ever seen him sit, or walk slowly, or lift a cup. Now he came across the water towards our boat in three long strides, his staff swinging up, and the grey dark came with him like a cloak.
+I'd never seen my father move fast. I'd only ever seen him sit, or walk slowly, or lift a cup. Now he came across the water towards our boat in three long strides, his staff swinging up, and the grey dark came with him like a cloak.
 
 I met him with the pole.
 
-I'd never fought him. In nine hundred years, I'd never once raised my hand to my father, never once said no to him, never once questioned why the swan was failing or why he sat so still in his black chair while she did. He made me. That's what I'd always believed made a son: you were made, and so you obeyed.
+I'd never fought him. Not once had I raised my hand to my father, never once said no to him, never once questioned why the swan was failing or why he sat so still in his black chair while she did. He made me. That's what I'd always believed made a son: you were made, and so you obeyed.
 
 I thought about Aili, saying, *Nobody ever once asked me what I wanted.*
 
@@ -130,7 +130,7 @@ I didn't turn it. I let it come. I stepped back across the water towards the boa
 
 Then I opened my mouth and sang.
 
-It wasn't good. It was low and rough and rusty, like a door that hadn't been opened in nine hundred years. But it was the cold half. The voice from the far shore. It rose up from somewhere deep and dark in me, the place where the river lives, and it went out over the water and met hers.
+It wasn't good. It was low and rough and rusty, like a door that had been shut for centuries. But it was the cold half. The voice from the far shore. It rose up from somewhere deep and dark in me, the place where the river lives, and it went out over the water and met hers.
 
 Gold.
 

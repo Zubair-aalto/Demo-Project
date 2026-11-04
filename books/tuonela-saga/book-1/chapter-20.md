@@ -36,7 +36,7 @@ He woke all at once, the way animals do. His eyes snapped open and he was halfwa
 
 "You absolutely snore," I said. "Very quietly. Like a cat."
 
-He looked at me for a long moment. Then he lay back down on the boards, slowly, and put his arm over his eyes.
+He blinked at me. Then he lay back down on the boards, slowly, and put his arm over his eyes.
 
 "That's mortifying," he said, from under his arm.
 
@@ -68,7 +68,7 @@ I didn't answer. She shook me, gently.
 
 "On the river, words are binding," I said. "I don't make promises I can't keep."
 
-My sister looked at me for a long moment. Then she sighed, the long-suffering sigh she'd been sighing at me since she was four, and pulled me back into her arms.
+My sister narrowed her eyes. Then she sighed, the long-suffering sigh she'd been sighing at me since she was four, and pulled me back into her arms.
 
 "Then I'll promise for you," she said. "I'll be on the hill. I'll be watching. And if you don't come back, I'm going to come down to that pool myself and drag you out by your hair."
 
@@ -80,7 +80,7 @@ My sister looked at me for a long moment. Then she sighed, the long-suffering si
 
 His mother was waiting on the path, among the white birches, when I came back down.
 
-She was standing very still with her hands folded, the way she always stood, and the glass leaves chimed round her, and her grey eyes were on me as I came down the slope. I stopped a few paces from her.
+She was standing with her hands folded, the way she always stood, and the glass leaves chimed round her, and her grey eyes were on me as I came down the slope. I stopped a few paces from her.
 
 "My lady."
 
@@ -158,7 +158,7 @@ He looked up.
 
 "Not of tonight. Well, of tonight. But not mostly." I put my chin on my knees. "I'm afraid of what happens if I forgive you. Because I think I might. And I don't know if that's because you deserve it, or because it's what I always do. Give it all away and call it the right thing."
 
-He didn't say anything for a long time. Then he said, "Your grandmother told me that."
+He was silent. Then he said, "Your grandmother told me that."
 
 "You went to see my grandmother?"
 

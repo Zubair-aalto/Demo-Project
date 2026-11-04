@@ -48,7 +48,7 @@ And I remember, in the small hours, when the fever was at its worst and I was sh
 
 She put her arm across my chest. Her heart was beating against my back, and mine was beating under her palm, and between them, for the first time in nine hundred years, I was warm all the way through.
 
-I didn't read anything into it. I lay very still in the gold firelight with her breath on the back of my neck and didn't think anything at all.
+I didn't read anything into it. I lay quiet in the gold firelight with her breath on the back of my neck and didn't think anything at all.
 
 In the morning, the fever was gone. And so was she, already up, already at the stove, already complaining about the bread.
 
@@ -100,7 +100,7 @@ She stood on the beach in her white gown and held out her hands, and I gave it t
 
 "Who'll ferry them?"
 
-"I will, for now." She turned the pole over in her hands. "It's been a long time since I was on the river. I find I'd like to be again. And I'll train someone." She glanced up the beach, towards the birches. "There's a boy who arrived a few days ago, who asks a great many questions about dogs. He might do."
+"I will, for now." She turned the pole over in her hands. "It's been a long time since I was on the river. I find I'd like to be again. And I'll train someone." She glanced up the beach, towards the birches. "There's a boy who arrived some weeks ago, who asks a great many questions about dogs. He might do."
 
 I found, to my own surprise, that I was smiling.
 
@@ -128,7 +128,7 @@ It seemed foolish. They were only nets. But I stood in the long hall of my house
 
 "Then tell her," said Lumi. "Before you go. Write it down. Someone should."
 
-So I did. I sat at my own table for the last time with a sheet of birch bark and a stick of charcoal from the stove, and wrote down every name I could remember, and every net, and every treasure. It took a long time. Lumi sat across from me and didn't say anything, and refilled my tea, and when my hand cramped she took the charcoal and wrote for me while I said them aloud.
+So I did. I sat at my own table for the last time with a sheet of birch bark and a stick of charcoal from the stove, and wrote down every name I could remember, and every net, and every treasure. It took a long time. Lumi sat across from me in silence, and refilled my tea, and when my hand cramped she took the charcoal and wrote for me while I said them aloud.
 
 When it was done, she rolled the bark and tied it with a thread from her own sleeve.
 
@@ -146,7 +146,7 @@ I didn't listen. Or I tried not to. But I'd spent eleven winters listening to he
 
 "Yes," I said. I came closer. "If you want, the bargain's over. Here, now. The swan lives. That was all I asked for. I release you both." I looked at Lumi. "That's my last act as the Ferryman, I think. It seems right."
 
-Lumi looked at me for a long moment. Then she turned back to her sister.
+Lumi's eyes held mine, unreadable. Then she turned back to her sister.
 
 "So you can stay," she said. "If you want to. In the library. With the Lady. With all the stories." Her voice was very steady, which I knew meant it was costing her everything she had. "You don't have to come home, Aili. I won't make you. I won't ever make you do anything again."
 
@@ -154,7 +154,7 @@ I saw what it took for her to say that. I saw her choose it.
 
 *What you love,* my mother had asked her, *or what's right?*
 
-Aili looked at her sister for a long time. Then she smiled. It was a strange smile in her grey dead face, crooked and fond and exasperated, exactly like Lumi's.
+Aili looked at her sister. Then she smiled. It was a strange smile in her grey dead face, crooked and fond and exasperated, exactly like Lumi's.
 
 "You idiot," she said. "Of course I'm coming home."
 
@@ -182,7 +182,7 @@ I didn't know how. I didn't know what to say to a woman whose sister I'd drowned
 
 So I stood on the black sand and said nothing, and she sat in the bow and said nothing, and my mother set the pole against the river and pushed off.
 
-The boat slid out across the water. Lumi turned round in the bow and looked back at me. Her face in the blue light was white and set and very still.
+The boat slid out across the water. Lumi turned round in the bow and looked back at me. Her face in the blue light was white and set and unreadable.
 
 Then, just before the mist closed over them, she raised one hand.
 

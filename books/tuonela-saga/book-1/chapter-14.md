@@ -30,7 +30,7 @@ At the end of the passage there was a room so large I couldn't see the far side 
 
 It was full of beds.
 
-Not beds. Biers. Long, low platforms of pale wood, row after row after row, going away into the dark further than the light could reach. On every one of them, someone was sleeping. Men and women, old and young, all of them lying very still with their hands folded on their chests and their faces calm. They gave off that same grey light as the dead in the forest, but dimmer, softer, like embers banked for the night.
+Not beds. Biers. Long, low platforms of pale wood, row after row after row, going away into the dark further than the light could reach. On every one of them, someone was sleeping. Men and women, old and young, all of them lying with their hands folded on their chests and their faces calm. They gave off that same grey light as the dead in the forest, but dimmer, softer, like embers banked for the night.
 
 "The newly dead," the servant said. "They sleep here until they've let go."
 
@@ -48,7 +48,7 @@ She looked younger than I remembered. All the lines were gone. She looked like s
 
 I stopped walking.
 
-The servant stopped too, a little ahead of me. She didn't say anything. She waited.
+The servant stopped too, a little ahead of me, and waited.
 
 *Let her sleep, Lumi,* said my grandmother. *It'll only hurt you both.*
 
@@ -150,7 +150,7 @@ The cold came up through the floor of that room. It came up through my boots and
 
 He was waiting where he'd said he would be, at the foot of the hill, among the black birches.
 
-I came down out of the hall and saw him standing there, very tall and very still, with the frost back in his hair and his hands at his sides. He saw me, and his face did something. A crack in the ice. Relief, I'd have said, a day ago. A man who'd been afraid for me, and wasn't anymore.
+I came down out of the hall and saw him standing there, very tall, unmoving, with the frost back in his hair and his hands at his sides. He saw me, and his face did something. A crack in the ice. Relief, I'd have said, a day ago. A man who'd been afraid for me, and wasn't anymore.
 
 I walked down the hill towards him. I didn't take his hand.
 

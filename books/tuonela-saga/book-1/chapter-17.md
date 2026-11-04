@@ -116,7 +116,7 @@ Before she went, I asked her for something.
 
 "Sanni sang here for a hundred and nine nights. Your Lady keeps everything. Did she keep Sanni?"
 
-Aili looked at me for a long moment. Then something lit in her face, the way it always did when she was given something to find. I hadn't seen that look since before our mother died.
+Aili went quiet. Then something lit in her face, the way it always did when she was given something to find. I hadn't seen that look since before our mother died.
 
 "I'll look," she said.
 
@@ -126,7 +126,7 @@ He was standing at the end of the beach, by the water.
 
 He wasn't looking at me. He was looking up, past the white birches and the black, towards the long dark shape of his father's hall on the hill. And as I watched, the dead girl in grey, who had left with Aili, came back out of the trees alone and walked down to him and curtsied, and said something I couldn't hear.
 
-He stood very still for a moment. Then he nodded once.
+He stood there a moment. Then he nodded once.
 
 He walked up the beach towards the birches. He passed within ten paces of me. He didn't look at me, and I didn't speak to him, and he went on up the slope into the trees, tall and dark against the white trunks, alone.
 

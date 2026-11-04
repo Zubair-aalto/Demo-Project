@@ -100,7 +100,7 @@ The young man stared at me. Then his face crumpled again. "That I'm sorry," he s
 
 "It's not stupid," I said. "It's the kind of thing that matters."
 
-He looked at me for a long moment. Then, slowly, he stepped away from the door and came down the jetty and got into the boat.
+He stared at me. Then, slowly, he stepped away from the door and came down the jetty and got into the boat.
 
 He sat on the middle bench with his face in his hands. Halfway across, he stopped shaking. When we reached the far shore, he stepped out onto the black sand, and turned round, and looked at me.
 
@@ -122,9 +122,9 @@ I shrugged. I was tired. Not the cold, bone-deep tiredness from singing to the s
 
 "It's what you do," I said. "When someone's dying and they're frightened. You ask them what they want to say, and then you listen. It doesn't fix anything. But it gives them something to hold on to. Something to do with their hands, so to speak, while the rest of it happens." I looked at him. "Haven't you ever asked them?"
 
-He was quiet for a long time.
+He didn't answer straight away.
 
-"No," he said. "In nine hundred years. I never thought to."
+"No," he said. "In all that time. I never thought to."
 
 "What do you do, then? When they won't get in?"
 

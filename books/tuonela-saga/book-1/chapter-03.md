@@ -98,7 +98,7 @@ She hesitated. I didn't blame her. In her world, I was a story told to make chil
 
 But she gave them to me.
 
-I knelt in the bottom of the boat and took her hands between mine. They were so cold that even I could feel it, which was a strange thing, because I had not felt cold in nine hundred years. I am made of the stuff. It lives in my bones the way warmth lives in hers.
+I knelt in the bottom of the boat and took her hands between mine. They were so cold that even I could feel it, which was a strange thing, because I had never once felt cold. I am made of the stuff. It lives in my bones the way warmth lives in hers.
 
 That was the point. Cold goes where cold already is. It's the oldest law of winter.
 
@@ -118,7 +118,7 @@ That was the first rule I broke. There are many laws in Tuonela, and the oldest 
 
 "Don't thank me," I said, and stood, and picked up the pole again. "I need your hands to sing. That's all."
 
-She looked at me for a long moment, flexing her fingers, and I could see her not believing me.
+She flexed her fingers and studied me, and I could see her not believing me.
 
 "Of course," she said. "That's all."
 

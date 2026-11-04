@@ -54,7 +54,7 @@ It wasn't the laugh from the sauna. It wasn't any sound I'd ever heard her make.
 
 "No," I said. "I watched it from under the ice."
 
-She went very still.
+She stopped breathing.
 
 "Did she call for me?" Her voice had dropped almost to nothing. "At the end. Under the water. Did she call for me?"
 
@@ -126,7 +126,7 @@ I took her to the pool.
 
 She sang to the swan for three hours, sitting in the bow with her back to me. She didn't stop when the frost came up her arms. She didn't stop when it reached her throat. I sat in the stern with the pole across my knees and watched it climb her, and every part of me wanted to go to her and take the kantele out of her hands, and I didn't. She had told me not to touch her.
 
-When she finally stopped, she was so cold her lips were white. She put the kantele down in the bottom of the boat and sat very still with her hands in her lap, and didn't say anything at all.
+When she finally stopped, she was so cold her lips were white. She put the kantele down in the bottom of the boat and sat with her hands in her lap, and didn't say anything at all.
 
 I pushed off from the pool. Halfway down the river, I heard her start to shake.
 

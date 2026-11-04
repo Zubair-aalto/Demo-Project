@@ -18,7 +18,7 @@ He sat down. He looked at the bread as if it might bite him.
 
 "You tear off a piece," I said, "and you put butter on it, and you put it in your mouth. Very difficult. I'll show you." I did. He watched me. Then, very carefully, the way he did everything, he tore off a piece of the dark rye, and buttered it with exact precision to the very edges, and put it in his mouth.
 
-He chewed. He went very still.
+He chewed. He stopped chewing.
 
 "Well?" I said.
 
@@ -64,7 +64,7 @@ Neither of us moved. The fire ticked in the stove. My fingers were in his hair, 
 
 "Yes."
 
-He didn't say anything else. After a long moment, I took my hand away and stepped back, and he opened his eyes and sat up straight, and we were both very careful not to look at each other for the rest of the evening.
+That was all. After a while, I took my hand away and stepped back, and he opened his eyes and sat up straight, and we were both very careful not to look at each other for the rest of the evening.
 
 But I kept the comb. I put it in my coat pocket, beside the black feather.
 
@@ -120,7 +120,7 @@ So I told him about swimming. About the lake in July, when the top layer goes as
 
 "That's what I'd want," I said. "If I had one more summer. That. Just one night of it."
 
-He was quiet for a long time.
+He was quiet for a while.
 
 "I'd like to see it," he said at last. "The lake in summer."
 

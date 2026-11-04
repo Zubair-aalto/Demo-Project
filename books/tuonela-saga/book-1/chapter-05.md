@@ -92,7 +92,7 @@ In the other sat Tuoni.
 
 Lumi's fingers tightened on my sleeve.
 
-I don't know what she had expected. Something out of the stories, perhaps. A skull with a crown on it. A great dark shape with too many eyes. What she saw was an old man. Tall and thin, with a white beard to his belt and a face carved deep with lines, wearing a robe of plain grey wool. His hands, folded on the head of a staff, were long and spotted and very still. He looked like a village elder. He looked like someone's grandfather.
+I don't know what she had expected. Something out of the stories, perhaps. A skull with a crown on it. A great dark shape with too many eyes. What she saw was an old man. Tall and thin, with a white beard to his belt and a face carved deep with lines, wearing a robe of plain grey wool. His hands, folded on the head of a staff, were long and spotted and motionless. He looked like a village elder. He looked like someone's grandfather.
 
 Then he raised his eyes and looked at her, and she let go of my sleeve and took a step back.
 

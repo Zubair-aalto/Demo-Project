@@ -40,7 +40,7 @@ You can imagine the rest, I expect. Or you can't, which is probably fairer.
 
 By the village's count, we'd been gone eleven days. It had felt like a season. Time runs differently on the other side of the river; I've stopped trying to make it add up.
 
-You can't imagine old Kerttu's face when I knocked on her door in the morning with my sister behind me, alive. She looked at Aili for a long time without saying anything. Then she reached out and pinched her arm, very hard, and Aili yelped, and Kerttu said, "Hm," and went back inside and shut the door. Ten minutes later she came out again in her best headscarf and walked the whole length of the village telling everybody, loudly, that she had always known.
+You can't imagine old Kerttu's face when I knocked on her door in the morning with my sister behind me, alive. She looked at Aili without saying a word. Then she reached out and pinched her arm, very hard, and Aili yelped, and Kerttu said, "Hm," and went back inside and shut the door. Ten minutes later she came out again in her best headscarf and walked the whole length of the village telling everybody, loudly, that she had always known.
 
 You can't imagine Marja crying, or Pekka Holma going white and then red and then sitting down very suddenly in the snow. You can't imagine Eero, who was well again, all the fever gone, staring at Aili as if she were a ghost, and then asking her very seriously whether there were dogs in Tuonela.
 
@@ -186,7 +186,7 @@ The rider in the middle lifted one gloved hand and pointed. Not at me.
 
 At Kaamos.
 
-His hands, in mine, went very still.
+His hands, in mine, stopped shaking.
 
 "They followed me," he said quietly. "Out of the forest. For nine days. I hoped they'd lose interest."
 

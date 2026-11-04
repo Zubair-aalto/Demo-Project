@@ -188,7 +188,7 @@ I thought about Aili, curled by the stove, opening one eye.
 
 "Will you help me?"
 
-That seemed to surprise him. He looked at me for a long moment, and the frost on his lashes caught the green light.
+That seemed to surprise him. He didn't answer at once, and the frost on his lashes caught the green light.
 
 "I'll keep you alive," he said. "As long as I can. That's all I can promise."
 

@@ -22,7 +22,7 @@ She nodded so many times I worried for her neck. Her name was Marja, and two win
 
 I pulled on my mittens and let myself out.
 
-Outside, the kaamos had swallowed the world. It was the third week of polar night, when the sun gives up on us entirely and the sky over the lake turns the colour of a bruise and stays that way. At noon there would be an hour of blue, thin as watered milk. Now there was only snow, and the dark, and the stars burning very hard and very far away.
+Outside, the kaamos had swallowed the world. It was the second week of polar night, when the sun gives up on us entirely and the sky over the lake turns the colour of a bruise and stays that way. At noon there would be an hour of blue, thin as watered milk. Now there was only snow, and the dark, and the stars burning very hard and very far away.
 
 Snow squeaked under my boots. That sound means real cold, the kind that freezes the hairs inside your nose on the first breath. My breath hung in front of me and refused to leave.
 

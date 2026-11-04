@@ -16,7 +16,7 @@ She turned towards the boat as we came in. She had never done that before.
 
 "So have I," I said, before I could stop myself.
 
-Lumi looked back at me over her shoulder. She didn't say anything. She only held my gaze for a moment, and then she turned back to the swan and took the kantele out of its grey shawl and set it across her knees.
+Lumi looked back at me over her shoulder. She only held my gaze for a moment, and then she turned back to the swan and took the kantele out of its grey shawl and set it across her knees.
 
 She'd been different since the Shore of Waiting. Quieter. She'd stopped counting my lies out loud, though I suspected she was still counting them. And she touched me now. Small things. A hand on my arm when she stepped down into the boat. Her shoulder against mine as we sat by the stove. Her fingers laced through mine, walking up from the beach, as if it were the simplest thing in the world.
 

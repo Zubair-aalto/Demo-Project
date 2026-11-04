@@ -30,7 +30,7 @@ He went still.
 
 "Then come with me," I said. "If you're worried. Come and stand behind me and look terrifying. You're very good at it."
 
-He looked at me for a long moment. Then he put down the wood he was holding and picked up his coat.
+He weighed that. Then he put down the wood he was holding and picked up his coat.
 
 ---
 
@@ -88,7 +88,7 @@ My grandmother's grip tightened. "Aili?"
 
 "She drowned. Two weeks ago. Through the ice by the point." My voice didn't break. I was very proud of it. "I made a bargain. I sing to the swan for a year, and if she lives, Aili goes home."
 
-My grandmother was silent for a long time. Behind me, I heard Kaamos shift, very slightly, on the sand.
+My grandmother was silent. Behind me, I heard Kaamos shift, very slightly, on the sand.
 
 "Sanni made that bargain too," my grandmother said at last.
 
@@ -116,7 +116,7 @@ She turned away, back to the water, and folded her hands over her stomach, and l
 
 I walked back along the shore without seeing it.
 
-Kaamos walked beside me. Not behind me. Beside me. He didn't say anything for a long while, and neither did I, and the black sand squeaked very faintly under our boots, and the birches chimed, and the mist moved on the river.
+Kaamos walked beside me. Not behind me. Beside me. For a long while neither of us spoke, and the black sand squeaked very faintly under our boots, and the birches chimed, and the mist moved on the river.
 
 "Is it true?" I asked at last. "About Sanni?"
 
@@ -166,7 +166,7 @@ He didn't look away.
 
 "So I'm told."
 
-I laughed. I didn't mean to do that either. It came out of me shaky and wet and wrong, and I put my hand over my mouth, and he watched me with that river-coloured stillness, and he didn't say anything at all.
+I laughed. I didn't mean to do that either. It came out of me shaky and wet and wrong, and I put my hand over my mouth, and he watched me with that river-coloured stillness, and let me.
 
 "You didn't lie to me," I said through my fingers. "Not once. All of that, and you didn't lie."
 

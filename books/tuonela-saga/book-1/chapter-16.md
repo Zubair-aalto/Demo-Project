@@ -4,7 +4,7 @@
 
 On the first of the silent days, I ferried fourteen souls and asked every one of them what they wanted someone to know, and didn't hear a word of the answers.
 
-I was listening to something else. I couldn't help it. Even out on the river, even with the mist thick round the boat and the jetty doors opening and closing on the near shore, I could hear the house. I could hear her moving in it. The bench creaking. The kettle. The long silences when she was sitting very still, which were the worst, because I knew what she was thinking about in them.
+I was listening to something else. I couldn't help it. Even out on the river, even with the mist thick round the boat and the jetty doors opening and closing on the near shore, I could hear the house. I could hear her moving in it. The bench creaking. The kettle. The long silences when she wasn't moving at all, which were the worst, because I knew what she was thinking about in them.
 
 *Was any of it real?*
 
@@ -40,7 +40,7 @@ So I told her.
 
 I hadn't meant to. I'd meant to say I was sorry, if I'd meant anything. But she stood there with her hands folded and her headscarf tied tight under her chin and her eyes never leaving my face, and I found that I couldn't say anything less than all of it. The four nights. The voice. The lantern. The thin place by the point.
 
-When I'd finished, she didn't say anything for a long time.
+When I'd finished, she said nothing at all.
 
 Then she said, "Hm," the way I'd once heard old Kerttu say it through the ice of the bay, and looked back out at the river.
 
@@ -72,7 +72,7 @@ I waited.
 
 "Do you?" She held my eyes. "Then don't ask her to forgive you. She would, eventually. That's the trouble. She'd forgive you because it's the right thing to do, and it would cost her, and she'd never say."
 
-I stood very still on the black sand.
+I didn't move.
 
 "Then what do I do?"
 
@@ -126,7 +126,7 @@ She looked up. She didn't seem surprised.
 
 "Every night. Until she's white." I swallowed. "She won't let me touch her until we're halfway down the river. Then she holds her hand out behind her without turning round."
 
-Aili was quiet for a long time.
+Aili rolled the edge of the scroll between her fingers.
 
 "She'll come round," she said at last. "Or she won't. I don't know which. I'm not sure she does." She pulled the next scroll towards her and unrolled it, and bent her head over it again. "But Ferryman."
 

@@ -50,7 +50,7 @@ It isn't a sound you notice, the chiming. It's always there, the way your own he
 
 I opened my eyes.
 
-The white forest was silent. The glass leaves hung still on their branches, every one of them, though I could feel the faint breeze against my face. And the pale lights of the wandering dead, which I'd seen among those trees every night for nine hundred years, were gone. All of them. As if they had fled.
+The white forest was silent. The glass leaves hung still on their branches, every one of them, though I could feel the faint breeze against my face. And the pale lights of the wandering dead, which I'd seen among those trees every night of my life, were gone. All of them. As if they had fled.
 
 Then, up the slope, where the white birches met the black, a light I didn't know.
 
@@ -66,7 +66,7 @@ Towards the warmth.
 
 I heard the beam drop into place. I didn't wait for anything else.
 
-The hungry dead don't live on this shore. They're the ones who never let go. The ones who died raging, or starving, or so afraid of the dark that they fought the river all the way across and arrived with nothing left but the fighting. My father keeps them beyond the black birches, in the deep forest where no light reaches, and they never cross that line. They can't. The black birches won't let them. They've held for nine hundred years.
+The hungry dead don't live on this shore. They're the ones who never let go. The ones who died raging, or starving, or so afraid of the dark that they fought the river all the way across and arrived with nothing left but the fighting. My father keeps them beyond the black birches, in the deep forest where no light reaches, and they never cross that line. They can't. The black birches won't let them. They've held since before I was made.
 
 They weren't holding now.
 
@@ -112,7 +112,7 @@ She didn't answer me. She put her mouth close to her own hands, close to the wou
 
 She didn't stop.
 
-I felt it go into me. Her warmth. It went in through her hands and into the wound like a fire lit in an empty house, and it hurt, it hurt more than the claws had, and I'd never felt anything so good in nine hundred years. I felt the edges of the wound draw together. I felt the black water slow, and slow, and stop. I felt the cold go out of her and into me in a long, terrible pull, and I couldn't stop it, I couldn't stop her, I didn't have the strength to take her hands away.
+I felt it go into me. Her warmth. It went in through her hands and into the wound like a fire lit in an empty house, and it hurt, it hurt more than the claws had, and I'd never felt anything so good in my long life. I felt the edges of the wound draw together. I felt the black water slow, and slow, and stop. I felt the cold go out of her and into me in a long, terrible pull, and I couldn't stop it, I couldn't stop her, I didn't have the strength to take her hands away.
 
 And I felt something else go into me with her song.
 
@@ -136,11 +136,11 @@ She didn't touch me.
 
 It was true. It was all true. That was the trouble with it.
 
-She looked at me for a long time. Then she nodded, slowly, and got to her feet, and swayed. I caught her. I drew the cold out of her hands, right there on the beach, with the green mist settling around us, and she let me. She didn't say anything. She didn't look at me while I did it.
+She searched my face. Then she nodded, slowly, and got to her feet, and swayed. I caught her. I drew the cold out of her hands, right there on the beach, with the green mist settling around us, and she let me. She was silent. She didn't look at me while I did it.
 
 When she'd gone into the house, I walked up the beach alone, to the place where the white birches met the black.
 
-The line had held for nine hundred years. Nothing in Tuonela could break it. Nothing, except one.
+The line had always held. Nothing in Tuonela could break it. Nothing, except one.
 
 One of the black birches was down. It lay across the path with its smoked-glass leaves shattered on the ground around it, and its trunk hadn't fallen. It had been cut. Cleanly. With a single stroke, at the height of a tall man's hand.
 

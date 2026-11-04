@@ -64,7 +64,7 @@ My heart did something painful.
 
 "She sang."
 
-I waited. She didn't say anything else. The leaves chimed. Out on the river, the mist drifted in long, slow banks.
+I waited. Nothing else came. The leaves chimed. Out on the river, the mist drifted in long, slow banks.
 
 "My lady," I said carefully. "Why are you here?"
 
@@ -138,7 +138,7 @@ He took his hand away.
 
 "She did."
 
-He looked at me for a long time. I counted my breaths. I got to eleven.
+He didn't answer. I counted my breaths. I got to eleven.
 
 "It means," he said, "that you should eat something. And then we'll go upriver. And you'll try the strings."
 

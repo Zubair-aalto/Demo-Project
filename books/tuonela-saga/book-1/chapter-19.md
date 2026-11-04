@@ -54,7 +54,7 @@ I got up from the table. I walked to the window and stood there with my back to 
 
 "But I'm going to sing on midwinter night. And you're going to keep me alive while I do it." I turned around. "And after that, if we're both still here, we'll see."
 
-He looked at me for a long moment. Then he nodded once, the way his mother did, as if we'd agreed the price of fish.
+He held my eyes. Then he nodded once, the way his mother did, as if we'd agreed the price of fish.
 
 It was the most hopeful thing I'd felt in five days.
 
@@ -70,7 +70,7 @@ She spread it on the table. A scroll of birch bark, very old, rolled so tightly 
 
 "She dictated it," Aili said. "Every night, after she sang, she went up to the hall and told the Lady's scribes what she'd found. Everything. Every verse. She wanted it kept, in case she didn't finish." Aili's finger traced the lines, quick and sure, the way it always moved over a page. "It's all here. The whole song. Every word of it."
 
-Kaamos had come in behind her. He stood at the end of the table, looking down at the faded brown lines, and his face had gone very still.
+Kaamos had come in behind her. He stood at the end of the table, looking down at the faded brown lines, and his face had gone blank.
 
 "She never told me," he said.
 
@@ -82,9 +82,9 @@ I bent close and read it aloud.
 
 "*I have found all of it now. I know why it fails. It was never meant for one voice. It is a crossing-song, like the one that opens the river. One must sing it from the warm shore and one from the cold, and the two voices meet in the middle, over the water, and that is where she lives. I have no one to sing the other half. I will sing it alone tomorrow, and I think it will be the end of me. Do not tell the Ferryman. He would try to sing it with me, and he would only make her worse, because he has no warmth to meet me with. He is all cold. He cannot help it. Tell him I was glad of the sauna.*"
 
-Nobody said anything for a long time.
+Nobody spoke.
 
-I looked up at Kaamos. He was standing very still at the end of the table, and his face was wet. The frost had melted out of his hair again. I hadn't seen it happen.
+I looked up at Kaamos. He was standing at the end of the table, and his face was wet. The frost had melted out of his hair again. I hadn't seen it happen.
 
 "*He has no warmth to meet me with,*" I said quietly.
 
@@ -112,7 +112,7 @@ I had to teach him to breathe first.
 
 "You're singing from your throat," I told him, on the first night, after he'd stopped for the ninth time. "Like you're afraid of it. It has to come from lower down. Here." I leaned across and put my hand flat on his stomach, just under his ribs, before I'd thought about it. "Breathe in. Push my hand out."
 
-He went very still under my palm.
+He froze under my palm.
 
 "Breathe," I said. "You keep forgetting."
 
