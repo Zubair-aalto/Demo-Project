@@ -151,6 +151,6 @@ POV: **dual first person, past tense** (Lumi + Kaamos) — popular in the genre.
 
 ## 8. Open decisions
 
-- [ ] **Spice level** (closed door / moderate / open door) — affects category, cover and audience
-- [ ] Pen name
-- [ ] Approve voice sample (next step)
+- [x] **Spice level:** moderate (a few on-page scenes, not graphic) — chosen by author
+- [x] Pen name: **Aava Halla** (proposed by Claude, delegated by author; no existing author found under this name in a web search)
+- [ ] Approve voice sample → `voice-sample-v1.md`
