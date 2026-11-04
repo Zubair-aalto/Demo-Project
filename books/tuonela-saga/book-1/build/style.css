@@ -1,0 +1,10 @@
+body { font-family: serif; line-height: 1.45; margin: 0 4%; }
+h1 { text-align: center; font-size: 1.6em; margin: 3em 0 0.3em; page-break-before: always; letter-spacing: 0.08em; font-variant: small-caps; }
+h2 { text-align: center; font-size: 1em; font-style: italic; font-weight: normal; margin: 0 0 2.5em; }
+p { margin: 0; text-indent: 1.3em; text-align: justify; }
+h1 + p, h2 + p, hr + p, blockquote p, table p { text-indent: 0; }
+hr { border: 0; text-align: center; margin: 1.4em 0; }
+hr::after { content: "❄"; font-size: 1em; }
+table { margin: 1em auto; border-collapse: collapse; }
+td, th { padding: 0.2em 0.8em; text-align: left; }
+.title, .subtitle, .author { text-align: center; }

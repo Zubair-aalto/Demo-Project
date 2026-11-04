@@ -1,4 +1,4 @@
-# Copyright
+# Copyright {.unnumbered}
 
 *The Ferryman's Bargain*
 Songs of the Black River, Book One
