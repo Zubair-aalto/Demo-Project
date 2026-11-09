@@ -46,13 +46,15 @@ Paste into the description box. KDP allows basic formatting; bold the first two 
 ## Keywords (7 boxes, up to 50 characters each)
 Readers search by trope. Mix trope phrases with setting phrases. Don't repeat words already in the title or series name. **Don't** use Amazon programme names (e.g. "Kindle Unlimited"), "free", or other authors' names or titles; KDP's keyword rules forbid them.
 
-1. `enemies to lovers fantasy romance`
-2. `slow burn romantasy morally grey hero`
-3. `dark fantasy romance death god underworld`
-4. `finnish mythology kalevala fantasy`
-5. `nordic folklore retelling winter fantasy`
+1. `slow burn fantasy romance`
+2. `morally grey hero dark romantasy`
+3. `dark fantasy romance underworld god`
+4. `finnish mythology fantasy romance`
+5. `nordic folklore winter fantasy`
 6. `bargain with a god forbidden love`
-7. `new adult romantasy series black swan magic`
+7. `ferryman of the dead healer heroine`
+
+**v2, 2026-11-09:** KDP rejected v1 for keywords that "may cause a misleading customer experience" (no specific keyword named). Removed: `kalevala` (title of another book), `black swan` (title of other books/films), `new adult` (the book is listed as adult) and `enemies to lovers` (not the book's main trope).
 
 **Limit:** these are informed by trope and competitor research, **not** checked against live Amazon search suggestions (Amazon blocks automated access). Spend 5 minutes typing the start of each into Amazon's Kindle search bar and swap any phrase that brings up no autocomplete suggestion. The skill's listing check treats them as content fit, not verified search demand.
 

@@ -41,7 +41,7 @@ To save the man she loves, Lumi will have to cross the frozen sea, see a lie fro
 ## Keywords (7)
 1. `second chance romance fantasy forgiveness`
 2. `morally grey hero dark romantasy series`
-3. `finnish mythology kalevala sampo fantasy`
+3. `finnish mythology sampo magic fantasy`
 4. `nordic folklore winter fantasy romance`
 5. `slow burn fantasy romance found family`
 6. `death god son mortal hero romance`
