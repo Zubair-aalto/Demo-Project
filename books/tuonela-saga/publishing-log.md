@@ -9,3 +9,4 @@
 - Paperback / hardcover: not created (ebook-only decision).
 - Next: wait for the "Live" email (up to 72 h); confirm tax interview (W-8BEN) and bank details; check the live listing; set up Author Central; plan the €0 launch; start Book 2.
 - **2026-11-06 / 11-08**: returned to Draft twice. **2026-11-09**: KDP email: keywords "may cause a misleading customer experience"; resubmit within 5 days. Keywords replaced with v2 (see `book-1/kdp-listing.md`); Book 2's `kalevala` keyword removed pre-emptively.
+- **2026-11-11**: Bookshelf shows **BLOCKED**. KDP email: submission not accepted because the book "might result in a disappointing customer experience" (no specifics; refers to Terms and Conditions). Next: one polite reply asking for the specific reason; no new listing of the same book; Book 2 on hold.
