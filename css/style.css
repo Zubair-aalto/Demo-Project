@@ -1,4 +1,5 @@
 :root {
+  color-scheme: dark;
   --bg: #070b18;
   --ink: #eef2fb;
   --muted: #a8b2c8;
@@ -383,3 +384,96 @@ body.past-hero .scene-veil { background-color: rgba(7, 11, 24, 0.5); }
   .hero-badges b { font-size: 17px; }
   .hero-badges span { font-size: 11.5px; line-height: 1.35; }
 }
+
+/* =========================================================
+   Photo-real layer (v2)
+   ========================================================= */
+.photo-bg {
+  position: fixed; inset: -60px; z-index: -3;
+  background: #0a0d18 url('../assets/img/hero-helsinki-night.jpg') center 60% / cover no-repeat;
+  transform: scale(1.08); will-change: transform;
+}
+.scene-veil { z-index: -2; }
+#scene { z-index: -1; pointer-events: none; }
+.scene-veil {
+  background:
+    radial-gradient(90% 90% at 0% 55%, rgba(6, 9, 20, 0.88), rgba(6, 9, 20, 0.35) 60%, rgba(6, 9, 20, 0.15) 80%),
+    linear-gradient(180deg, rgba(6, 9, 20, 0.35), rgba(6, 9, 20, 0) 30%, rgba(6, 9, 20, 0.7));
+}
+body.past-hero .scene-veil { background-color: rgba(6, 9, 20, 0.72); }
+
+/* Hero with floating 3D photo card */
+.hero { gap: 40px; }
+.hero-copy { position: relative; z-index: 1; }
+.hero-card {
+  position: absolute; right: max(16px, calc((100vw - 1200px) / 2)); top: 50%;
+  width: min(440px, 34vw); margin: 0;
+  border-radius: 22px; overflow: hidden; border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 40px 90px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(255, 194, 26, 0.12), 0 0 70px rgba(255, 194, 26, 0.18);
+  transform: translateY(-40%) perspective(1100px) rotateY(-14deg) rotateX(4deg);
+  transform-style: preserve-3d;
+  animation: cardIn 1.2s .3s cubic-bezier(.2,.8,.2,1) both, float 7s 1.5s ease-in-out infinite;
+}
+.hero-card img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+.hero-card figcaption {
+  position: absolute; left: 14px; right: 14px; bottom: 14px; padding: 14px 16px; border-radius: 14px;
+  background: rgba(8, 12, 26, 0.7); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.14); display: grid; gap: 2px; font-size: 13.5px; color: var(--muted);
+  transform: translateZ(40px);
+}
+.hero-card figcaption b { font: 700 17px/1.2 var(--display); color: var(--ink); }
+.hero-card em { font-style: normal; color: var(--yellow); font-weight: 700; }
+.hero-card .live { display: inline-flex; align-items: center; gap: 7px; font-size: 12px; color: var(--aurora); font-weight: 600; }
+@keyframes cardIn { from { opacity: 0; transform: translateY(-30%) perspective(1100px) rotateY(-35deg) rotateX(8deg) translateX(80px); } }
+@keyframes float {
+  0%, 100% { transform: translateY(-40%) perspective(1100px) rotateY(-14deg) rotateX(4deg); }
+  50% { transform: translateY(-43%) perspective(1100px) rotateY(-10deg) rotateX(2deg); }
+}
+@media (max-width: 1020px) {
+  .hero { flex-direction: column; align-items: stretch; }
+  .hero-card { position: relative; right: auto; top: auto; width: min(520px, 100% - 32px); margin: 8px auto 0;
+    transform: perspective(1100px) rotateX(6deg); animation: cardIn 1.2s .3s both; }
+  @keyframes cardIn { from { opacity: 0; transform: perspective(1100px) rotateX(25deg) translateY(40px); } }
+}
+@media (prefers-reduced-motion: reduce) { .hero-card { animation: none; } }
+
+/* City tour photo */
+.ideas-photo { width: calc(100% + 56px); max-width: none; margin: -28px -28px 22px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--radius) var(--radius) 0 0; }
+
+/* Fleet: 3D photo carousel */
+.fleet-stage {
+  position: relative; min-height: 460px; overflow: hidden; perspective: 1500px; perspective-origin: 50% 40%;
+  display: grid; place-items: center; cursor: grab; touch-action: pan-y; user-select: none;
+  background: radial-gradient(70% 60% at 50% 55%, rgba(255,194,26,.10), transparent 70%);
+}
+.fleet-stage:active { cursor: grabbing; }
+.fleet-ring { position: relative; width: 340px; height: 230px; transform-style: preserve-3d; --r: 420px; }
+.slide {
+  position: absolute; inset: 0; margin: 0; border-radius: 16px; overflow: hidden;
+  transform: rotateY(calc(var(--i) * (360deg / 7))) translateZ(var(--r));
+  backface-visibility: hidden; -webkit-backface-visibility: hidden;
+  border: 1px solid rgba(255,255,255,.14); background: #0b0f1c;
+  box-shadow: 0 30px 60px rgba(0,0,0,.55);
+  filter: brightness(.45) saturate(.7); transition: filter .5s, border-color .5s, box-shadow .5s;
+}
+.slide.active { filter: none; border-color: rgba(255,194,26,.6); box-shadow: 0 30px 70px rgba(0,0,0,.6), 0 0 50px rgba(255,194,26,.25); }
+.slide img { width: 100%; height: 100%; object-fit: cover; pointer-events: none; }
+.slide figcaption {
+  position: absolute; left: 0; right: 0; bottom: 0; padding: 30px 14px 12px; display: grid;
+  background: linear-gradient(transparent, rgba(4,6,14,.88)); font-size: 12.5px; color: var(--muted);
+}
+.slide figcaption b { font: 700 16px/1.2 var(--display); color: #fff; }
+.slide .credit { position: absolute; top: 8px; right: 10px; font-size: 10px; color: rgba(255,255,255,.65); text-shadow: 0 1px 4px #000; }
+.car-arrow {
+  position: absolute; top: 50%; transform: translateY(-50%); z-index: 2; width: 46px; height: 46px; border-radius: 50%;
+  border: 1px solid var(--line); background: rgba(9,13,28,.7); color: var(--ink); font-size: 26px; line-height: 1; cursor: pointer;
+  backdrop-filter: blur(8px); transition: background .2s;
+}
+.car-arrow:hover { background: var(--yellow); color: #1a1300; }
+.car-arrow.prev { left: 14px; } .car-arrow.next { right: 14px; }
+@media (max-width: 900px) { .fleet-stage { min-height: 330px; } }
+@media (max-width: 520px) { .fleet-ring { width: 240px; height: 165px; } .car-arrow { width: 40px; height: 40px; } }
+.copy small { display: inline-block; margin-top: 6px; opacity: .8; }
+.hero-card { background: rgba(8, 12, 26, 0.85); }
+.hero-card figcaption { position: static; border: 0; border-radius: 0; background: transparent; padding: 14px 18px 16px; backdrop-filter: none; }
+@media (min-width: 901px) { .fleet-ring { width: 420px; height: 280px; } }

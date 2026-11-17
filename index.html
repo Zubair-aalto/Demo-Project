@@ -32,6 +32,7 @@
   </script>
 </head>
 <body>
+  <div class="photo-bg" aria-hidden="true"></div>
   <canvas id="scene" aria-hidden="true"></canvas>
   <div class="scene-veil" aria-hidden="true"></div>
   <div id="progress" aria-hidden="true"></div>
@@ -74,6 +75,14 @@
           <li><b>€50</b><span>Fixed price HEL → city centre</span></li>
         </ul>
       </div>
+      <figure class="hero-card" aria-label="A HallureDrop taxi in Helsinki">
+        <img src="assets/img/hd-taxi.jpg" alt="Yellow HallureDrop taxi parked in central Helsinki" fetchpriority="high" />
+        <figcaption>
+          <span class="live"><span class="dot"></span> Available now</span>
+          <b>Helsinki Airport → City</b>
+          <span>Fixed price <em>€50</em> · 1 h free waiting</span>
+        </figcaption>
+      </figure>
       <a class="scroll-hint" href="#steps" aria-label="Scroll down"><span></span></a>
     </section>
 
@@ -237,6 +246,7 @@
             <div class="big-price"><strong>€50<small>/hour</small></strong><span>minimum 2 hours · incl. VAT</span></div>
           </header>
           <div class="glass ideas reveal">
+            <img class="ideas-photo" src="assets/img/helsinki-cathedral-tram.jpg" alt="Helsinki Cathedral and Senate Square with a tram passing" loading="lazy" />
             <h3>Ideas for your tour</h3>
             <p>A 2-hour drive covers the main sights. With 3–4 hours you have time to walk around and stop for coffee.</p>
             <ul class="chips">
@@ -262,13 +272,15 @@
         <header class="sec-head reveal">
           <p class="eyebrow">Our fleet</p>
           <h2>Pick the car that fits <span class="grad">your group.</span></h2>
-          <p class="sub">Every category can be booked by anyone. Drag the car to spin it.</p>
+          <p class="sub">Every category can be booked by anyone. Spin the carousel to compare cars.</p>
         </header>
         <div id="fleet-tabs" class="fleet-tabs reveal" role="tablist" aria-label="Vehicle categories"></div>
         <div class="fleet glass reveal">
-          <div class="fleet-stage">
-            <canvas id="fleet-canvas" aria-label="3D model of the selected vehicle category"></canvas>
-            <span class="drag-hint">⟲ drag to rotate</span>
+          <div class="fleet-stage" id="fleet-stage" tabindex="0" aria-label="Vehicle carousel. Use arrow keys or drag to browse.">
+            <div class="fleet-ring" id="fleet-ring"></div>
+            <button class="car-arrow prev" id="fleet-prev" aria-label="Previous vehicle">‹</button>
+            <button class="car-arrow next" id="fleet-next" aria-label="Next vehicle">›</button>
+            <span class="drag-hint">⟷ drag or swipe to spin</span>
           </div>
           <div class="fleet-info">
             <h3 id="fleet-name">Economy Sedan</h3>
@@ -435,7 +447,8 @@
         </ul>
       </div>
     </section>
-    <p class="wrap copy">© <span id="year">2026</span> HallureDrop Oy · Business ID 3354281-8. All rights reserved.</p>
+    <p class="wrap copy">© <span id="year">2026</span> HallureDrop Oy · Business ID 3354281-8. All rights reserved.<br />
+      <small>Background photo: Wassim Chouak / Unsplash. Vehicle photos via Unsplash (credited on each photo); vehicles shown are examples of each category.</small></p>
   </footer>
 
   <!-- ============ BOOKING DIALOG ============ -->

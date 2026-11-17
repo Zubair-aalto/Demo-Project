@@ -1,64 +1,47 @@
-// Interactive 3D showroom for the 7 vehicle categories.
-import * as THREE from 'three';
-import { makeCar } from './car.js';
+// 3D photo carousel of the 7 vehicle categories (CSS 3D transforms, drag / swipe / tabs / arrows).
 import { VEHICLES, eur } from './data.js';
 
-const canvas = document.getElementById('fleet-canvas');
-const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
-renderer.setPixelRatio(Math.min(devicePixelRatio, 1.75));
-renderer.toneMapping = THREE.ACESFilmicToneMapping;
-renderer.shadowMap.enabled = true;
+const $ = (s) => document.querySelector(s);
+const ring = $('#fleet-ring');
+const stage = $('#fleet-stage');
+const N = VEHICLES.length;
+const STEP = 360 / N;
 
-const scene = new THREE.Scene();
-const camera = new THREE.PerspectiveCamera(32, 1, 0.1, 100);
-camera.position.set(8.5, 3.6, 8.5);
+ring.innerHTML = VEHICLES.map((v, i) => `
+  <figure class="slide" data-i="${i}" style="--i:${i}">
+    <img src="${v.photo}" alt="${v.name} — ${v.model}" loading="${i < 2 ? 'eager' : 'lazy'}" draggable="false" />
+    <figcaption><b>${v.name}</b><span>${v.model}</span></figcaption>
+    <small class="credit">Photo: ${v.credit} / Unsplash</small>
+  </figure>`).join('');
 
-scene.add(new THREE.HemisphereLight(0xdfe8ff, 0x20180a, 0.9));
-const key = new THREE.DirectionalLight(0xffffff, 2.2);
-key.position.set(5, 9, 6);
-key.castShadow = true;
-key.shadow.mapSize.set(1024, 1024);
-Object.assign(key.shadow.camera, { left: -5, right: 5, top: 5, bottom: -5 });
-scene.add(key);
-const rim = new THREE.DirectionalLight(0xffc21a, 1.2);
-rim.position.set(-6, 3, -6);
-scene.add(rim);
-const fill = new THREE.PointLight(0x6f8cff, 20, 20);
-fill.position.set(-4, 2, 5);
-scene.add(fill);
+const tabs = $('#fleet-tabs');
+tabs.innerHTML = VEHICLES.map((v, i) =>
+  `<button class="fleet-tab" role="tab" data-i="${i}" aria-selected="false">${v.name}</button>`).join('');
 
-// Turntable
-const table = new THREE.Group();
-scene.add(table);
-const disc = new THREE.Mesh(
-  new THREE.CylinderGeometry(3.6, 3.7, 0.18, 64),
-  new THREE.MeshStandardMaterial({ color: 0x141824, metalness: 0.4, roughness: 0.45 })
-);
-disc.position.y = -0.09;
-disc.receiveShadow = true;
-table.add(disc);
-const ring = new THREE.Mesh(
-  new THREE.TorusGeometry(3.65, 0.03, 8, 96),
-  new THREE.MeshStandardMaterial({ color: 0xffc21a, emissive: 0xffc21a, emissiveIntensity: 2 })
-);
-ring.rotation.x = Math.PI / 2;
-table.add(ring);
+let rot = 0;        // current ring rotation (deg)
+let target = 0;     // target rotation
+let index = 0;
 
-let current = null;
-let target = null;
-let swapT = 1;
-
-function show(id) {
-  const v = VEHICLES.find((x) => x.id === id) || VEHICLES[0];
-  target = makeCar({ shape: v.shape, color: v.color, sign: true, lights: true });
-  target.scale.setScalar(0.001);
-  table.add(target);
-  swapT = 0;
-  updatePanel(v);
+function radius() {
+  const w = ring.querySelector('.slide').offsetWidth;
+  return Math.round(w / 2 / Math.tan(Math.PI / N)) + 40;
 }
+function layout() {
+  const r = radius();
+  ring.style.setProperty('--r', `${r}px`);
+}
+new ResizeObserver(layout).observe(stage);
+layout();
 
-function updatePanel(v) {
-  const $ = (s) => document.querySelector(s);
+function select(i, spin = true) {
+  index = ((i % N) + N) % N;
+  if (spin) {
+    // rotate the shortest way to the chosen slide
+    const want = -index * STEP;
+    let d = ((want - target) % 360 + 540) % 360 - 180;
+    target += d;
+  }
+  const v = VEHICLES[index];
   $('#fleet-name').textContent = v.name;
   $('#fleet-model').textContent = v.model;
   $('#fleet-desc').textContent = v.desc;
@@ -72,69 +55,57 @@ function updatePanel(v) {
   $('#fleet-air').textContent = eur(v.airport);
   $('#fleet-hour').textContent = eur(v.hourly) + ' / h';
   $('#fleet-book').dataset.vehicle = v.id;
-  document.querySelectorAll('.fleet-tab').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.id === v.id)));
+  document.querySelectorAll('.fleet-tab').forEach((b) => b.setAttribute('aria-selected', String(+b.dataset.i === index)));
+  ring.querySelectorAll('.slide').forEach((s) => s.classList.toggle('active', +s.dataset.i === index));
 }
 
-// Drag to rotate
-let dragging = false, lastX = 0, spinVel = 0.25, userRot = 0;
-canvas.addEventListener('pointerdown', (e) => { dragging = true; lastX = e.clientX; canvas.setPointerCapture(e.pointerId); });
-canvas.addEventListener('pointermove', (e) => {
+tabs.addEventListener('click', (e) => { const b = e.target.closest('.fleet-tab'); if (b) select(+b.dataset.i); });
+ring.addEventListener('click', (e) => { const s = e.target.closest('.slide'); if (s && !moved) select(+s.dataset.i); });
+$('#fleet-prev').addEventListener('click', () => select(index - 1));
+$('#fleet-next').addEventListener('click', () => select(index + 1));
+stage.addEventListener('keydown', (e) => {
+  if (e.key === 'ArrowLeft') select(index - 1);
+  if (e.key === 'ArrowRight') select(index + 1);
+});
+
+// Drag / swipe to spin; snaps to the nearest car on release
+let dragging = false, startX = 0, startRot = 0, moved = false;
+stage.addEventListener('pointerdown', (e) => {
+  if (e.target.closest('button')) return;
+  dragging = true; moved = false; startX = e.clientX; startRot = target;
+  stage.setPointerCapture(e.pointerId);
+});
+stage.addEventListener('pointermove', (e) => {
   if (!dragging) return;
-  const d = (e.clientX - lastX) * 0.01;
-  userRot += d; spinVel = d * 30; lastX = e.clientX;
+  const dx = e.clientX - startX;
+  if (Math.abs(dx) > 4) moved = true;
+  target = startRot + dx * 0.25;
 });
-canvas.addEventListener('pointerup', () => { dragging = false; });
+const end = () => {
+  if (!dragging) return;
+  dragging = false;
+  const i = Math.round(-target / STEP);
+  target = -i * STEP;
+  select(i, false);
+};
+stage.addEventListener('pointerup', end);
+stage.addEventListener('pointercancel', end);
 
-function resize() {
-  const r = canvas.getBoundingClientRect();
-  renderer.setSize(r.width, r.height, false);
-  camera.aspect = r.width / r.height;
-  camera.position.setLength(r.width < 520 ? 17 : 14.5);
-  camera.lookAt(0, 0.7, 0);
-  camera.updateProjectionMatrix();
-}
-new ResizeObserver(resize).observe(canvas);
+// Smooth animation + gentle 3D tilt toward the pointer
+let tiltX = 0, tiltY = 0, tx = 0, ty = 0;
+stage.addEventListener('pointermove', (e) => {
+  const r = stage.getBoundingClientRect();
+  tx = ((e.clientY - r.top) / r.height - 0.5) * -6;
+  ty = ((e.clientX - r.left) / r.width - 0.5) * 8;
+});
+stage.addEventListener('pointerleave', () => { tx = ty = 0; });
 
-let inView = false;
-new IntersectionObserver(([e]) => { inView = e.isIntersecting; }, { rootMargin: '100px' }).observe(canvas);
-
-const clock = new THREE.Clock();
 function tick() {
+  rot += (target - rot) * 0.12;
+  tiltX += (tx - tiltX) * 0.08;
+  tiltY += (ty - tiltY) * 0.08;
+  ring.style.transform = `translateZ(calc(var(--r) * -1)) rotateX(${tiltX - 4}deg) rotateY(${rot + tiltY}deg)`;
   requestAnimationFrame(tick);
-  const dt = Math.min(clock.getDelta(), 0.05);
-  if (!inView) return;
-  if (!dragging) { spinVel += (0.25 - spinVel) * 0.03; userRot += spinVel * dt; }
-  table.rotation.y = userRot;
-
-  if (swapT < 1) {
-    swapT = Math.min(1, swapT + dt * 2.2);
-    const e = 1 - Math.pow(1 - swapT, 3);
-    if (current) {
-      current.scale.setScalar(Math.max(0.001, 1 - e));
-      current.position.y = e * 0.6;
-    }
-    target.scale.setScalar(Math.max(0.001, e));
-    target.position.y = (1 - e) * -0.4;
-    if (swapT === 1) {
-      if (current) {
-        table.remove(current);
-        current.traverse((o) => { if (o.isMesh) { o.geometry.dispose(); } });
-      }
-      current = target; target = null;
-    }
-  }
-  renderer.render(scene, camera);
 }
-
-// Tabs
-const tabs = document.getElementById('fleet-tabs');
-tabs.innerHTML = VEHICLES.map((v) =>
-  `<button class="fleet-tab" role="tab" data-id="${v.id}" aria-selected="false">${v.name}</button>`).join('');
-tabs.addEventListener('click', (e) => {
-  const b = e.target.closest('.fleet-tab');
-  if (b && swapT >= 1) show(b.dataset.id);
-});
-
-resize();
-show('eco');
+select(0);
 tick();

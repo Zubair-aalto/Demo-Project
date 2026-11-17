@@ -3,8 +3,9 @@
 A 3D, single-page redesign of [halluredrop.com](https://halluredrop.com/) (Helsinki taxi & airport transfers). It uses all the content from the current site: services, fleet, per-km price tiers, fixed airport fares, hourly city-tour prices, FAQs, cancellation and waiting policies, and company details.
 
 ## Features
-- **Full-page 3D scene (Three.js):** a HallureDrop taxi drives through a snowy Helsinki night with lit city blocks, street lamps, a cathedral landmark, an aircraft on approach to HEL and an aurora. The camera moves between viewpoints as you scroll, with bloom on desktop.
-- **3D fleet showroom:** all 7 vehicle categories (Economy Sedan → Luxury Van) on a turntable you can drag to rotate, with specs and prices for each.
+- **Photo-real 3D hero:** a real snowy Helsinki night photo (Kluuvi) with mouse and scroll parallax, three depth layers of WebGL snow (Three.js), and the HallureDrop branded taxi photo on a floating 3D card.
+- **3D fleet carousel:** real photos of all 7 vehicle categories (Economy Sedan → Luxury Van) on a rotating 3D ring. Drag, swipe, use the arrow keys or click a tab; specs and prices update for each car.
+- **City tour:** uses the HallureDrop photo of Helsinki Cathedral and Senate Square.
 - **Live fare estimator:** distance rides (one per-km rate for the whole trip by length band, plus minimum fare), fixed airport → city-centre fares, hourly city tours, child seats (€10) and return trips.
 - **Booking request:** a form that sends the ride details to HallureDrop on WhatsApp (+358 45 1166306) or by email, with a link to book and pay online on the current site.
 - Responsive, keyboard accessible and respects `prefers-reduced-motion`. No build step.
@@ -21,8 +22,11 @@ It must be served over HTTP, because ES modules don't load from `file://`. Three
 index.html      page markup and content
 css/style.css   styles
 js/data.js      vehicles, prices and contact details (edit prices here)
-js/car.js       procedural 3D vehicle builder
-js/hero.js      scroll-driven background scene
-js/fleet.js     3D fleet showroom
+js/hero.js      photo parallax + WebGL snow
+js/fleet.js     3D photo carousel of the fleet
+assets/img/     photos
 js/app.js       price grids, estimator, booking dialog, navigation
 ```
+
+## Photo credits
+Unsplash License (free for commercial use): Helsinki night by Wassim Chouak; vehicles by Erik Mclean, Hyundai Motor Group, Madeline Liu, Václav Pechar, Dominik QN, Paolo Resteghini and William G. The taxi and Helsinki Cathedral photos are from halluredrop.com. The vehicle photos are examples of each category and are not HallureDrop's own cars.
