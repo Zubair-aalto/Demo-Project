@@ -17,20 +17,23 @@ function specRow(v, withHand = true) {
     ${withHand && v.hand ? `<li>${icon.hand}<span>${v.hand}</span><em>hand luggage</em></li>` : ''}
   </ul>`;
 }
-$('#airport-grid').innerHTML = VEHICLES.map((v) => `
-  <article class="price-card tilt" data-vehicle="${v.id}">
-    <header><h3>${v.name}</h3><p>${v.model}</p></header>
-    ${specRow(v)}
-    <div class="price"><strong>${eur(v.airport)}</strong><span>fixed · per car · incl. VAT</span></div>
-    <button class="btn btn-ghost book-btn" data-mode="airport" data-vehicle="${v.id}">Book</button>
-  </article>`).join('');
-$('#tour-grid').innerHTML = VEHICLES.map((v) => `
-  <article class="price-card tilt" data-vehicle="${v.id}">
-    <header><h3>${v.name}</h3><p>${v.model}</p></header>
-    ${specRow(v, false)}
-    <div class="price"><strong>${eur(v.hourly)}<small>/hour</small></strong><span>2 hours: ${eur(v.hourly * 2)} · incl. VAT</span></div>
-    <button class="btn btn-ghost book-btn" data-mode="tour" data-vehicle="${v.id}">Book</button>
-  </article>`).join('');
+function card(v, kind) {
+  const price = kind === 'airport'
+    ? `<strong>${eur(v.airport)}</strong><span>Fixed price · incl. VAT</span>`
+    : `<strong>${eur(v.hourly)}<small>/ hour</small></strong><span>2 hours: ${eur(v.hourly * 2)} · incl. VAT</span>`;
+  return `
+  <article class="price-card reveal" data-vehicle="${v.id}">
+    <div class="pc-img"><img src="${v.photo}" alt="" loading="lazy" /></div>
+    <div class="pc-body">
+      <header><h3>${v.name}</h3><p>${v.model}</p></header>
+      ${specRow(v, kind === 'airport')}
+      <div class="price">${price}</div>
+      <button class="btn btn-ghost book-btn" data-mode="${kind}" data-vehicle="${v.id}">Book</button>
+    </div>
+  </article>`;
+}
+$('#airport-grid').innerHTML = VEHICLES.map((v) => card(v, 'airport')).join('');
+$('#tour-grid').innerHTML = VEHICLES.map((v) => card(v, 'tour')).join('');
 
 // ---------- Fare estimator ----------
 const form = $('#estimator');
@@ -174,21 +177,42 @@ const io = new IntersectionObserver((entries) => {
 }, { threshold: 0.12 });
 $$('.reveal').forEach((el) => io.observe(el));
 
-// ---------- 3D tilt on cards ----------
-if (matchMedia('(hover: hover)').matches && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+// ---------- 3D depth interactions ----------
+const fine = matchMedia('(hover: hover)').matches && !matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (fine) {
+  const light = $('.cursor-light');
+  const hero = $('#hero-3d .stack');
+  const tour = $('#tour-photo');
+  addEventListener('pointermove', (e) => {
+    light.style.transform = `translate3d(${e.clientX}px, ${e.clientY}px, 0)`;
+    const nx = e.clientX / innerWidth - 0.5, ny = e.clientY / innerHeight - 0.5;
+    if (hero && scrollY < innerHeight) {
+      hero.style.transform = `rotateY(${-16 + nx * 22}deg) rotateX(${8 - ny * 14}deg)`;
+      $('#hero-3d .glare').style.setProperty('--gx', `${120 - (nx + 0.5) * 140}%`);
+    }
+  }, { passive: true });
+  if (tour) {
+    tour.addEventListener('pointermove', (e) => {
+      const r = tour.getBoundingClientRect();
+      const x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
+      tour.style.transform = `perspective(1200px) rotateY(${x * 16}deg) rotateX(${-y * 12}deg) scale(1.02)`;
+      tour.querySelector('.glare').style.setProperty('--gx', `${120 - (x + 0.5) * 140}%`);
+    });
+    tour.addEventListener('pointerleave', () => { tour.style.transform = ''; });
+  }
   document.addEventListener('pointermove', (e) => {
-    const card = e.target.closest('.tilt');
-    if (!card) return;
-    const r = card.getBoundingClientRect();
-    const x = (e.clientX - r.left) / r.width - 0.5;
-    const y = (e.clientY - r.top) / r.height - 0.5;
-    card.style.transform = `perspective(800px) rotateY(${x * 10}deg) rotateX(${-y * 10}deg) translateZ(6px)`;
-    card.style.setProperty('--mx', `${(x + 0.5) * 100}%`);
-    card.style.setProperty('--my', `${(y + 0.5) * 100}%`);
+    const c = e.target.closest('.card3d, .price-card');
+    if (!c || !c.classList.contains('in')) return;
+    const r = c.getBoundingClientRect();
+    const x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
+    c.classList.add('is-tilting');
+    c.style.transform = `perspective(900px) rotateY(${x * 12}deg) rotateX(${-y * 12}deg) translateZ(10px)`;
+    c.style.setProperty('--mx', `${(x + 0.5) * 100}%`);
+    c.style.setProperty('--my', `${(y + 0.5) * 100}%`);
   });
   document.addEventListener('pointerout', (e) => {
-    const card = e.target.closest('.tilt');
-    if (card && !card.contains(e.relatedTarget)) card.style.transform = '';
+    const c = e.target.closest('.card3d, .price-card');
+    if (c && !c.contains(e.relatedTarget)) { c.style.transform = ''; c.classList.remove('is-tilting'); }
   });
 }
 

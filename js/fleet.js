@@ -9,9 +9,11 @@ const STEP = 360 / N;
 
 ring.innerHTML = VEHICLES.map((v, i) => `
   <figure class="slide" data-i="${i}" style="--i:${i}">
-    <img src="${v.photo}" alt="${v.name} — ${v.model}" loading="${i < 2 ? 'eager' : 'lazy'}" draggable="false" />
-    <figcaption><b>${v.name}</b><span>${v.model}</span></figcaption>
-    <small class="credit">Photo: ${v.credit} / Unsplash</small>
+    <div class="frame">
+      <img src="${v.photo}" alt="${v.name} — ${v.model}" loading="${i < 2 ? 'eager' : 'lazy'}" draggable="false" />
+      <figcaption><b>${v.name}</b><span>${v.model}</span></figcaption>
+      <small class="credit">Photo: ${v.credit} / Unsplash</small>
+    </div>
   </figure>`).join('');
 
 const tabs = $('#fleet-tabs');
@@ -24,7 +26,7 @@ let index = 0;
 
 function radius() {
   const w = ring.querySelector('.slide').offsetWidth;
-  return Math.round(w / 2 / Math.tan(Math.PI / N)) + 40;
+  return Math.round(w / 2 / Math.tan(Math.PI / N)) + 60;
 }
 function layout() {
   const r = radius();
@@ -47,7 +49,8 @@ function select(i, spin = true) {
   $('#fleet-desc').textContent = v.desc;
   $('#fleet-pax').textContent = v.pax;
   $('#fleet-bags').textContent = v.bags;
-  $('#fleet-hand').textContent = v.hand;
+  $('#fleet-hand').textContent = v.hand || '—';
+  $('#fleet-count').textContent = `${String(index + 1).padStart(2, '0')} / ${String(N).padStart(2, '0')}`;
   $('#fleet-t1').textContent = eur(v.tiers[0]) + ' / km';
   $('#fleet-t2').textContent = eur(v.tiers[1]) + ' / km';
   $('#fleet-t3').textContent = eur(v.tiers[2]) + ' / km';
@@ -104,7 +107,7 @@ function tick() {
   rot += (target - rot) * 0.12;
   tiltX += (tx - tiltX) * 0.08;
   tiltY += (ty - tiltY) * 0.08;
-  ring.style.transform = `translateZ(calc(var(--r) * -1)) rotateX(${tiltX - 4}deg) rotateY(${rot + tiltY}deg)`;
+  ring.style.transform = `translateZ(calc(var(--r) * -1)) rotateX(${tiltX - 6}deg) rotateY(${rot + tiltY}deg)`;
   requestAnimationFrame(tick);
 }
 select(0);

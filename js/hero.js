@@ -31,6 +31,8 @@ const layers = [
   { n: isSmall ? 500 : 1100, size: 0.07, z: [-14, -4], speed: 0.5, opacity: 0.55 },
   { n: isSmall ? 260 : 600, size: 0.14, z: [-4, 3], speed: 0.9, opacity: 0.8 },
   { n: isSmall ? 30 : 70, size: 0.42, z: [3, 7], speed: 1.6, opacity: 0.5 },
+  // warm city-light bokeh drifting slowly, far behind the flakes
+  { n: isSmall ? 18 : 40, size: 1.6, z: [-12, -6], speed: 0.08, opacity: 0.22, color: 0xe9c47a },
 ].map((L) => {
   const geo = new THREE.BufferGeometry();
   const pos = new Float32Array(L.n * 3);
@@ -44,7 +46,8 @@ const layers = [
   geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
   const pts = new THREE.Points(geo, new THREE.PointsMaterial({
     size: L.size, map: flakeTexture(), transparent: true, depthWrite: false,
-    opacity: L.opacity, color: 0xfff6e8,
+    opacity: L.opacity, color: L.color ?? 0xfff6e8,
+    blending: L.color ? THREE.AdditiveBlending : THREE.NormalBlending,
   }));
   scene.add(pts);
   return { ...L, geo, seed, pts };
