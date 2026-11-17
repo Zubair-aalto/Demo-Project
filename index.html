@@ -1,0 +1,472 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HallureDrop · Helsinki Airport Transfer & Taxi Booking</title>
+  <meta name="description" content="Pre-book your taxi or airport transfer in Helsinki, Espoo and Vantaa. Fixed airport fares from €50, meet & greet, flight tracking and free cancellation." />
+  <meta property="og:title" content="Helsinki Airport Transfer & Taxi Booking | HallureDrop" />
+  <meta property="og:description" content="Fixed airport fares from €50, meet & greet, flight tracking and free cancellation." />
+  <meta name="theme-color" content="#070b18" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "TaxiService",
+      "name": "HallureDrop",
+      "provider": { "@type": "Organization", "name": "HallureDrop Oy", "taxID": "3354281-8", "email": "info@halluredrop.com" },
+      "areaServed": ["Helsinki", "Espoo", "Vantaa"],
+      "url": "https://halluredrop.com/"
+    }
+  </script>
+</head>
+<body>
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <div class="scene-veil" aria-hidden="true"></div>
+  <div id="progress" aria-hidden="true"></div>
+
+  <!-- ============ NAV ============ -->
+  <nav class="nav" aria-label="Main">
+    <a class="brand" href="#top" aria-label="HallureDrop home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32"><path d="M6 20l3-8a3 3 0 0 1 2.8-2h8.4A3 3 0 0 1 23 12l3 8v5a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1v-1H10v1a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1z"/><circle cx="10.5" cy="20" r="1.6"/><circle cx="21.5" cy="20" r="1.6"/><rect x="13" y="5" width="6" height="3" rx="1"/></svg>
+      </span>
+      <span>Hallure<b>Drop</b></span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Menu"><span></span><span></span></button>
+    <div class="nav-links" id="nav-links">
+      <a href="#estimate">Prices</a>
+      <a href="#airport">Airport Transfer</a>
+      <a href="#tour">City Tour</a>
+      <a href="#fleet">Our Fleet</a>
+      <a href="#about">About</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+      <a class="btn btn-primary btn-sm book-btn" href="#estimate" data-mode="distance">Book a Ride</a>
+    </div>
+  </nav>
+
+  <main id="top">
+    <!-- ============ HERO ============ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span> Helsinki · Espoo · Vantaa — 24/7</p>
+        <h1 id="hero-title">Ride with<br /><span class="grad">confidence.</span></h1>
+        <p class="lead">Helsinki’s most trusted taxi service for every journey. Fixed airport fares from <b>€50</b>, meet &amp; greet, flight tracking and free cancellation.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary book-btn" href="#estimate" data-mode="airport" data-vehicle="eco">Book airport transfer</a>
+          <a class="btn btn-glass" href="#estimate">Estimate your fare →</a>
+        </div>
+        <ul class="hero-badges">
+          <li><b>Since 2023</b><span>Serving Helsinki, Espoo &amp; Vantaa</span></li>
+          <li><b>24/7</b><span>Pre-booked rides &amp; airport transfers</span></li>
+          <li><b>€50</b><span>Fixed price HEL → city centre</span></li>
+        </ul>
+      </div>
+      <a class="scroll-hint" href="#steps" aria-label="Scroll down"><span></span></a>
+    </section>
+
+    <!-- ============ STEPS + ESTIMATOR ============ -->
+    <section id="steps" class="section">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="eyebrow">Book your ride in 3 simple steps</p>
+          <h2>Enter details. Choose a vehicle. <span class="grad">Confirm.</span></h2>
+        </header>
+        <ol class="steps reveal">
+          <li class="glass tilt"><span class="num">1</span><h3>Enter ride details</h3><p>Pickup, drop-off, date and time. Add your flight number for airport pickups.</p></li>
+          <li class="glass tilt"><span class="num">2</span><h3>Choose a vehicle</h3><p>Seven categories from Economy Sedan to Luxury Van — for any group and luggage.</p></li>
+          <li class="glass tilt"><span class="num">3</span><h3>Confirm ride</h3><p>Price upfront incl. VAT. Pay online by card, Apple Pay, Google Pay — or in the car.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="estimate" class="section">
+      <div class="wrap estimator-wrap">
+        <header class="sec-head reveal">
+          <p class="eyebrow">Transparent pricing</p>
+          <h2>Know your fare <span class="grad">before you ride.</span></h2>
+          <p class="sub">Every ride is priced by distance: the whole trip is charged at one per-km rate depending on its length, with a minimum fare for short trips. No hidden fees.</p>
+        </header>
+
+        <form id="estimator" class="glass estimator reveal" onsubmit="return false">
+          <fieldset class="modes">
+            <legend class="sr">Service</legend>
+            <label><input type="radio" name="mode" value="distance" checked /><span>Ride by distance</span></label>
+            <label><input type="radio" name="mode" value="airport" /><span>Airport → City</span></label>
+            <label><input type="radio" name="mode" value="tour" /><span>City Tour</span></label>
+          </fieldset>
+
+          <div class="est-grid">
+            <div class="est-inputs">
+              <label class="field">
+                <span>Vehicle</span>
+                <select id="est-vehicle"></select>
+              </label>
+              <label class="field only-distance">
+                <span>Distance <output id="est-km-out">20 km</output></span>
+                <input id="est-km" type="range" min="1" max="200" value="20" />
+                <small id="est-tier"></small>
+              </label>
+              <label class="field only-tour">
+                <span>Hours <output id="est-hours-out">2 hours</output></span>
+                <input id="est-hours" type="range" min="2" max="12" value="2" />
+                <small>Minimum 2 hours · stop wherever you like</small>
+              </label>
+              <p class="only-airport note">Fixed price from Helsinki Airport to any address in Helsinki city centre (postal codes 00100–00180 and 00220). One price per car, not per person.</p>
+              <div class="row2">
+                <label class="field">
+                  <span>Child seats <output id="est-seats-out">0</output></span>
+                  <input id="est-seats" type="range" min="0" max="4" value="0" />
+                  <small>€10 each</small>
+                </label>
+                <label class="toggle only-distance">
+                  <input id="est-return" type="checkbox" />
+                  <span class="track"><span class="knob"></span></span>
+                  <span>Return trip</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="est-result">
+              <p class="eyebrow">Estimated fare</p>
+              <p class="total" id="est-total" aria-live="polite">€0</p>
+              <ul id="est-lines" class="lines"></ul>
+              <p class="fine">Prices include VAT. The exact fare for your route is shown before you book.</p>
+              <button class="btn btn-primary btn-block book-btn" type="button">Request this ride</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section id="services" class="section">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="eyebrow">Our services</p>
+          <h2>Elevated elegance in <span class="grad">every travel.</span></h2>
+          <p class="sub">Whatever your destination, HallureDrop is ready to get you there quickly, safely, and affordably.</p>
+        </header>
+        <div class="cards4">
+          <article class="glass tilt reveal svc">
+            <div class="ico"><svg viewBox="0 0 24 24"><path d="M3 21V8l6-4v17M9 21h12V10l-6-3M13 11h2M13 15h2M5 11h2M5 15h2"/></svg></div>
+            <h3>City Rides</h3><p>Fast, comfortable taxi service across Helsinki for daily commutes and errands.</p>
+          </article>
+          <article class="glass tilt reveal svc">
+            <div class="ico"><svg viewBox="0 0 24 24"><path d="M2 16l20-6-2-3-7 2-5-5-2 1 3 5-5 2-2-2-1 1z M3 21h18"/></svg></div>
+            <h3>Airport Transfers</h3><p>Reliable rides to and from Helsinki Airport. Never miss a flight, and enjoy stress-free arrivals.</p>
+          </article>
+          <article class="glass tilt reveal svc">
+            <div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg></div>
+            <h3>Hourly Booking</h3><p>Book a taxi for a set number of hours — perfect for sightseeing, business meetings, or multiple errands.</p>
+          </article>
+          <article class="glass tilt reveal svc">
+            <div class="ico"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.5 6H15a3 3 0 0 1 0 6H9a3 3 0 0 0 0 6h6.5"/></svg></div>
+            <h3>Fixed-Route Rides</h3><p>Choose from popular destinations and enjoy pre-set fares to top locations in and around Helsinki.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ AIRPORT ============ -->
+    <section id="airport" class="section">
+      <div class="wrap">
+        <div class="split">
+          <header class="sec-head left reveal">
+            <p class="eyebrow">Helsinki-Vantaa Airport (HEL) → City centre</p>
+            <h2>Airport transfer at a <span class="grad">fixed price.</span></h2>
+            <p class="sub">Private transfer from Helsinki Airport to anywhere in the city centre — your hotel, the Central Station, Katajanokka or the West Harbour ferry terminals. Your driver meets you in Arrivals with a name sign.</p>
+            <div class="big-price"><strong>€50</strong><span>fixed price per car, not per person · incl. VAT</span></div>
+          </header>
+          <ul class="checks glass reveal">
+            <li><b>Meet &amp; greet</b> Your driver waits in the Arrivals hall with a name sign.</li>
+            <li><b>1 hour free waiting</b> We track your flight and wait up to 60 min after landing.</li>
+            <li><b>Fixed price, no meter</b> No surprises for traffic or delays.</li>
+            <li><b>Help with luggage</b> From the terminal to your door.</li>
+            <li><b>Free cancellation</b> Up to 2 hours before pickup.</li>
+            <li><b>Winter-ready cars</b> Winter tyres, warm cars — we wait if snow delays your flight.</li>
+            <li><b>Easy payment</b> Card, Apple Pay or Google Pay online, or pay in the car.</li>
+            <li><b>Child seats</b> On request, €10 each.</li>
+          </ul>
+        </div>
+
+        <h3 class="grid-title reveal">Fixed prices to the city centre</h3>
+        <div id="airport-grid" class="price-grid reveal"></div>
+        <p class="fine center">Vehicles shown are examples; a similar vehicle of the same class may be provided. Child seats are added on top (€10 each).</p>
+
+        <div class="zones glass reveal">
+          <div>
+            <h3>Where the fixed price applies</h3>
+            <p>Anywhere in Helsinki city centre (postal codes 00100–00180 and 00220). Going to Espoo or Vantaa? The booking form shows the price for your route before you book.</p>
+          </div>
+          <ul class="chips">
+            <li>Helsinki Central Station</li><li>Kamppi</li><li>Kluuvi</li><li>Katajanokka &amp; Viking Line terminal</li>
+            <li>Kruununhaka</li><li>Kaartinkaupunki</li><li>Punavuori</li><li>Eira</li><li>Ullanlinna</li>
+            <li>Kaivopuisto</li><li>Ruoholahti</li><li>Jätkäsaari &amp; West Harbour</li>
+          </ul>
+        </div>
+
+        <ol class="how reveal">
+          <li><span>01</span><h4>Book online</h4><p>Enter Helsinki Airport as pickup and your city-centre address as drop-off, then choose your car.</p></li>
+          <li><span>02</span><h4>Add your flight</h4><p>Give your flight number and the name for the sign at checkout. We track your flight.</p></li>
+          <li><span>03</span><h4>Meet your driver</h4><p>Your driver waits in Arrivals with your name sign and takes you straight to your door.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ CITY TOUR ============ -->
+    <section id="tour" class="section">
+      <div class="wrap">
+        <div class="split">
+          <header class="sec-head left reveal">
+            <p class="eyebrow">Private hourly tour · from the airport or your hotel</p>
+            <h2>Helsinki city tour with <span class="grad">your own driver.</span></h2>
+            <p class="sub">See the best of Helsinki at your own pace — straight from the airport after landing, or from your hotel. A private car and driver for as long as you need, charged by the hour.</p>
+            <div class="big-price"><strong>€50<small>/hour</small></strong><span>minimum 2 hours · incl. VAT</span></div>
+          </header>
+          <div class="glass ideas reveal">
+            <h3>Ideas for your tour</h3>
+            <p>A 2-hour drive covers the main sights. With 3–4 hours you have time to walk around and stop for coffee.</p>
+            <ul class="chips">
+              <li>Senate Square &amp; Helsinki Cathedral</li><li>Market Square &amp; Esplanadi</li><li>Uspenski Cathedral</li>
+              <li>Temppeliaukio Rock Church</li><li>Sibelius Monument</li><li>Suomenlinna ferry pier</li>
+              <li>Kaivopuisto seaside</li><li>Design District</li><li>Oodi Central Library</li><li>Töölönlahti Bay &amp; Finlandia Hall</li>
+            </ul>
+          </div>
+        </div>
+        <h3 class="grid-title reveal">Hourly prices <small>· min. 2 hours · one price per car</small></h3>
+        <div id="tour-grid" class="price-grid reveal"></div>
+        <div class="cards3 reveal">
+          <div class="glass mini"><h4>Your route, your stops</h4><p>Stop for photos, coffee or shopping. The car is reserved for you.</p></div>
+          <div class="glass mini"><h4>Start at the airport</h4><p>See the city before you check in — your driver meets you in Arrivals.</p></div>
+          <div class="glass mini"><h4>Warm, winter-ready cars</h4><p>Winter tyres and a warm car between stops, whatever the weather.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FLEET (3D) ============ -->
+    <section id="fleet" class="section">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="eyebrow">Our fleet</p>
+          <h2>Pick the car that fits <span class="grad">your group.</span></h2>
+          <p class="sub">Every category can be booked by anyone. Drag the car to spin it.</p>
+        </header>
+        <div id="fleet-tabs" class="fleet-tabs reveal" role="tablist" aria-label="Vehicle categories"></div>
+        <div class="fleet glass reveal">
+          <div class="fleet-stage">
+            <canvas id="fleet-canvas" aria-label="3D model of the selected vehicle category"></canvas>
+            <span class="drag-hint">⟲ drag to rotate</span>
+          </div>
+          <div class="fleet-info">
+            <h3 id="fleet-name">Economy Sedan</h3>
+            <p class="model" id="fleet-model"></p>
+            <p id="fleet-desc"></p>
+            <ul class="specs big">
+              <li><span id="fleet-pax">4</span><em>passengers</em></li>
+              <li><span id="fleet-bags">2</span><em>large bags</em></li>
+              <li><span id="fleet-hand">1</span><em>hand luggage</em></li>
+            </ul>
+            <table class="rates">
+              <tbody>
+                <tr><th>Up to 30 km</th><td id="fleet-t1"></td></tr>
+                <tr><th>31–80 km</th><td id="fleet-t2"></td></tr>
+                <tr><th>Over 80 km</th><td id="fleet-t3"></td></tr>
+                <tr><th>Minimum fare (up to 6 km)</th><td id="fleet-min"></td></tr>
+                <tr><th>Airport → city centre</th><td id="fleet-air"></td></tr>
+                <tr><th>City tour</th><td id="fleet-hour"></td></tr>
+              </tbody>
+            </table>
+            <button id="fleet-book" class="btn btn-primary book-btn" data-mode="distance" data-vehicle="eco">Book this car</button>
+          </div>
+        </div>
+        <ul class="perks reveal">
+          <li><b>Meet &amp; greet</b><span>Driver waits in Arrivals with a name sign</span></li>
+          <li><b>Flight tracking</b><span>Up to 60 min free waiting after landing</span></li>
+          <li><b>Free cancellation</b><span>Up to 2 hours before pickup</span></li>
+          <li><b>Price upfront</b><span>Shown before you book, incl. VAT</span></li>
+        </ul>
+        <p class="fine center">You book a vehicle category, not a specific model. Luggage capacity may vary with bag size.</p>
+      </div>
+    </section>
+
+    <!-- ============ WHY ============ -->
+    <section id="why" class="section">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="eyebrow">Why choose HallureDrop?</p>
+          <h2>Comfort, safety and <span class="grad">peace of mind.</span></h2>
+        </header>
+        <div class="cards4">
+          <article class="glass tilt reveal svc"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Punctual &amp; Professional</h3><p>Our drivers are always on time and courteous.</p></article>
+          <article class="glass tilt reveal svc"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div><h3>Safety First</h3><p>All drivers are vetted and vehicles are regularly maintained.</p></article>
+          <article class="glass tilt reveal svc"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h4"/></svg></div><h3>Transparent Pricing</h3><p>No hidden fees; know your fare before you ride.</p></article>
+          <article class="glass tilt reveal svc"><div class="ico"><svg viewBox="0 0 24 24"><path d="M20 15a8 8 0 1 1-9-11 6 6 0 0 0 9 11z"/></svg></div><h3>24/7 Service</h3><p>We’re here whenever you need a ride, day or night.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section">
+      <div class="wrap">
+        <div class="split">
+          <header class="sec-head left reveal">
+            <p class="eyebrow">About HallureDrop</p>
+            <h2>More than just a ride. <span class="grad">Your journey, our priority.</span></h2>
+            <p class="sub">HallureDrop is a modern, tech-driven transportation service. Whether you’re commuting to work, catching a flight, or exploring the vibrant streets of Helsinki, our mission is to make every trip convenient and comfortable — with experienced drivers, a user-friendly booking system, and a passion for exceptional service.</p>
+            <p class="sub">We operate with integrity, care, and a commitment to your satisfaction — so you can travel confidently, every time.</p>
+          </header>
+          <div class="vm reveal">
+            <div class="glass">
+              <p class="eyebrow">Our vision</p>
+              <h3>Smart rides, better lives</h3>
+              <p>To transform everyday travel by delivering exceptional, tech-enabled taxi services that prioritise comfort, punctuality, and trust.</p>
+              <ul class="ticks">
+                <li><b>Effortless access</b> — reliable transport for everyone, anytime.</li>
+                <li><b>Sustainable travel</b> — optimised routes and eco-friendly practices.</li>
+                <li><b>Empowered drivers</b> — fair earnings, training and opportunity.</li>
+                <li><b>Safety first</b> — real-time monitoring and verified profiles.</li>
+              </ul>
+            </div>
+            <div class="glass">
+              <p class="eyebrow">Our mission</p>
+              <h3>Empowering communities through smart travel</h3>
+              <p>A digital bridge between drivers and passengers, so you’re always just a few taps away from a trusted ride.</p>
+            </div>
+          </div>
+        </div>
+        <h3 class="grid-title reveal">Our values</h3>
+        <div class="values reveal">
+          <div class="glass tilt"><h4>Customer First</h4><p>We prioritise your comfort and satisfaction in every ride.</p></div>
+          <div class="glass tilt"><h4>Safety Commitment</h4><p>Strict safety checks for all rides and drivers.</p></div>
+          <div class="glass tilt"><h4>Reliable Service</h4><p>Punctual, dependable rides every single time.</p></div>
+          <div class="glass tilt"><h4>Transparent Pricing</h4><p>Clear, fair rates with absolutely no hidden fees.</p></div>
+          <div class="glass tilt"><h4>Innovative Solutions</h4><p>Smart tools to make your trips smoother and easier.</p></div>
+          <div class="glass tilt"><h4>Community Support</h4><p>We actively engage with and give back to our community.</p></div>
+        </div>
+        <div class="team glass reveal">
+          <p class="eyebrow">Our team</p>
+          <h3>Driven by passion, powered by people.</h3>
+          <p>Behind every HallureDrop ride is a team of passionate individuals — from skilled drivers to responsive customer care agents to forward-thinking tech engineers. We continuously refine our services using customer feedback and cutting-edge tools to make every journey exceptional.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section id="faq" class="section">
+      <div class="wrap narrow">
+        <header class="sec-head reveal">
+          <p class="eyebrow">Questions</p>
+          <h2>Good to <span class="grad">know.</span></h2>
+        </header>
+        <div class="faq reveal">
+          <details class="glass"><summary>Where will I meet my driver at the airport?</summary><p>After you collect your luggage, walk out to the Arrivals hall. Your driver will be waiting with a sign showing the name you gave at checkout.</p></details>
+          <details class="glass"><summary>What if my flight is delayed?</summary><p>Add your flight number when you book. We follow your flight and adjust the pickup, and you get up to 60 minutes of free waiting after the actual landing time.</p></details>
+          <details class="glass"><summary>What counts as the city centre?</summary><p>Addresses with postal codes 00100–00180 and 00220, e.g. the Central Station, Kamppi, Katajanokka, Punavuori, Kruununhaka, Eira and Jätkäsaari / West Harbour. For other addresses the booking form shows the price for your route before you book.</p></details>
+          <details class="glass"><summary>Can I book a ride back to the airport?</summary><p>Yes. Enter your address as pickup and Helsinki Airport as drop-off. Rides to the airport are priced by distance, and the price is shown before you book.</p></details>
+          <details class="glass"><summary>What is the minimum city tour booking?</summary><p>The minimum is 2 hours. Tours can start and end anywhere in the Helsinki area — the airport, your hotel or the ferry terminal.</p></details>
+          <details class="glass"><summary>Is the driver a tour guide?</summary><p>Your driver knows the city and takes you to the places you want to see, but this is a private chauffeur service, not a guided tour.</p></details>
+          <details class="glass"><summary>How do I pay?</summary><p>Pay online by card, Apple Pay or Google Pay when you book, or choose Pay in Car and pay the driver at the end of the ride. Online payments are processed securely by WooPayments (Stripe).</p></details>
+          <details class="glass"><summary>Can I cancel?</summary><p>Free of charge up to 2 hours before pickup (full refund). Less than 2 hours before pickup, 50% of the fare is charged. A no-show is charged 100%. Refunds go to the original payment method within 5–10 business days.</p></details>
+          <details class="glass"><summary>How long will the driver wait?</summary><p>Standard pickups: up to 15 minutes after the booked time free of charge. Airport pickups: up to 60 minutes after the actual landing time.</p></details>
+          <details class="glass"><summary>Do you have child seats?</summary><p>Yes, €10 each. Children must travel in a suitable child seat as required by Finnish law — please book the seats you need and give the children’s ages in the booking notes.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="section cta-sec">
+      <div class="wrap">
+        <div class="cta glass reveal">
+          <h2>Ready to ride?</h2>
+          <p>Experience Helsinki’s friendliest, most reliable taxi service today.</p>
+          <div class="hero-cta center">
+            <a class="btn btn-primary book-btn" href="#estimate" data-mode="distance">Book a Ride</a>
+            <a class="btn btn-glass" href="#services">See our services</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer id="contact" class="footer">
+    <section class="wrap foot-grid" aria-label="Contact">
+      <div>
+        <a class="brand" href="#top">Hallure<b>Drop</b></a>
+        <p>Your trusted taxi partner delivering comfort, safety, and reliability on every journey, every time.</p>
+        <a class="btn btn-glass btn-sm" href="https://www.google.com/search?q=HallureDrop+Helsinki" target="_blank" rel="noopener">★ Review us on Google</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:info@halluredrop.com">info@halluredrop.com</a></li>
+          <li><a href="https://wa.me/358451166306" target="_blank" rel="noopener">WhatsApp: +358 45 1166306</a></li>
+          <li>Kaikukatu 8 i79, 87700 Kajaani, Finland</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#airport">Airport Transfer</a></li>
+          <li><a href="#tour">City Tour</a></li>
+          <li><a href="#fleet">Our Fleet</a></li>
+          <li><a href="#about">About</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="https://halluredrop.com/privacy/" target="_blank" rel="noopener">Privacy Policy</a></li>
+          <li><a href="https://halluredrop.com/terms/" target="_blank" rel="noopener">Terms &amp; Conditions</a></li>
+          <li><a href="https://halluredrop.com/refund-policy/" target="_blank" rel="noopener">Refund Policy</a></li>
+        </ul>
+      </div>
+    </section>
+    <p class="wrap copy">© <span id="year">2026</span> HallureDrop Oy · Business ID 3354281-8. All rights reserved.</p>
+  </footer>
+
+  <!-- ============ BOOKING DIALOG ============ -->
+  <dialog id="book-dialog" class="glass" aria-labelledby="bk-title">
+    <form id="book-form" method="dialog">
+      <header>
+        <h2 id="bk-title">Request your ride</h2>
+        <button type="button" id="bk-close" class="x" aria-label="Close">×</button>
+      </header>
+      <p id="bk-summary" class="bk-summary"></p>
+      <div class="bk-grid">
+        <label class="field"><span>Your name</span><input name="name" required autocomplete="name" /></label>
+        <label class="field"><span>Passengers</span><input name="pax" type="number" min="1" max="7" value="1" /></label>
+        <label class="field"><span>Pickup date</span><input id="bk-date" name="date" type="date" required /></label>
+        <label class="field"><span>Pickup time</span><input name="time" type="time" required /></label>
+        <label class="field wide"><span>Pickup location</span><input id="bk-from" name="from" required placeholder="Address, hotel or Helsinki Airport" /></label>
+        <label class="field wide"><span>Drop-off location</span><input name="to" required placeholder="Address" /></label>
+        <label class="field"><span>Flight number <small>(airport pickups)</small></span><input name="flight" placeholder="AY123" /></label>
+        <label class="field"><span>Notes</span><input name="notes" placeholder="Child ages, luggage…" /></label>
+      </div>
+      <div class="bk-actions">
+        <a id="bk-wa" class="btn btn-primary" href="#" target="_blank" rel="noopener">Send via WhatsApp</a>
+        <a id="bk-mail" class="btn btn-glass" href="#">Send by email</a>
+        <a class="btn btn-link" href="https://halluredrop.com/" target="_blank" rel="noopener">Book &amp; pay online ↗</a>
+      </div>
+      <p class="fine">Free cancellation up to 2 hours before pickup. Your booking is confirmed when you receive a confirmation from us.</p>
+    </form>
+  </dialog>
+
+  <script type="module" src="js/hero.js"></script>
+  <script type="module" src="js/fleet.js"></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
