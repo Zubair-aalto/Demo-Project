@@ -1,0 +1,13882 @@
+[
+ {
+  "n": 1,
+  "title": "Fruit Bowl",
+  "level": "Easy",
+  "dirs": [
+   "E",
+   "S",
+   "SE"
+  ],
+  "words": [
+   "APPLE",
+   "BANANA",
+   "CHERRY",
+   "GRAPE",
+   "MANGO",
+   "PEAR",
+   "PLUM",
+   "KIWI",
+   "LEMON",
+   "LIME",
+   "ORANGE",
+   "PEACH",
+   "APRICOT",
+   "MELON",
+   "PAPAYA",
+   "GUAVA"
+  ],
+  "grid": [
+   "ROQAORMPSIOCEIX",
+   "MTBCBANANAEAERM",
+   "NARELPTTNBSRAOR",
+   "CRCHERRYOGTTTEM",
+   "TPLUMIYMELONTSC",
+   "NECOOCCPEACHRWE",
+   "MEEBNOAANLEPVUT",
+   "SZSOUTRPRTLKANE",
+   "CNNZTGRAPEILCNE",
+   "PNUCECUYNLMUNSI",
+   "TIEEYPEARGEIHPX",
+   "TOHNICCWVSEYPRI",
+   "SWEAAFAOEALENAE",
+   "DRIKTVAOEIRPOHL",
+   "QMFELRZEIKIWIHA"
+  ],
+  "placed": {
+   "APRICOT": [
+    1,
+    5,
+    "S"
+   ],
+   "BANANA": [
+    1,
+    4,
+    "E"
+   ],
+   "CHERRY": [
+    3,
+    2,
+    "E"
+   ],
+   "ORANGE": [
+    6,
+    5,
+    "SE"
+   ],
+   "PAPAYA": [
+    5,
+    7,
+    "S"
+   ],
+   "APPLE": [
+    6,
+    6,
+    "SE"
+   ],
+   "GRAPE": [
+    8,
+    5,
+    "E"
+   ],
+   "MANGO": [
+    0,
+    6,
+    "SE"
+   ],
+   "LEMON": [
+    2,
+    4,
+    "S"
+   ],
+   "PEACH": [
+    5,
+    7,
+    "E"
+   ],
+   "MELON": [
+    4,
+    7,
+    "E"
+   ],
+   "GUAVA": [
+    8,
+    5,
+    "SE"
+   ],
+   "PEAR": [
+    10,
+    5,
+    "E"
+   ],
+   "PLUM": [
+    4,
+    1,
+    "E"
+   ],
+   "KIWI": [
+    14,
+    9,
+    "E"
+   ],
+   "LIME": [
+    7,
+    10,
+    "S"
+   ]
+  }
+ },
+ {
+  "n": 2,
+  "title": "Garden Vegetables",
+  "level": "Easy",
+  "dirs": [
+   "E",
+   "S",
+   "SE"
+  ],
+  "words": [
+   "CARROT",
+   "POTATO",
+   "ONION",
+   "GARLIC",
+   "CABBAGE",
+   "LETTUCE",
+   "SPINACH",
+   "CELERY",
+   "RADISH",
+   "TURNIP",
+   "BEETROOT",
+   "LEEK",
+   "PUMPKIN",
+   "ZUCCHINI",
+   "PARSNIP",
+   "KALE"
+  ],
+  "grid": [
+   "TWOGWEESSRAOHIV",
+   "YDIDTLENLTGNURL",
+   "OFARCLEEKQSUUAG",
+   "YTENAELNPHCPGDX",
+   "NOSHBTEIOGARLIC",
+   "PKCRBTMNTLREPSE",
+   "PHAEAUENAIRTAHL",
+   "MEOLGCMATUOSRWE",
+   "DEEBEETROOTPSOR",
+   "NURSNTPUMPKINNY",
+   "SGGHEZUCCHINIIS",
+   "LHSHPCRRYATAPOW",
+   "UEAAWAAINRICENN",
+   "YTSSEFIFPIAHFRV",
+   "RRTSSTTUYNPXNHE"
+  ],
+  "placed": {
+   "BEETROOT": [
+    8,
+    3,
+    "E"
+   ],
+   "ZUCCHINI": [
+    10,
+    5,
+    "E"
+   ],
+   "CABBAGE": [
+    2,
+    4,
+    "S"
+   ],
+   "LETTUCE": [
+    2,
+    5,
+    "S"
+   ],
+   "SPINACH": [
+    7,
+    11,
+    "S"
+   ],
+   "PUMPKIN": [
+    9,
+    6,
+    "E"
+   ],
+   "PARSNIP": [
+    5,
+    12,
+    "S"
+   ],
+   "CARROT": [
+    3,
+    10,
+    "S"
+   ],
+   "POTATO": [
+    3,
+    8,
+    "S"
+   ],
+   "GARLIC": [
+    4,
+    9,
+    "E"
+   ],
+   "CELERY": [
+    4,
+    14,
+    "S"
+   ],
+   "RADISH": [
+    1,
+    13,
+    "S"
+   ],
+   "TURNIP": [
+    9,
+    5,
+    "SE"
+   ],
+   "ONION": [
+    8,
+    13,
+    "S"
+   ],
+   "LEEK": [
+    2,
+    5,
+    "E"
+   ],
+   "KALE": [
+    5,
+    1,
+    "SE"
+   ]
+  }
+ },
+ {
+  "n": 3,
+  "title": "In the Kitchen",
+  "level": "Easy",
+  "dirs": [
+   "E",
+   "S",
+   "SE"
+  ],
+  "words": [
+   "OVEN",
+   "KETTLE",
+   "TOASTER",
+   "BLENDER",
+   "SAUCEPAN",
+   "SKILLET",
+   "LADLE",
+   "WHISK",
+   "SPATULA",
+   "COLANDER",
+   "GRATER",
+   "APRON",
+   "TEAPOT",
+   "CUTLERY",
+   "PLATTER",
+   "ROLLING PIN"
+  ],
+  "grid": [
+   "ELRBWHISKHITMRL",
+   "OWASLDSVEAIEGRI",
+   "MDEOKEESTHFIEOS",
+   "HDTXRINCTIISTVT",
+   "ISKAOSLDLGRATER",
+   "IZDTLPNLETQUNNR",
+   "OECOLANDERPCNTA",
+   "NRHAITPCUTLERYP",
+   "YORSNUARTEAPOTF",
+   "GENTGLAJORTATCE",
+   "PHTEPAIWRNTNEEN",
+   "DNSRIDDEISEETSE",
+   "BAOANLHEOTRADES",
+   "DNNNDEAOYONVVTA",
+   "OHXCHCORENLTKNL"
+  ],
+  "placed": {
+   "ROLLINGPIN": [
+    3,
+    4,
+    "S"
+   ],
+   "SAUCEPAN": [
+    3,
+    11,
+    "S"
+   ],
+   "COLANDER": [
+    6,
+    2,
+    "E"
+   ],
+   "TOASTER": [
+    5,
+    3,
+    "S"
+   ],
+   "BLENDER": [
+    0,
+    3,
+    "SE"
+   ],
+   "SKILLET": [
+    1,
+    3,
+    "SE"
+   ],
+   "SPATULA": [
+    4,
+    5,
+    "S"
+   ],
+   "CUTLERY": [
+    7,
+    7,
+    "E"
+   ],
+   "PLATTER": [
+    6,
+    10,
+    "S"
+   ],
+   "KETTLE": [
+    0,
+    8,
+    "S"
+   ],
+   "GRATER": [
+    4,
+    9,
+    "E"
+   ],
+   "TEAPOT": [
+    8,
+    8,
+    "E"
+   ],
+   "LADLE": [
+    9,
+    5,
+    "S"
+   ],
+   "WHISK": [
+    0,
+    4,
+    "E"
+   ],
+   "APRON": [
+    6,
+    5,
+    "SE"
+   ],
+   "OVEN": [
+    2,
+    13,
+    "S"
+   ]
+  }
+ },
+ {
+  "n": 4,
+  "title": "Breakfast Table",
+  "level": "Easy",
+  "dirs": [
+   "E",
+   "S",
+   "SE"
+  ],
+  "words": [
+   "PORRIDGE",
+   "TOAST",
+   "BUTTER",
+   "JAM",
+   "HONEY",
+   "CEREAL",
+   "MUESLI",
+   "YOGURT",
+   "OMELET",
+   "BACON",
+   "PANCAKES",
+   "WAFFLES",
+   "CROISSANT",
+   "JUICE",
+   "COFFEE",
+   "MARMALADE"
+  ],
+  "grid": [
+   "ACHILWALTTAOTAD",
+   "STEAMUWEHUSAARN",
+   "JAROAGNMCADSLSC",
+   "UAANMKBBACONEOE",
+   "ICMYHEMOQOPWYYC",
+   "CEOHOOLTHFOLDVE",
+   "ERHIDGNEQFRUOFM",
+   "LEOMPBUTTEROISC",
+   "RANIUAARPEIWTAW",
+   "RLERSENHTHDAZLS",
+   "GAYMZSSCEAGFEEE",
+   "DBMARMALADEFEEI",
+   "FNREEDTNIKRLCMA",
+   "LJAFDIOATEEETAE",
+   "MDEASTLSTOASTLB"
+  ],
+  "placed": {
+   "CROISSANT": [
+    5,
+    0,
+    "SE"
+   ],
+   "MARMALADE": [
+    11,
+    2,
+    "E"
+   ],
+   "PORRIDGE": [
+    4,
+    10,
+    "S"
+   ],
+   "PANCAKES": [
+    7,
+    4,
+    "SE"
+   ],
+   "WAFFLES": [
+    8,
+    11,
+    "S"
+   ],
+   "BUTTER": [
+    7,
+    5,
+    "E"
+   ],
+   "CEREAL": [
+    4,
+    1,
+    "S"
+   ],
+   "MUESLI": [
+    7,
+    3,
+    "SE"
+   ],
+   "YOGURT": [
+    4,
+    3,
+    "SE"
+   ],
+   "OMELET": [
+    2,
+    3,
+    "SE"
+   ],
+   "COFFEE": [
+    3,
+    9,
+    "S"
+   ],
+   "TOAST": [
+    14,
+    8,
+    "E"
+   ],
+   "HONEY": [
+    6,
+    2,
+    "S"
+   ],
+   "BACON": [
+    3,
+    7,
+    "E"
+   ],
+   "JUICE": [
+    2,
+    0,
+    "S"
+   ],
+   "JAM": [
+    2,
+    0,
+    "SE"
+   ]
+  }
+ },
+ {
+  "n": 5,
+  "title": "Baking Day",
+  "level": "Easy",
+  "dirs": [
+   "E",
+   "S",
+   "SE"
+  ],
+  "words": [
+   "FLOUR",
+   "SUGAR",
+   "YEAST",
+   "DOUGH",
+   "OVEN",
+   "MIXING BOWL",
+   "WHISK",
+   "EGGS",
+   "VANILLA",
+   "CINNAMON",
+   "MUFFIN",
+   "SCONE",
+   "BISCUIT",
+   "CRUST",
+   "ICING",
+   "SPRINKLES"
+  ],
+  "grid": [
+   "OYYSSESIDELAIEE",
+   "YIRYGSIIHFEORRN",
+   "AACGKEPTWOCNHER",
+   "ENIIDEERIVHPOII",
+   "HHNONAOGIEDASXC",
+   "HSNCVGIFCNSZCMW",
+   "TIATHALCLLKWOEO",
+   "EDMIXINGBOWLNGR",
+   "ALOMUFFINIUTEGS",
+   "EONURFSILASRLSY",
+   "CDENGSITOLCCOWE",
+   "EHNFEHTSUGARUHA",
+   "IMSGMESAUTWOUIS",
+   "HENEAOTMYATSTST",
+   "PDANUTWENOHIVKT"
+  ],
+  "placed": {
+   "MIXINGBOWL": [
+    7,
+    2,
+    "E"
+   ],
+   "SPRINKLES": [
+    1,
+    5,
+    "SE"
+   ],
+   "CINNAMON": [
+    2,
+    2,
+    "S"
+   ],
+   "VANILLA": [
+    5,
+    4,
+    "SE"
+   ],
+   "BISCUIT": [
+    7,
+    8,
+    "SE"
+   ],
+   "MUFFIN": [
+    8,
+    3,
+    "E"
+   ],
+   "FLOUR": [
+    5,
+    7,
+    "SE"
+   ],
+   "SUGAR": [
+    11,
+    7,
+    "E"
+   ],
+   "YEAST": [
+    9,
+    14,
+    "S"
+   ],
+   "DOUGH": [
+    7,
+    1,
+    "SE"
+   ],
+   "WHISK": [
+    10,
+    13,
+    "S"
+   ],
+   "SCONE": [
+    4,
+    12,
+    "S"
+   ],
+   "CRUST": [
+    10,
+    10,
+    "SE"
+   ],
+   "ICING": [
+    1,
+    1,
+    "SE"
+   ],
+   "OVEN": [
+    2,
+    9,
+    "S"
+   ],
+   "EGGS": [
+    6,
+    13,
+    "S"
+   ]
+  }
+ },
+ {
+  "n": 6,
+  "title": "Down on the Farm",
+  "level": "Easy",
+  "dirs": [
+   "E",
+   "S",
+   "SE"
+  ],
+  "words": [
+   "COW",
+   "HORSE",
+   "PIG",
+   "SHEEP",
+   "GOAT",
+   "HEN",
+   "ROOSTER",
+   "DUCK",
+   "GOOSE",
+   "TURKEY",
+   "DONKEY",
+   "TRACTOR",
+   "BARN",
+   "HAYSTACK",
+   "FARMER",
+   "PADDOCK"
+  ],
+  "grid": [
+   "OIRPRCITNOEYHDL",
+   "RAUFUCIAOIAEFNI",
+   "HZLTMCECCOETONE",
+   "XSBQFGHLIWIDRHE",
+   "TTTPHENPETGOLME",
+   "FEEEGFETIEDNORK",
+   "RAHEOHLAAGUUEIR",
+   "BDREOPADDOCKIEE",
+   "TTDMSTTYOAKNROR",
+   "KASOEUCOSTOAANN",
+   "OFAHNROOSTERMGH",
+   "DAHCEKTETBARNTO",
+   "NRKCEEERTRACTOR",
+   "HOSNVYPYURIOKLS",
+   "PDHCELDAITIWETE"
+  ],
+  "placed": {
+   "HAYSTACK": [
+    6,
+    5,
+    "SE"
+   ],
+   "ROOSTER": [
+    10,
+    5,
+    "E"
+   ],
+   "TRACTOR": [
+    12,
+    8,
+    "E"
+   ],
+   "PADDOCK": [
+    7,
+    5,
+    "E"
+   ],
+   "TURKEY": [
+    8,
+    5,
+    "S"
+   ],
+   "DONKEY": [
+    8,
+    2,
+    "SE"
+   ],
+   "FARMER": [
+    5,
+    0,
+    "SE"
+   ],
+   "HORSE": [
+    10,
+    14,
+    "S"
+   ],
+   "SHEEP": [
+    9,
+    2,
+    "SE"
+   ],
+   "GOOSE": [
+    5,
+    4,
+    "S"
+   ],
+   "GOAT": [
+    6,
+    9,
+    "S"
+   ],
+   "DUCK": [
+    5,
+    10,
+    "S"
+   ],
+   "BARN": [
+    11,
+    9,
+    "E"
+   ],
+   "COW": [
+    12,
+    11,
+    "S"
+   ],
+   "PIG": [
+    4,
+    7,
+    "SE"
+   ],
+   "HEN": [
+    4,
+    4,
+    "E"
+   ]
+  }
+ },
+ {
+  "n": 7,
+  "title": "Our Pets",
+  "level": "Easy",
+  "dirs": [
+   "E",
+   "S",
+   "SE"
+  ],
+  "words": [
+   "PUPPY",
+   "KITTEN",
+   "HAMSTER",
+   "RABBIT",
+   "GOLDFISH",
+   "PARROT",
+   "TORTOISE",
+   "GUINEA PIG",
+   "CANARY",
+   "GERBIL",
+   "FERRET",
+   "COLLAR",
+   "LEASH",
+   "KENNEL",
+   "BASKET",
+   "BRUSH"
+  ],
+  "grid": [
+   "CGRHVHNKGQTNSRT",
+   "EJUZINGIMGRACIL",
+   "ZIAITOGTGERCQLL",
+   "RPIANFNTORTOISE",
+   "HAMSTERELBHLVEA",
+   "TRBSDRANDILLCSS",
+   "IRHBRRBPFLLAGEH",
+   "DOONIEKAITYRIEQ",
+   "WTOCATLRSGMPPNT",
+   "ESLREOKRHKBRUSH",
+   "OSTHASFEHEETPMT",
+   "IJTECPOGNNETPAU",
+   "EOEESTICANARYAS",
+   "YRMGSXHDIOEDPHT",
+   "RHEIMOEECOTLQPI"
+  ],
+  "placed": {
+   "GUINEAPIG": [
+    0,
+    1,
+    "SE"
+   ],
+   "GOLDFISH": [
+    2,
+    8,
+    "S"
+   ],
+   "TORTOISE": [
+    3,
+    7,
+    "E"
+   ],
+   "HAMSTER": [
+    4,
+    0,
+    "E"
+   ],
+   "KITTEN": [
+    0,
+    7,
+    "S"
+   ],
+   "RABBIT": [
+    3,
+    0,
+    "SE"
+   ],
+   "PARROT": [
+    3,
+    1,
+    "S"
+   ],
+   "CANARY": [
+    12,
+    7,
+    "E"
+   ],
+   "GERBIL": [
+    1,
+    9,
+    "S"
+   ],
+   "FERRET": [
+    3,
+    5,
+    "S"
+   ],
+   "COLLAR": [
+    2,
+    11,
+    "S"
+   ],
+   "KENNEL": [
+    9,
+    6,
+    "SE"
+   ],
+   "BASKET": [
+    6,
+    6,
+    "SE"
+   ],
+   "PUPPY": [
+    8,
+    12,
+    "S"
+   ],
+   "LEASH": [
+    2,
+    14,
+    "S"
+   ],
+   "BRUSH": [
+    9,
+    10,
+    "E"
+   ]
+  }
+ },
+ {
+  "n": 8,
+  "title": "Garden Birds",
+  "level": "Easy",
+  "dirs": [
+   "E",
+   "S",
+   "SE"
+  ],
+  "words": [
+   "ROBIN",
+   "SPARROW",
+   "BLACKBIRD",
+   "THRUSH",
+   "WREN",
+   "FINCH",
+   "MAGPIE",
+   "PIGEON",
+   "STARLING",
+   "BLUE TIT",
+   "WOODPECKER",
+   "SWALLOW",
+   "CROW",
+   "JAY",
+   "NUTHATCH",
+   "OWL"
+  ],
+  "grid": [
+   "FCWBAIEOTTEOOIO",
+   "STARLINGWBHXGIH",
+   "WNUTHATCHLCRETP",
+   "AAROHLCOTULTMIE",
+   "LNINUROKCELATES",
+   "LHIAESUSBTSWREN",
+   "ONQODHMSAIROBIN",
+   "WDTOFINCHTROTSA",
+   "TOIVRHMFROIDNSA",
+   "WTASLIJAYODPRMA",
+   "AXSAKSLCGTWECGE",
+   "REYBCSURSPOCSNG",
+   "EEMNCOANWKIKAIA",
+   "PRDANETATNAEAAL",
+   "PIGEONCSPARROWH"
+  ],
+  "placed": {
+   "WOODPECKER": [
+    5,
+    11,
+    "S"
+   ],
+   "BLACKBIRD": [
+    0,
+    3,
+    "SE"
+   ],
+   "STARLING": [
+    1,
+    0,
+    "E"
+   ],
+   "NUTHATCH": [
+    2,
+    1,
+    "E"
+   ],
+   "SPARROW": [
+    14,
+    7,
+    "E"
+   ],
+   "BLUETIT": [
+    1,
+    9,
+    "S"
+   ],
+   "SWALLOW": [
+    1,
+    0,
+    "S"
+   ],
+   "THRUSH": [
+    2,
+    3,
+    "SE"
+   ],
+   "MAGPIE": [
+    8,
+    6,
+    "SE"
+   ],
+   "PIGEON": [
+    14,
+    0,
+    "E"
+   ],
+   "ROBIN": [
+    6,
+    10,
+    "E"
+   ],
+   "FINCH": [
+    7,
+    4,
+    "E"
+   ],
+   "WREN": [
+    5,
+    11,
+    "E"
+   ],
+   "CROW": [
+    7,
+    7,
+    "SE"
+   ],
+   "JAY": [
+    9,
+    6,
+    "E"
+   ],
+   "OWL": [
+    0,
+    7,
+    "SE"
+   ]
+  }
+ },
+ {
+  "n": 9,
+  "title": "Wild Animals",
+  "level": "Easy",
+  "dirs": [
+   "E",
+   "S",
+   "SE"
+  ],
+  "words": [
+   "LION",
+   "TIGER",
+   "ELEPHANT",
+   "GIRAFFE",
+   "ZEBRA",
+   "RHINO",
+   "HIPPO",
+   "CHEETAH",
+   "LEOPARD",
+   "GORILLA",
+   "KANGAROO",
+   "KOALA",
+   "PANDA",
+   "CAMEL",
+   "BUFFALO",
+   "MOOSE"
+  ],
+  "grid": [
+   "TSDAOQTIGERUXEU",
+   "EOLNTDEEOPWSDNR",
+   "MGAIUHCIHAZWOQA",
+   "KOALAHAARNRFONW",
+   "LRCGPEMNNDEAOSM",
+   "HIPPOZEBRAAIYFM",
+   "ILETSELUTNFAKAO",
+   "MLLIONAFREAHURO",
+   "AAETHGRFHHREZRS",
+   "ENPOTILAIBAEAHE",
+   "EEHEPRLLNNODIWU",
+   "DKANGAROOSMVARF",
+   "HENEEFRIEYMJNRJ",
+   "GOTCMFODNHMANUR",
+   "TTCHEETAHIRUTKR"
+  ],
+  "placed": {
+   "ELEPHANT": [
+    6,
+    2,
+    "S"
+   ],
+   "KANGAROO": [
+    11,
+    1,
+    "E"
+   ],
+   "GIRAFFE": [
+    8,
+    5,
+    "S"
+   ],
+   "CHEETAH": [
+    14,
+    2,
+    "E"
+   ],
+   "LEOPARD": [
+    7,
+    1,
+    "SE"
+   ],
+   "GORILLA": [
+    2,
+    1,
+    "S"
+   ],
+   "BUFFALO": [
+    5,
+    7,
+    "S"
+   ],
+   "TIGER": [
+    0,
+    6,
+    "E"
+   ],
+   "ZEBRA": [
+    5,
+    5,
+    "E"
+   ],
+   "RHINO": [
+    7,
+    8,
+    "S"
+   ],
+   "HIPPO": [
+    5,
+    0,
+    "E"
+   ],
+   "KOALA": [
+    3,
+    0,
+    "E"
+   ],
+   "PANDA": [
+    1,
+    9,
+    "S"
+   ],
+   "CAMEL": [
+    2,
+    6,
+    "S"
+   ],
+   "MOOSE": [
+    5,
+    14,
+    "S"
+   ],
+   "LION": [
+    7,
+    2,
+    "E"
+   ]
+  }
+ },
+ {
+  "n": 10,
+  "title": "Ocean Life",
+  "level": "Easy",
+  "dirs": [
+   "E",
+   "S",
+   "SE"
+  ],
+  "words": [
+   "DOLPHIN",
+   "WHALE",
+   "SHARK",
+   "OCTOPUS",
+   "SQUID",
+   "JELLYFISH",
+   "STARFISH",
+   "SEAHORSE",
+   "CRAB",
+   "LOBSTER",
+   "OYSTER",
+   "CORAL",
+   "TURTLE",
+   "SEAL",
+   "WALRUS",
+   "STINGRAY"
+  ],
+  "grid": [
+   "XETLSGIRICEMHRD",
+   "EFIOHSENEIWTSEB",
+   "EDLIYEITYOTHHIN",
+   "DNOTSSSTINGRAYR",
+   "UKBUNRTRQSENRLS",
+   "ERSRCEAEWEQIKME",
+   "RATTDHRNRAEUNCA",
+   "LJELLYFISHLHILL",
+   "SNREIMIHTOCRSDN",
+   "OCTOPUSIDRTSUIT",
+   "IODOLPHINSEWTSS",
+   "CRABOTTRLEELGUE",
+   "TAIEOHDTOEDLIDE",
+   "ZLOKJRIFPHFLTRS",
+   "ETTRMRTOSSSMDUO"
+  ],
+  "placed": {
+   "JELLYFISH": [
+    7,
+    1,
+    "E"
+   ],
+   "STARFISH": [
+    3,
+    6,
+    "S"
+   ],
+   "SEAHORSE": [
+    4,
+    9,
+    "S"
+   ],
+   "STINGRAY": [
+    3,
+    6,
+    "E"
+   ],
+   "DOLPHIN": [
+    10,
+    2,
+    "E"
+   ],
+   "OCTOPUS": [
+    9,
+    0,
+    "E"
+   ],
+   "LOBSTER": [
+    2,
+    2,
+    "S"
+   ],
+   "OYSTER": [
+    1,
+    3,
+    "SE"
+   ],
+   "TURTLE": [
+    3,
+    3,
+    "S"
+   ],
+   "WALRUS": [
+    5,
+    8,
+    "SE"
+   ],
+   "WHALE": [
+    1,
+    10,
+    "SE"
+   ],
+   "SHARK": [
+    1,
+    12,
+    "S"
+   ],
+   "SQUID": [
+    4,
+    9,
+    "SE"
+   ],
+   "CORAL": [
+    9,
+    1,
+    "S"
+   ],
+   "CRAB": [
+    11,
+    0,
+    "E"
+   ],
+   "SEAL": [
+    4,
+    14,
+    "S"
+   ]
+  }
+ },
+ {
+  "n": 11,
+  "title": "Bugs and Insects",
+  "level": "Easy",
+  "dirs": [
+   "E",
+   "S",
+   "SE"
+  ],
+  "words": [
+   "BEETLE",
+   "LADYBIRD",
+   "BUTTERFLY",
+   "MOTH",
+   "DRAGONFLY",
+   "GRASSHOPPER",
+   "CRICKET",
+   "LOCUST",
+   "WEEVIL",
+   "WASP",
+   "HORNET",
+   "CATERPILLAR",
+   "SPIDER",
+   "SNAIL",
+   "EARWIG",
+   "FIREFLY"
+  ],
+  "grid": [
+   "PCTIWFIIEFIISFO",
+   "IRSBEETLEHAWANN",
+   "WINUTARPNQOISPM",
+   "NCATERPILLARIAI",
+   "UKPTOWXAZLTENHI",
+   "OETEXIOHTMDPIEH",
+   "TTDRAGONFLYTHFT",
+   "OIIFNOGAUWEEVIL",
+   "DLXLADYBIRDSARE",
+   "IONYGRASSHOPPER",
+   "MTECWASPDRSAGFT",
+   "MBERSNAILELGLLL",
+   "LOCUSTODURMSEYS",
+   "EETTROTEEASSZIO",
+   "HMTHENSRWOTNRAA"
+  ],
+  "placed": {
+   "GRASSHOPPER": [
+    9,
+    4,
+    "E"
+   ],
+   "CATERPILLAR": [
+    3,
+    1,
+    "E"
+   ],
+   "BUTTERFLY": [
+    1,
+    3,
+    "S"
+   ],
+   "DRAGONFLY": [
+    6,
+    2,
+    "E"
+   ],
+   "LADYBIRD": [
+    8,
+    3,
+    "E"
+   ],
+   "CRICKET": [
+    0,
+    1,
+    "S"
+   ],
+   "FIREFLY": [
+    6,
+    13,
+    "S"
+   ],
+   "BEETLE": [
+    1,
+    3,
+    "E"
+   ],
+   "LOCUST": [
+    12,
+    0,
+    "E"
+   ],
+   "WEEVIL": [
+    7,
+    9,
+    "E"
+   ],
+   "HORNET": [
+    1,
+    9,
+    "SE"
+   ],
+   "SPIDER": [
+    9,
+    7,
+    "S"
+   ],
+   "EARWIG": [
+    1,
+    5,
+    "S"
+   ],
+   "SNAIL": [
+    11,
+    4,
+    "E"
+   ],
+   "MOTH": [
+    11,
+    0,
+    "SE"
+   ],
+   "WASP": [
+    10,
+    4,
+    "E"
+   ]
+  }
+ },
+ {
+  "n": 12,
+  "title": "Trees of the Forest",
+  "level": "Easy",
+  "dirs": [
+   "E",
+   "S",
+   "SE"
+  ],
+  "words": [
+   "OAK",
+   "BIRCH",
+   "PINE",
+   "SPRUCE",
+   "MAPLE",
+   "WILLOW",
+   "ASH",
+   "BEECH",
+   "ELM",
+   "CEDAR",
+   "LARCH",
+   "ROWAN",
+   "ALDER",
+   "ASPEN",
+   "HAZEL",
+   "HOLLY"
+  ],
+  "grid": [
+   "ENATBYHHAELDHET",
+   "AAAOAKNIOMWEOHM",
+   "ECLRSCSTYHAHNAW",
+   "IPEDPCSEYYBSDCQ",
+   "RSNAEAETGDTETON",
+   "SGMTNROMCAXWELM",
+   "NNLAEOGPXFBIRCH",
+   "REHAHWILEECLEAH",
+   "NTIKLARCHNBLHSI",
+   "CYDMTNZBETTOLTO",
+   "YGNOEAEEBDMWNYM",
+   "RDRHUHODLTASHMS",
+   "GZTDENLCTSPRUCE",
+   "EEREEUTHOLLYGNC",
+   "ALRTNSFPINEURQO"
+  ],
+  "placed": {
+   "SPRUCE": [
+    12,
+    9,
+    "E"
+   ],
+   "WILLOW": [
+    5,
+    11,
+    "S"
+   ],
+   "BIRCH": [
+    6,
+    10,
+    "E"
+   ],
+   "MAPLE": [
+    10,
+    10,
+    "S"
+   ],
+   "BEECH": [
+    3,
+    10,
+    "SE"
+   ],
+   "CEDAR": [
+    8,
+    7,
+    "SE"
+   ],
+   "LARCH": [
+    8,
+    4,
+    "E"
+   ],
+   "ROWAN": [
+    5,
+    5,
+    "S"
+   ],
+   "ALDER": [
+    1,
+    1,
+    "SE"
+   ],
+   "ASPEN": [
+    1,
+    4,
+    "S"
+   ],
+   "HAZEL": [
+    7,
+    4,
+    "SE"
+   ],
+   "HOLLY": [
+    13,
+    7,
+    "E"
+   ],
+   "PINE": [
+    14,
+    7,
+    "E"
+   ],
+   "OAK": [
+    1,
+    3,
+    "E"
+   ],
+   "ASH": [
+    11,
+    10,
+    "E"
+   ],
+   "ELM": [
+    5,
+    12,
+    "E"
+   ]
+  }
+ },
+ {
+  "n": 13,
+  "title": "Flower Garden",
+  "level": "Easy",
+  "dirs": [
+   "E",
+   "S",
+   "SE"
+  ],
+  "words": [
+   "ROSE",
+   "TULIP",
+   "DAISY",
+   "LILY",
+   "DAFFODIL",
+   "POPPY",
+   "ORCHID",
+   "IRIS",
+   "PANSY",
+   "VIOLET",
+   "LAVENDER",
+   "MARIGOLD",
+   "SUNFLOWER",
+   "PEONY",
+   "DAHLIA",
+   "LILAC"
+  ],
+  "grid": [
+   "HDRHRONTOOTHNTM",
+   "BEIFEESDITDEAEE",
+   "DHRWIHSESHHONII",
+   "AFYTEETMMDLISLS",
+   "IDNUAEISNFQSBSI",
+   "SLILYWRIITITAOI",
+   "YUIIVRAAEEDQSFH",
+   "HMNPIMTDIIAQNEY",
+   "DAFFODILHUWSGSI",
+   "PRSNLRARIPNAEPL",
+   "AIPVEOCHILOREAE",
+   "TGTETEWHLSAPTNI",
+   "TOSROSEEIIRCPSW",
+   "PLAVENDERDAODYI",
+   "LDTAEGYUINALAOQ"
+  ],
+  "placed": {
+   "SUNFLOWER": [
+    5,
+    0,
+    "SE"
+   ],
+   "DAFFODIL": [
+    8,
+    0,
+    "E"
+   ],
+   "LAVENDER": [
+    13,
+    1,
+    "E"
+   ],
+   "MARIGOLD": [
+    7,
+    1,
+    "S"
+   ],
+   "ORCHID": [
+    8,
+    4,
+    "SE"
+   ],
+   "VIOLET": [
+    6,
+    4,
+    "S"
+   ],
+   "DAHLIA": [
+    8,
+    5,
+    "SE"
+   ],
+   "TULIP": [
+    3,
+    3,
+    "S"
+   ],
+   "DAISY": [
+    2,
+    0,
+    "S"
+   ],
+   "POPPY": [
+    9,
+    9,
+    "SE"
+   ],
+   "PANSY": [
+    9,
+    13,
+    "S"
+   ],
+   "PEONY": [
+    10,
+    2,
+    "SE"
+   ],
+   "LILAC": [
+    8,
+    7,
+    "SE"
+   ],
+   "ROSE": [
+    12,
+    3,
+    "E"
+   ],
+   "LILY": [
+    5,
+    1,
+    "E"
+   ],
+   "IRIS": [
+    8,
+    6,
+    "SE"
+   ]
+  }
+ },
+ {
+  "n": 14,
+  "title": "Herbs and Spices",
+  "level": "Easy",
+  "dirs": [
+   "E",
+   "S",
+   "SE"
+  ],
+  "words": [
+   "BASIL",
+   "THYME",
+   "OREGANO",
+   "PARSLEY",
+   "ROSEMARY",
+   "SAGE",
+   "MINT",
+   "DILL",
+   "CHIVES",
+   "CORIANDER",
+   "CUMIN",
+   "PAPRIKA",
+   "NUTMEG",
+   "GINGER",
+   "CLOVES",
+   "TURMERIC"
+  ],
+  "grid": [
+   "RLCLOVESAGELTHO",
+   "YDNHPKTGNANXQXD",
+   "EACGIPEMASSUERO",
+   "ICVODVAAEEAWCOW",
+   "LATURMERICRNHEA",
+   "XAENKIBSSHOITNY",
+   "PAPRIKAKULSLAEI",
+   "HROTTWSNIOEMIOA",
+   "ROGDMHICDRMYKEU",
+   "OEGIIRLUQEALTYB",
+   "MDZLNUTMEGRAHAO",
+   "MAILTGAINAYEOUF",
+   "PATHYMENMNVUTQH",
+   "XHUAEUHRDORAIHE",
+   "KEREYAEPCRRGUWN"
+  ],
+  "placed": {
+   "CORIANDER": [
+    2,
+    2,
+    "SE"
+   ],
+   "ROSEMARY": [
+    4,
+    10,
+    "S"
+   ],
+   "TURMERIC": [
+    4,
+    2,
+    "E"
+   ],
+   "OREGANO": [
+    7,
+    9,
+    "S"
+   ],
+   "PARSLEY": [
+    2,
+    5,
+    "SE"
+   ],
+   "PAPRIKA": [
+    6,
+    0,
+    "E"
+   ],
+   "CHIVES": [
+    0,
+    2,
+    "SE"
+   ],
+   "NUTMEG": [
+    10,
+    4,
+    "E"
+   ],
+   "GINGER": [
+    8,
+    2,
+    "SE"
+   ],
+   "CLOVES": [
+    0,
+    2,
+    "E"
+   ],
+   "BASIL": [
+    5,
+    6,
+    "S"
+   ],
+   "THYME": [
+    12,
+    2,
+    "E"
+   ],
+   "CUMIN": [
+    8,
+    7,
+    "S"
+   ],
+   "SAGE": [
+    0,
+    7,
+    "E"
+   ],
+   "MINT": [
+    8,
+    4,
+    "S"
+   ],
+   "DILL": [
+    8,
+    3,
+    "S"
+   ]
+  }
+ },
+ {
+  "n": 15,
+  "title": "What's the Weather?",
+  "level": "Easy",
+  "dirs": [
+   "E",
+   "S",
+   "SE"
+  ],
+  "words": [
+   "SUNNY",
+   "CLOUDY",
+   "TORNADO",
+   "SNOW",
+   "SLEET",
+   "HAIL",
+   "FOG",
+   "MIST",
+   "DRIZZLE",
+   "THUNDER",
+   "LIGHTNING",
+   "RAINBOW",
+   "BREEZE",
+   "GALE",
+   "STORM",
+   "FROST"
+  ],
+  "grid": [
+   "FTOSVTDSRNLIALE",
+   "DRHQIEQHAWEIGXV",
+   "CLOUDYGIADEQEAA",
+   "DENSNFOGMISTTER",
+   "THMTTDSLATLTTTE",
+   "EVACDREDMLESAOS",
+   "ASEVAIARFAEUIRW",
+   "SDTNAALIGHTNING",
+   "TRIOFONZNLSNSAN",
+   "NHEBREEZEBNYZDN",
+   "IINTSMHLLOOUYOK",
+   "NIHNEEOETOWWEAR",
+   "TIEQACUTEAEESWL",
+   "DOLEHGVESISIREH",
+   "NEOILATSXPUIHIT"
+  ],
+  "placed": {
+   "LIGHTNING": [
+    7,
+    6,
+    "E"
+   ],
+   "TORNADO": [
+    4,
+    13,
+    "S"
+   ],
+   "DRIZZLE": [
+    5,
+    7,
+    "S"
+   ],
+   "THUNDER": [
+    0,
+    1,
+    "SE"
+   ],
+   "RAINBOW": [
+    5,
+    5,
+    "SE"
+   ],
+   "CLOUDY": [
+    2,
+    0,
+    "E"
+   ],
+   "BREEZE": [
+    9,
+    3,
+    "E"
+   ],
+   "SUNNY": [
+    5,
+    11,
+    "S"
+   ],
+   "SLEET": [
+    3,
+    10,
+    "S"
+   ],
+   "STORM": [
+    6,
+    1,
+    "SE"
+   ],
+   "FROST": [
+    0,
+    0,
+    "SE"
+   ],
+   "SNOW": [
+    8,
+    10,
+    "S"
+   ],
+   "HAIL": [
+    1,
+    7,
+    "SE"
+   ],
+   "MIST": [
+    3,
+    8,
+    "E"
+   ],
+   "GALE": [
+    3,
+    7,
+    "SE"
+   ],
+   "FOG": [
+    3,
+    5,
+    "E"
+   ]
+  }
+ },
+ {
+  "n": 16,
+  "title": "Autumn Days",
+  "level": "Easy",
+  "dirs": [
+   "E",
+   "S",
+   "SE"
+  ],
+  "words": [
+   "LEAVES",
+   "ACORN",
+   "CONKER",
+   "HARVEST",
+   "PUMPKIN",
+   "APPLES",
+   "SCARF",
+   "RAKE",
+   "BONFIRE",
+   "CHESTNUT",
+   "SQUIRREL",
+   "MUSHROOM",
+   "MIST",
+   "GOLDEN",
+   "CRISP",
+   "OCTOBER"
+  ],
+  "grid": [
+   "HAMNRFELUHCISDE",
+   "NPRODISSGIQMNSL",
+   "EOEHGCRISPNNIII",
+   "SPHTSORIBANCDGI",
+   "AQMIANHNOCPYNOW",
+   "DPUMPKINNOYPOLN",
+   "HNSICETXFRLELDT",
+   "LIHQRRCLINLEHEM",
+   "NKRMORHARVESTNS",
+   "FFOTITEAENARAXD",
+   "HEONTSSLGAVWTOE",
+   "EBMSIETJLRENMTA",
+   "PSTIHDNTCASCARF",
+   "CAETETURSKXSMHN",
+   "NIMVOCTOBERDTWJ"
+  ],
+  "placed": {
+   "CHESTNUT": [
+    7,
+    6,
+    "S"
+   ],
+   "SQUIRREL": [
+    3,
+    0,
+    "SE"
+   ],
+   "MUSHROOM": [
+    4,
+    2,
+    "S"
+   ],
+   "HARVEST": [
+    8,
+    6,
+    "E"
+   ],
+   "PUMPKIN": [
+    5,
+    1,
+    "E"
+   ],
+   "BONFIRE": [
+    3,
+    8,
+    "S"
+   ],
+   "OCTOBER": [
+    14,
+    4,
+    "E"
+   ],
+   "LEAVES": [
+    7,
+    10,
+    "S"
+   ],
+   "CONKER": [
+    2,
+    5,
+    "S"
+   ],
+   "APPLES": [
+    3,
+    9,
+    "SE"
+   ],
+   "GOLDEN": [
+    3,
+    13,
+    "S"
+   ],
+   "ACORN": [
+    3,
+    9,
+    "S"
+   ],
+   "SCARF": [
+    12,
+    10,
+    "E"
+   ],
+   "CRISP": [
+    2,
+    5,
+    "E"
+   ],
+   "RAKE": [
+    11,
+    9,
+    "S"
+   ],
+   "MIST": [
+    8,
+    3,
+    "SE"
+   ]
+  }
+ },
+ {
+  "n": 17,
+  "title": "Winter Wonderland",
+  "level": "Easy",
+  "dirs": [
+   "E",
+   "S",
+   "SE"
+  ],
+  "words": [
+   "SNOWMAN",
+   "SLEDGE",
+   "ICICLE",
+   "MITTENS",
+   "SCARF",
+   "FROST",
+   "BLIZZARD",
+   "SKATES",
+   "FIREPLACE",
+   "COCOA",
+   "SNOWFLAKE",
+   "IGLOO",
+   "PINE CONE",
+   "BOOTS",
+   "ICE",
+   "CHILLY"
+  ],
+  "grid": [
+   "TLEUAHIIEEIRLSC",
+   "ASLHTHACSAIARHA",
+   "SVBSHUCEILOJRAI",
+   "NNOSTCEITCESPNF",
+   "OAOBCSCHILLYIRY",
+   "WCTWLALMITTENSN",
+   "MASZFIREPLACEKT",
+   "AKNRULZFDTETCAI",
+   "NOCOCOAZIGLOOTN",
+   "TSOHUTGKAFETNEP",
+   "HOONINHCERRUESN",
+   "RZBZHBMVRODOSNR",
+   "EMTTRSAWISNTAPE",
+   "IEHSSGATRTTOTAG",
+   "HNFIUNEANTATIHI"
+  ],
+  "placed": {
+   "FIREPLACE": [
+    6,
+    4,
+    "E"
+   ],
+   "SNOWFLAKE": [
+    2,
+    0,
+    "SE"
+   ],
+   "BLIZZARD": [
+    4,
+    3,
+    "SE"
+   ],
+   "PINECONE": [
+    3,
+    12,
+    "S"
+   ],
+   "SNOWMAN": [
+    2,
+    0,
+    "S"
+   ],
+   "MITTENS": [
+    5,
+    7,
+    "E"
+   ],
+   "SLEDGE": [
+    4,
+    5,
+    "SE"
+   ],
+   "ICICLE": [
+    0,
+    6,
+    "SE"
+   ],
+   "SKATES": [
+    5,
+    13,
+    "S"
+   ],
+   "CHILLY": [
+    4,
+    6,
+    "E"
+   ],
+   "SCARF": [
+    3,
+    3,
+    "SE"
+   ],
+   "FROST": [
+    9,
+    9,
+    "S"
+   ],
+   "COCOA": [
+    8,
+    2,
+    "E"
+   ],
+   "IGLOO": [
+    8,
+    8,
+    "E"
+   ],
+   "BOOTS": [
+    2,
+    2,
+    "S"
+   ],
+   "ICE": [
+    0,
+    7,
+    "S"
+   ]
+  }
+ },
+ {
+  "n": 18,
+  "title": "Spring Has Sprung",
+  "level": "Easy",
+  "dirs": [
+   "E",
+   "S",
+   "SE"
+  ],
+  "words": [
+   "BLOSSOM",
+   "BUDS",
+   "LAMBS",
+   "NEST",
+   "EGGS",
+   "TULIPS",
+   "DAFFODILS",
+   "SHOWERS",
+   "GREEN",
+   "SEEDLINGS",
+   "MEADOW",
+   "CHIRPING",
+   "SUNSHINE",
+   "APRIL",
+   "MAY",
+   "BEES"
+  ],
+  "grid": [
+   "YWDAFFODILSIAJN",
+   "ITXREINHGNESTMM",
+   "BYNSXYAYRMEIWAA",
+   "LRSOHTTMEADOWNI",
+   "OJYGTOTOEYLKTID",
+   "SODHCEWNNBIARPB",
+   "SUNSHINENUNPMEE",
+   "OTLNISESRDGRSBE",
+   "MHUARUEGGSSIOAS",
+   "ESALPHAEOEELNKS",
+   "AXREIIPTEDTQHRE",
+   "EELLNPTDLTOVADC",
+   "UGGEGESUWSIHTOT",
+   "DCIANUENNHRNTAC",
+   "NEANTIONIODEBTA"
+  ],
+  "placed": {
+   "DAFFODILS": [
+    0,
+    2,
+    "E"
+   ],
+   "SEEDLINGS": [
+    0,
+    10,
+    "S"
+   ],
+   "CHIRPING": [
+    5,
+    4,
+    "S"
+   ],
+   "SUNSHINE": [
+    6,
+    0,
+    "E"
+   ],
+   "BLOSSOM": [
+    2,
+    0,
+    "S"
+   ],
+   "SHOWERS": [
+    2,
+    3,
+    "SE"
+   ],
+   "TULIPS": [
+    7,
+    1,
+    "SE"
+   ],
+   "MEADOW": [
+    3,
+    7,
+    "E"
+   ],
+   "LAMBS": [
+    4,
+    10,
+    "SE"
+   ],
+   "GREEN": [
+    1,
+    8,
+    "S"
+   ],
+   "APRIL": [
+    5,
+    11,
+    "S"
+   ],
+   "BUDS": [
+    5,
+    9,
+    "S"
+   ],
+   "NEST": [
+    1,
+    9,
+    "E"
+   ],
+   "EGGS": [
+    8,
+    6,
+    "E"
+   ],
+   "BEES": [
+    5,
+    14,
+    "S"
+   ],
+   "MAY": [
+    2,
+    9,
+    "S"
+   ]
+  }
+ },
+ {
+  "n": 19,
+  "title": "Summer Fun",
+  "level": "Easy",
+  "dirs": [
+   "E",
+   "S",
+   "SE"
+  ],
+  "words": [
+   "SUNSHINE",
+   "PICNIC",
+   "ICE CREAM",
+   "SANDALS",
+   "SWIMMING",
+   "HOLIDAY",
+   "LEMONADE",
+   "BARBECUE",
+   "SUNHAT",
+   "DECKCHAIR",
+   "FAN",
+   "STRAWBERRY",
+   "PADDLING",
+   "JULY",
+   "AUGUST",
+   "GARDEN PARTY"
+  ],
+  "grid": [
+   "JSANDALSCSAMTEW",
+   "UZSAAUISTBCDTAS",
+   "LEOUOTNWNAPVEPH",
+   "YEFANAJITRADSHD",
+   "SPMCSSUMHBDEOEG",
+   "YAMOUTHMSEDCTEO",
+   "THNINRYICCLKANB",
+   "AOOOHAINNUICUAO",
+   "WLEEAWDGTENHGPD",
+   "FIQETBMEEJGAURT",
+   "TDAICECREAMISKR",
+   "LAOGARDENPARTYL",
+   "IYFGIRPICNICOSI",
+   "OAUEEYOIAMLISOE",
+   "EINOEEWOVCTHPTH"
+  ],
+  "placed": {
+   "GARDENPARTY": [
+    11,
+    3,
+    "E"
+   ],
+   "STRAWBERRY": [
+    4,
+    5,
+    "S"
+   ],
+   "DECKCHAIR": [
+    3,
+    11,
+    "S"
+   ],
+   "SUNSHINE": [
+    1,
+    2,
+    "SE"
+   ],
+   "ICECREAM": [
+    10,
+    3,
+    "E"
+   ],
+   "SWIMMING": [
+    1,
+    7,
+    "S"
+   ],
+   "LEMONADE": [
+    2,
+    0,
+    "SE"
+   ],
+   "BARBECUE": [
+    1,
+    9,
+    "S"
+   ],
+   "PADDLING": [
+    2,
+    10,
+    "S"
+   ],
+   "SANDALS": [
+    0,
+    1,
+    "E"
+   ],
+   "HOLIDAY": [
+    6,
+    1,
+    "S"
+   ],
+   "PICNIC": [
+    12,
+    6,
+    "E"
+   ],
+   "SUNHAT": [
+    4,
+    4,
+    "S"
+   ],
+   "AUGUST": [
+    6,
+    12,
+    "S"
+   ],
+   "JULY": [
+    0,
+    0,
+    "S"
+   ],
+   "FAN": [
+    3,
+    2,
+    "E"
+   ]
+  }
+ },
+ {
+  "n": 20,
+  "title": "At the Seaside",
+  "level": "Easy",
+  "dirs": [
+   "E",
+   "S",
+   "SE"
+  ],
+  "words": [
+   "SAND",
+   "WAVES",
+   "SHELLS",
+   "BUCKET",
+   "SPADE",
+   "PIER",
+   "LIGHTHOUSE",
+   "TIDE",
+   "SEAGULL",
+   "ROCKPOOL",
+   "TOWEL",
+   "UMBRELLA",
+   "DUNES",
+   "HARBOUR",
+   "SURF",
+   "PEBBLES"
+  ],
+  "grid": [
+   "TEOEJDUNESNAVEN",
+   "RNDSEHIWTOHEEDE",
+   "SSTRYAAATNTEAHD",
+   "HNWHOROCKPOOLGI",
+   "HNFVHBSRTUWOILM",
+   "TPRAROTULTEEGBS",
+   "IRYTZUEMNNLTHSP",
+   "DPOPRRXBAHAATEA",
+   "ESELPIERBUOLHID",
+   "OGRBWAVESUXXOPE",
+   "NTREBSNLDECSURF",
+   "IECTQLILTORKSSE",
+   "BESTTSEAGULLEAF",
+   "WDAEAUWSANDGPTI",
+   "TNHARHRIARHEHNA"
+  ],
+  "placed": {
+   "LIGHTHOUSE": [
+    3,
+    12,
+    "S"
+   ],
+   "ROCKPOOL": [
+    3,
+    5,
+    "E"
+   ],
+   "UMBRELLA": [
+    5,
+    7,
+    "S"
+   ],
+   "SEAGULL": [
+    12,
+    5,
+    "E"
+   ],
+   "HARBOUR": [
+    1,
+    5,
+    "S"
+   ],
+   "PEBBLES": [
+    7,
+    1,
+    "SE"
+   ],
+   "SHELLS": [
+    0,
+    9,
+    "SE"
+   ],
+   "BUCKET": [
+    8,
+    8,
+    "SE"
+   ],
+   "WAVES": [
+    9,
+    4,
+    "E"
+   ],
+   "SPADE": [
+    5,
+    14,
+    "S"
+   ],
+   "TOWEL": [
+    2,
+    10,
+    "S"
+   ],
+   "DUNES": [
+    0,
+    5,
+    "E"
+   ],
+   "SAND": [
+    13,
+    7,
+    "E"
+   ],
+   "PIER": [
+    8,
+    4,
+    "E"
+   ],
+   "TIDE": [
+    5,
+    0,
+    "S"
+   ],
+   "SURF": [
+    10,
+    11,
+    "E"
+   ]
+  }
+ },
+ {
+  "n": 21,
+  "title": "Camping Trip",
+  "level": "Easy",
+  "dirs": [
+   "E",
+   "S",
+   "SE"
+  ],
+  "words": [
+   "TENT",
+   "CAMPFIRE",
+   "LANTERN",
+   "COMPASS",
+   "SLEEPING BAG",
+   "BACKPACK",
+   "FLASHLIGHT",
+   "KINDLING",
+   "STOVE",
+   "MARSHMALLOW",
+   "CANOE",
+   "TRAIL",
+   "MAP",
+   "PEGS",
+   "HAMMOCK",
+   "STARS"
+  ],
+  "grid": [
+   "NSPIEHOECOLPIAT",
+   "GKSIWLTWODJLIIO",
+   "MATTHNZLAALTASD",
+   "YREYACESDWTWUPR",
+   "USIEMRUHTNNSDJA",
+   "ORTEMTSMROOLNAH",
+   "TTNGOCPASSVECTD",
+   "RRLECAMPFIRESKL",
+   "TMAOKNYBACKPACK",
+   "TENTBOTBEEAIUOR",
+   "ITTUPEGSNSRNASA",
+   "IREFFLASHLIGHTN",
+   "MARSHMALLOWBHOP",
+   "IINSRIYCOMPASSI",
+   "ELICKINDLINGSTH"
+  ],
+  "placed": {
+   "SLEEPINGBAG": [
+    4,
+    11,
+    "S"
+   ],
+   "MARSHMALLOW": [
+    12,
+    0,
+    "E"
+   ],
+   "FLASHLIGHT": [
+    11,
+    4,
+    "E"
+   ],
+   "CAMPFIRE": [
+    7,
+    4,
+    "E"
+   ],
+   "BACKPACK": [
+    8,
+    7,
+    "E"
+   ],
+   "KINDLING": [
+    14,
+    4,
+    "E"
+   ],
+   "LANTERN": [
+    7,
+    2,
+    "S"
+   ],
+   "COMPASS": [
+    13,
+    7,
+    "E"
+   ],
+   "HAMMOCK": [
+    2,
+    4,
+    "S"
+   ],
+   "STOVE": [
+    3,
+    7,
+    "SE"
+   ],
+   "CANOE": [
+    6,
+    5,
+    "S"
+   ],
+   "TRAIL": [
+    10,
+    1,
+    "S"
+   ],
+   "STARS": [
+    1,
+    2,
+    "SE"
+   ],
+   "TENT": [
+    9,
+    0,
+    "E"
+   ],
+   "PEGS": [
+    10,
+    4,
+    "E"
+   ],
+   "MAP": [
+    5,
+    7,
+    "S"
+   ]
+  }
+ },
+ {
+  "n": 22,
+  "title": "Out for a Walk",
+  "level": "Easy",
+  "dirs": [
+   "E",
+   "S",
+   "SE"
+  ],
+  "words": [
+   "HEDGEROW",
+   "STILE",
+   "BRIDGE",
+   "MEADOW",
+   "HILLSIDE",
+   "VALLEY",
+   "STREAM",
+   "WOODLAND",
+   "BOOTS",
+   "SIGNPOST",
+   "VIEW",
+   "PICNIC",
+   "WALKING STICK",
+   "FOOTPATH",
+   "BENCH",
+   "GATE"
+  ],
+  "grid": [
+   "HOILNAPIXMIPLBR",
+   "PAIMGESTULUVIEW",
+   "HEDGEROWOODLAND",
+   "HOFOOTPATHWSSCA",
+   "EGNBJVALLEYOUHR",
+   "BSTREAMKHELAXNH",
+   "CNHILLSIDEIRHTR",
+   "SGGDLPTNXLQMPOT",
+   "AIAGRUIGEPTEEST",
+   "IHGEDLLSLITAOGN",
+   "IAVKAZETECBDVAN",
+   "CRIAHHSIGNPOSTS",
+   "IMCEALBCIILWOEO",
+   "TELRFSLKFCIERTC",
+   "NIEENMOHOPMOCCS"
+  ],
+  "placed": {
+   "WALKINGSTICK": [
+    2,
+    7,
+    "S"
+   ],
+   "HEDGEROW": [
+    2,
+    0,
+    "E"
+   ],
+   "HILLSIDE": [
+    6,
+    2,
+    "E"
+   ],
+   "WOODLAND": [
+    2,
+    7,
+    "E"
+   ],
+   "SIGNPOST": [
+    11,
+    6,
+    "E"
+   ],
+   "FOOTPATH": [
+    3,
+    2,
+    "E"
+   ],
+   "BRIDGE": [
+    4,
+    3,
+    "S"
+   ],
+   "MEADOW": [
+    7,
+    11,
+    "S"
+   ],
+   "VALLEY": [
+    4,
+    5,
+    "E"
+   ],
+   "STREAM": [
+    5,
+    1,
+    "E"
+   ],
+   "PICNIC": [
+    8,
+    9,
+    "S"
+   ],
+   "STILE": [
+    6,
+    6,
+    "S"
+   ],
+   "BOOTS": [
+    10,
+    10,
+    "SE"
+   ],
+   "BENCH": [
+    0,
+    13,
+    "S"
+   ],
+   "VIEW": [
+    1,
+    11,
+    "E"
+   ],
+   "GATE": [
+    9,
+    13,
+    "S"
+   ]
+  }
+ },
+ {
+  "n": 23,
+  "title": "In the Garden Shed",
+  "level": "Easy",
+  "dirs": [
+   "E",
+   "S",
+   "SE"
+  ],
+  "words": [
+   "SPADE",
+   "FORK",
+   "HOE",
+   "RAKE",
+   "TROWEL",
+   "SHEARS",
+   "HOSE",
+   "WHEELBARROW",
+   "WATERING CAN",
+   "GLOVES",
+   "SEEDS",
+   "COMPOST",
+   "POTS",
+   "TWINE",
+   "SECATEURS",
+   "LADDER"
+  ],
+  "grid": [
+   "NBWOSSNRSTNAUGL",
+   "ONIHSENNELUHSTG",
+   "TWATERINGCANPWS",
+   "ORJMCEAASLNDAIH",
+   "SROTAALKHNOEDNR",
+   "QTEWTNFBEIOVEEH",
+   "OSAOEEOOATNEEMR",
+   "AXHRULPTRRAHXSN",
+   "CUHORASISKRCOEQ",
+   "IDDNSTTCIDEOPEL",
+   "EANTDEHEGLIMWDM",
+   "NEBLDTIOARPPGSD",
+   "MHPVBMNORHHONQT",
+   "LDWZERJEHEOSTWR",
+   "LEEJANVXPROTDSS"
+  ],
+  "placed": {
+   "WHEELBARROW": [
+    0,
+    2,
+    "SE"
+   ],
+   "WATERINGCAN": [
+    2,
+    1,
+    "E"
+   ],
+   "SECATEURS": [
+    1,
+    4,
+    "S"
+   ],
+   "COMPOST": [
+    8,
+    11,
+    "S"
+   ],
+   "TROWEL": [
+    2,
+    0,
+    "SE"
+   ],
+   "SHEARS": [
+    3,
+    8,
+    "S"
+   ],
+   "GLOVES": [
+    2,
+    8,
+    "SE"
+   ],
+   "LADDER": [
+    1,
+    9,
+    "SE"
+   ],
+   "SPADE": [
+    1,
+    12,
+    "S"
+   ],
+   "SEEDS": [
+    7,
+    13,
+    "S"
+   ],
+   "TWINE": [
+    1,
+    13,
+    "S"
+   ],
+   "FORK": [
+    5,
+    6,
+    "SE"
+   ],
+   "RAKE": [
+    2,
+    5,
+    "SE"
+   ],
+   "HOSE": [
+    7,
+    2,
+    "SE"
+   ],
+   "POTS": [
+    11,
+    10,
+    "SE"
+   ],
+   "HOE": [
+    7,
+    11,
+    "SE"
+   ]
+  }
+ },
+ {
+  "n": 24,
+  "title": "Toolbox",
+  "level": "Easy",
+  "dirs": [
+   "E",
+   "S",
+   "SE"
+  ],
+  "words": [
+   "HAMMER",
+   "SCREWDRIVER",
+   "WRENCH",
+   "PLIERS",
+   "TOOLBELT",
+   "DRILL",
+   "CHISEL",
+   "LEVEL",
+   "TAPE MEASURE",
+   "NAILS",
+   "SCREWS",
+   "BOLTS",
+   "SANDPAPER",
+   "CLAMP",
+   "FILE",
+   "MALLET"
+  ],
+  "grid": [
+   "EUUIQNDUOSCREWS",
+   "IGQSCREWDRIVERY",
+   "CWBTWETTUWLEVEL",
+   "LOTOOLBELTYLONA",
+   "AZTALNRCEETERCR",
+   "MPDOPTAHTODAAHL",
+   "PAENDESIWURGEAS",
+   "AXLPYRMSLEICZZW",
+   "EFALDMIEESINAAO",
+   "NSCIEWELAMCMHSS",
+   "FILEITKSLSIOANN",
+   "QPARTOERNOUFMAH",
+   "ESNSANDPAPERMRE",
+   "PRTENIXOOLHZECE",
+   "RXTJSMJGIPOSRPE"
+  ],
+  "placed": {
+   "SCREWDRIVER": [
+    1,
+    3,
+    "E"
+   ],
+   "TAPEMEASURE": [
+    3,
+    2,
+    "SE"
+   ],
+   "SANDPAPER": [
+    12,
+    3,
+    "E"
+   ],
+   "TOOLBELT": [
+    3,
+    2,
+    "E"
+   ],
+   "HAMMER": [
+    9,
+    12,
+    "S"
+   ],
+   "WRENCH": [
+    0,
+    13,
+    "S"
+   ],
+   "PLIERS": [
+    7,
+    3,
+    "S"
+   ],
+   "CHISEL": [
+    4,
+    7,
+    "S"
+   ],
+   "SCREWS": [
+    0,
+    9,
+    "E"
+   ],
+   "MALLET": [
+    5,
+    0,
+    "SE"
+   ],
+   "DRILL": [
+    6,
+    4,
+    "SE"
+   ],
+   "LEVEL": [
+    2,
+    10,
+    "E"
+   ],
+   "NAILS": [
+    4,
+    5,
+    "SE"
+   ],
+   "BOLTS": [
+    2,
+    2,
+    "SE"
+   ],
+   "CLAMP": [
+    2,
+    0,
+    "S"
+   ],
+   "FILE": [
+    10,
+    0,
+    "E"
+   ]
+  }
+ },
+ {
+  "n": 25,
+  "title": "Colours",
+  "level": "Easy",
+  "dirs": [
+   "E",
+   "S",
+   "SE"
+  ],
+  "words": [
+   "RED",
+   "BLUE",
+   "GREEN",
+   "YELLOW",
+   "ORANGE",
+   "PURPLE",
+   "PINK",
+   "BROWN",
+   "BLACK",
+   "WHITE",
+   "GREY",
+   "SILVER",
+   "GOLD",
+   "TURQUOISE",
+   "MAROON",
+   "NAVY"
+  ],
+  "grid": [
+   "TIABMEATIRELNVS",
+   "AJNSERAEGHRQAFI",
+   "NCFETOFADNTTHKA",
+   "AAHWURTENNRDEEY",
+   "LTBRHOOELMHNNFA",
+   "UTSMEISLLDAEANN",
+   "DIUACTTRYGREYVA",
+   "LGORANGEERATLTY",
+   "CAXOQOBDMEGMRDX",
+   "NBQOPURPLEEOBCM",
+   "IHLNAEOPINKNLOO",
+   "AEIAPMWINACSUDI",
+   "ETAECWNTSILVERY",
+   "MHCWAKAQYELLOWU",
+   "RCENRWCQOAUFENC"
+  ],
+  "placed": {
+   "TURQUOISE": [
+    5,
+    1,
+    "SE"
+   ],
+   "YELLOW": [
+    13,
+    8,
+    "E"
+   ],
+   "ORANGE": [
+    7,
+    2,
+    "E"
+   ],
+   "PURPLE": [
+    9,
+    4,
+    "E"
+   ],
+   "SILVER": [
+    12,
+    8,
+    "E"
+   ],
+   "MAROON": [
+    5,
+    3,
+    "S"
+   ],
+   "GREEN": [
+    6,
+    9,
+    "S"
+   ],
+   "BROWN": [
+    8,
+    6,
+    "S"
+   ],
+   "BLACK": [
+    9,
+    1,
+    "SE"
+   ],
+   "WHITE": [
+    3,
+    3,
+    "SE"
+   ],
+   "BLUE": [
+    9,
+    12,
+    "S"
+   ],
+   "PINK": [
+    10,
+    7,
+    "E"
+   ],
+   "GREY": [
+    6,
+    9,
+    "E"
+   ],
+   "GOLD": [
+    8,
+    10,
+    "SE"
+   ],
+   "NAVY": [
+    4,
+    11,
+    "SE"
+   ],
+   "RED": [
+    6,
+    7,
+    "S"
+   ]
+  }
+ },
+ {
+  "n": 26,
+  "title": "Shapes",
+  "level": "Easy",
+  "dirs": [
+   "E",
+   "S",
+   "SE"
+  ],
+  "words": [
+   "CIRCLE",
+   "SQUARE",
+   "TRIANGLE",
+   "OVAL",
+   "RECTANGLE",
+   "DIAMOND",
+   "HEXAGON",
+   "PENTAGON",
+   "OCTAGON",
+   "STAR",
+   "HEART",
+   "CRESCENT",
+   "CUBE",
+   "SPHERE",
+   "CONE",
+   "CYLINDER"
+  ],
+  "grid": [
+   "TNHIOTDOREIRIHT",
+   "RODCDRQAOTOSNIO",
+   "EGNYKFCYGMHCNSR",
+   "HPHLKRSDNDEIOEE",
+   "GAEIFTEOCTAGONH",
+   "NTXNTXDDRRRPUVE",
+   "TRADTZQIECTHTNM",
+   "TIGETASASQUAREA",
+   "AAORINGMCMHBOSE",
+   "PNNDOCDOEIVCEPH",
+   "QGTTIVMNNERGSHT",
+   "ZLASSGADTDECAED",
+   "RECTANGLEWFNLRT",
+   "RQJATLSKNHOBNEY",
+   "IQTRTSRIKELEEGN"
+  ],
+  "placed": {
+   "RECTANGLE": [
+    12,
+    0,
+    "E"
+   ],
+   "TRIANGLE": [
+    5,
+    1,
+    "S"
+   ],
+   "PENTAGON": [
+    3,
+    1,
+    "SE"
+   ],
+   "CRESCENT": [
+    4,
+    8,
+    "S"
+   ],
+   "CYLINDER": [
+    1,
+    3,
+    "S"
+   ],
+   "DIAMOND": [
+    5,
+    7,
+    "S"
+   ],
+   "HEXAGON": [
+    3,
+    2,
+    "S"
+   ],
+   "OCTAGON": [
+    4,
+    7,
+    "E"
+   ],
+   "CIRCLE": [
+    8,
+    8,
+    "SE"
+   ],
+   "SQUARE": [
+    7,
+    8,
+    "E"
+   ],
+   "SPHERE": [
+    8,
+    13,
+    "S"
+   ],
+   "HEART": [
+    2,
+    10,
+    "S"
+   ],
+   "OVAL": [
+    9,
+    4,
+    "SE"
+   ],
+   "STAR": [
+    11,
+    3,
+    "S"
+   ],
+   "CUBE": [
+    6,
+    9,
+    "SE"
+   ],
+   "CONE": [
+    2,
+    11,
+    "SE"
+   ]
+  }
+ },
+ {
+  "n": 27,
+  "title": "What to Wear",
+  "level": "Easy",
+  "dirs": [
+   "E",
+   "S",
+   "SE"
+  ],
+  "words": [
+   "SHIRT",
+   "BLOUSE",
+   "TROUSERS",
+   "SKIRT",
+   "KILT",
+   "JACKET",
+   "BLAZER",
+   "SWEATER",
+   "CARDIGAN",
+   "JEANS",
+   "SHORTS",
+   "SOCKS",
+   "TIE",
+   "WAISTCOAT",
+   "PYJAMAS",
+   "DRESSING GOWN"
+  ],
+  "grid": [
+   "TFWALAPLJIEXEDO",
+   "CKAEEDRHETNWEAT",
+   "ENIQMEPBAMTPYPD",
+   "JRSLEAYVNJVMDER",
+   "GATOTYJLSBLOUSE",
+   "BTCRNEANWHSLAKS",
+   "FLOKOTMTEIIAPIS",
+   "ISAXEUARAOLRURI",
+   "EMTZCTSWTHFOTTN",
+   "AOIEESNEECSGNAG",
+   "IEEJGRCARDIGANG",
+   "RHLESHORTSOCKSO",
+   "ANSLPSMNMFEFFOW",
+   "RWUQTTMEMXEAEGN",
+   "KLNIRUTLTDRZBEI"
+  ],
+  "placed": {
+   "DRESSINGGOWN": [
+    2,
+    14,
+    "S"
+   ],
+   "WAISTCOAT": [
+    0,
+    2,
+    "S"
+   ],
+   "TROUSERS": [
+    4,
+    2,
+    "SE"
+   ],
+   "CARDIGAN": [
+    10,
+    6,
+    "E"
+   ],
+   "SWEATER": [
+    4,
+    8,
+    "S"
+   ],
+   "PYJAMAS": [
+    2,
+    6,
+    "S"
+   ],
+   "BLOUSE": [
+    4,
+    9,
+    "E"
+   ],
+   "JACKET": [
+    3,
+    0,
+    "SE"
+   ],
+   "BLAZER": [
+    5,
+    0,
+    "SE"
+   ],
+   "SHORTS": [
+    11,
+    4,
+    "E"
+   ],
+   "SHIRT": [
+    4,
+    8,
+    "SE"
+   ],
+   "SKIRT": [
+    4,
+    13,
+    "S"
+   ],
+   "JEANS": [
+    0,
+    8,
+    "S"
+   ],
+   "SOCKS": [
+    11,
+    9,
+    "E"
+   ],
+   "KILT": [
+    1,
+    1,
+    "SE"
+   ],
+   "TIE": [
+    8,
+    2,
+    "S"
+   ]
+  }
+ },
+ {
+  "n": 28,
+  "title": "Hats, Shoes and Bags",
+  "level": "Easy",
+  "dirs": [
+   "E",
+   "S",
+   "SE"
+  ],
+  "words": [
+   "BERET",
+   "BOWLER",
+   "BONNET",
+   "BEANIE",
+   "STETSON",
+   "FEDORA",
+   "SANDALS",
+   "SLIPPERS",
+   "BOOTS",
+   "LOAFERS",
+   "TRAINERS",
+   "CLOGS",
+   "WELLIES",
+   "HANDBAG",
+   "SATCHEL",
+   "PURSE"
+  ],
+  "grid": [
+   "ISTETSONOTFTPTC",
+   "HANZERONATTNUAH",
+   "ETIALOAFERSOREC",
+   "RCIDBSLIPPERSHA",
+   "BHYFOEBONNETEGS",
+   "HELAWELLIESTIEE",
+   "DLTLLTIIVHRHPIK",
+   "HCOKESANDALSIUU",
+   "IIRSRRHHRNOCALO",
+   "LYSSDTSBFDELMLD",
+   "MOUHLIHLEBOOTSH",
+   "NUSRRTUYDADGSBF",
+   "RDNRNMAUOGNSIEI",
+   "QOOOHOIFRRHIHNI",
+   "IIDOZDOFABERETS"
+  ],
+  "placed": {
+   "SLIPPERS": [
+    3,
+    5,
+    "E"
+   ],
+   "TRAINERS": [
+    0,
+    4,
+    "SE"
+   ],
+   "STETSON": [
+    0,
+    1,
+    "E"
+   ],
+   "SANDALS": [
+    7,
+    5,
+    "E"
+   ],
+   "LOAFERS": [
+    2,
+    4,
+    "E"
+   ],
+   "WELLIES": [
+    5,
+    4,
+    "E"
+   ],
+   "HANDBAG": [
+    6,
+    9,
+    "S"
+   ],
+   "SATCHEL": [
+    0,
+    1,
+    "S"
+   ],
+   "BOWLER": [
+    3,
+    4,
+    "S"
+   ],
+   "BONNET": [
+    4,
+    6,
+    "E"
+   ],
+   "BEANIE": [
+    9,
+    7,
+    "SE"
+   ],
+   "FEDORA": [
+    9,
+    8,
+    "S"
+   ],
+   "BERET": [
+    14,
+    9,
+    "E"
+   ],
+   "BOOTS": [
+    10,
+    9,
+    "E"
+   ],
+   "CLOGS": [
+    8,
+    11,
+    "S"
+   ],
+   "PURSE": [
+    0,
+    12,
+    "S"
+   ]
+  }
+ },
+ {
+  "n": 29,
+  "title": "Fabrics",
+  "level": "Easy",
+  "dirs": [
+   "E",
+   "S",
+   "SE"
+  ],
+  "words": [
+   "COTTON",
+   "WOOL",
+   "SILK",
+   "LINEN",
+   "VELVET",
+   "DENIM",
+   "TWEED",
+   "SATIN",
+   "LACE",
+   "FLEECE",
+   "CORDUROY",
+   "FLANNEL",
+   "CASHMERE",
+   "CHIFFON",
+   "MUSLIN",
+   "NYLON"
+  ],
+  "grid": [
+   "FTUYMPAVALMARME",
+   "ICASHMERENLEBPI",
+   "MOHRCGDVNLQARLM",
+   "FRAIENNCEKVMCSO",
+   "EDKSFPWEFLEECEU",
+   "IUSOGFORNOZYTES",
+   "IRHNYLONMTAUWNE",
+   "COTTONLNUONANUN",
+   "EYAINFXQSDVDDGT",
+   "OISRTTLILOTSOXN",
+   "GSEYCHEAISSIWTS",
+   "KIADLINENJOGRTH",
+   "SLBTWEEDENIMDTI",
+   "SKEWIVEHEEEAHHN",
+   "MWHVCNEOAAELERW"
+  ],
+  "placed": {
+   "CORDUROY": [
+    1,
+    1,
+    "S"
+   ],
+   "CASHMERE": [
+    1,
+    1,
+    "E"
+   ],
+   "FLANNEL": [
+    8,
+    5,
+    "SE"
+   ],
+   "CHIFFON": [
+    1,
+    1,
+    "SE"
+   ],
+   "COTTON": [
+    7,
+    0,
+    "E"
+   ],
+   "VELVET": [
+    0,
+    7,
+    "SE"
+   ],
+   "FLEECE": [
+    4,
+    8,
+    "E"
+   ],
+   "MUSLIN": [
+    6,
+    8,
+    "S"
+   ],
+   "LINEN": [
+    11,
+    4,
+    "E"
+   ],
+   "DENIM": [
+    12,
+    7,
+    "E"
+   ],
+   "TWEED": [
+    12,
+    3,
+    "E"
+   ],
+   "SATIN": [
+    10,
+    1,
+    "SE"
+   ],
+   "NYLON": [
+    6,
+    3,
+    "E"
+   ],
+   "WOOL": [
+    4,
+    6,
+    "S"
+   ],
+   "SILK": [
+    10,
+    1,
+    "S"
+   ],
+   "LACE": [
+    1,
+    10,
+    "SE"
+   ]
+  }
+ },
+ {
+  "n": 30,
+  "title": "Around the House",
+  "level": "Easy",
+  "dirs": [
+   "E",
+   "S",
+   "SE"
+  ],
+  "words": [
+   "KITCHEN",
+   "BEDROOM",
+   "BATHROOM",
+   "LOUNGE",
+   "HALLWAY",
+   "ATTIC",
+   "CELLAR",
+   "GARAGE",
+   "PORCH",
+   "STAIRS",
+   "WINDOW",
+   "CONSERVATORY",
+   "CHIMNEY",
+   "ROOF",
+   "GARDEN",
+   "STUDY"
+  ],
+  "grid": [
+   "RPUTCEFGRIRAEEG",
+   "CXTCCELLAREOFAN",
+   "CYJDHSTAIRSCUEO",
+   "ROOFIATPNEAHKHN",
+   "BDNTMGCUOGCGRBE",
+   "MAHSNEASDRSSEUA",
+   "LOLAEIWRDYCLKAB",
+   "ODKTYRTIDBEHESF",
+   "AARIELVCNEPALMI",
+   "CEGETYEABDNLVHL",
+   "TATTICEBTROLJAI",
+   "DSPBATHROOMWTID",
+   "RGLOUNGERORAIWU",
+   "GNSEGRGLNMTYGTE",
+   "TNKOFESAELAEBAA"
+  ],
+  "placed": {
+   "CONSERVATORY": [
+    2,
+    0,
+    "SE"
+   ],
+   "BATHROOM": [
+    11,
+    3,
+    "E"
+   ],
+   "KITCHEN": [
+    7,
+    2,
+    "SE"
+   ],
+   "BEDROOM": [
+    7,
+    9,
+    "S"
+   ],
+   "HALLWAY": [
+    7,
+    11,
+    "S"
+   ],
+   "CHIMNEY": [
+    1,
+    4,
+    "S"
+   ],
+   "LOUNGE": [
+    12,
+    2,
+    "E"
+   ],
+   "CELLAR": [
+    1,
+    4,
+    "E"
+   ],
+   "GARAGE": [
+    0,
+    7,
+    "SE"
+   ],
+   "STAIRS": [
+    2,
+    5,
+    "E"
+   ],
+   "WINDOW": [
+    6,
+    6,
+    "SE"
+   ],
+   "GARDEN": [
+    4,
+    5,
+    "SE"
+   ],
+   "ATTIC": [
+    10,
+    1,
+    "E"
+   ],
+   "PORCH": [
+    3,
+    7,
+    "SE"
+   ],
+   "STUDY": [
+    2,
+    5,
+    "SE"
+   ],
+   "ROOF": [
+    3,
+    0,
+    "E"
+   ]
+  }
+ },
+ {
+  "n": 31,
+  "title": "Furniture",
+  "level": "Easy",
+  "dirs": [
+   "E",
+   "S",
+   "SE"
+  ],
+  "words": [
+   "SOFA",
+   "ARMCHAIR",
+   "TABLE",
+   "RECLINER",
+   "FUTON",
+   "WARDROBE",
+   "DRESSER",
+   "BOOKCASE",
+   "DESK",
+   "CHEST",
+   "BENCH",
+   "CABINET",
+   "SIDEBOARD",
+   "OTTOMAN",
+   "CRADLE",
+   "CUPBOARD"
+  ],
+  "grid": [
+   "ISSOFAPLATCAUEI",
+   "TAMSVUUTCWTMTSI",
+   "YGEBOTTOMANTPAQ",
+   "DQBTQTIOVRBTGAO",
+   "HPMERHTHNDOIWCY",
+   "WAASNABPGRTCNHV",
+   "OAZRSCUPBOARDEP",
+   "IOIRIPHDIBBAMST",
+   "AEVIDEANRELDRTY",
+   "TIEPETDNAEELEDM",
+   "TFNEBOOKCASERSR",
+   "AETEOSRAIQESNMK",
+   "SHABARMCHAIRERO",
+   "SANRRECLINERERV",
+   "IEORDESOISNRREC"
+  ],
+  "placed": {
+   "SIDEBOARD": [
+    6,
+    4,
+    "S"
+   ],
+   "ARMCHAIR": [
+    12,
+    4,
+    "E"
+   ],
+   "RECLINER": [
+    13,
+    4,
+    "E"
+   ],
+   "WARDROBE": [
+    1,
+    9,
+    "S"
+   ],
+   "BOOKCASE": [
+    10,
+    4,
+    "E"
+   ],
+   "CUPBOARD": [
+    6,
+    5,
+    "E"
+   ],
+   "DRESSER": [
+    7,
+    7,
+    "SE"
+   ],
+   "CABINET": [
+    1,
+    8,
+    "SE"
+   ],
+   "OTTOMAN": [
+    2,
+    4,
+    "E"
+   ],
+   "CRADLE": [
+    5,
+    11,
+    "S"
+   ],
+   "TABLE": [
+    5,
+    10,
+    "S"
+   ],
+   "FUTON": [
+    0,
+    4,
+    "SE"
+   ],
+   "CHEST": [
+    4,
+    13,
+    "S"
+   ],
+   "BENCH": [
+    3,
+    2,
+    "SE"
+   ],
+   "SOFA": [
+    0,
+    2,
+    "E"
+   ],
+   "DESK": [
+    8,
+    11,
+    "SE"
+   ]
+  }
+ },
+ {
+  "n": 32,
+  "title": "Bath Time",
+  "level": "Easy",
+  "dirs": [
+   "E",
+   "S",
+   "SE"
+  ],
+  "words": [
+   "BUBBLES",
+   "SOAP",
+   "SPONGE",
+   "TOWEL",
+   "FLANNEL",
+   "SHAMPOO",
+   "BATHTUB",
+   "SHOWER",
+   "RUBBER DUCK",
+   "TOOTHBRUSH",
+   "MIRROR",
+   "TAP",
+   "PLUG",
+   "LOOFAH",
+   "SALTS",
+   "DRESSING GOWN"
+  ],
+  "grid": [
+   "PDSSTOOTHBRUSHR",
+   "ZITMAARAARUGWEE",
+   "SWIUIOCLBUBBLES",
+   "TMVEHRHSMIBAEPH",
+   "TTEHRHRPUIETNFA",
+   "FORAHSHOWERHICM",
+   "DWTCOWENRHDTDTP",
+   "FEAERAAGIHUUTMO",
+   "CLOOFAHERECBRIO",
+   "OSALTSANTTKPOEC",
+   "QJHNNAIDONALCNA",
+   "TQTLNNPSNUNUSEE",
+   "REGDRESSINGGOWN",
+   "TIHICALFEEENART",
+   "RALNEEMICSIAPKO"
+  ],
+  "placed": {
+   "DRESSINGGOWN": [
+    12,
+    3,
+    "E"
+   ],
+   "RUBBERDUCK": [
+    0,
+    10,
+    "S"
+   ],
+   "TOOTHBRUSH": [
+    0,
+    4,
+    "E"
+   ],
+   "BUBBLES": [
+    2,
+    8,
+    "E"
+   ],
+   "FLANNEL": [
+    7,
+    0,
+    "SE"
+   ],
+   "SHAMPOO": [
+    2,
+    14,
+    "S"
+   ],
+   "BATHTUB": [
+    2,
+    11,
+    "S"
+   ],
+   "SPONGE": [
+    3,
+    7,
+    "S"
+   ],
+   "SHOWER": [
+    5,
+    5,
+    "E"
+   ],
+   "MIRROR": [
+    1,
+    3,
+    "SE"
+   ],
+   "LOOFAH": [
+    8,
+    1,
+    "E"
+   ],
+   "TOWEL": [
+    4,
+    1,
+    "S"
+   ],
+   "SALTS": [
+    9,
+    1,
+    "E"
+   ],
+   "SOAP": [
+    11,
+    12,
+    "S"
+   ],
+   "PLUG": [
+    9,
+    11,
+    "S"
+   ],
+   "TAP": [
+    9,
+    4,
+    "SE"
+   ]
+  }
+ },
+ {
+  "n": 33,
+  "title": "Spring Cleaning",
+  "level": "Easy",
+  "dirs": [
+   "E",
+   "S",
+   "SE"
+  ],
+  "words": [
+   "DUSTER",
+   "MOP",
+   "BROOM",
+   "BUCKET",
+   "SPONGE",
+   "VACUUM",
+   "POLISH",
+   "SCRUB",
+   "RINSE",
+   "LAUNDRY",
+   "IRONING",
+   "TIDY",
+   "SWEEP",
+   "WIPE",
+   "DETERGENT",
+   "BLEACH"
+  ],
+  "grid": [
+   "AIEIPNEEHNEFLEE",
+   "BRNMOPROTPAELSE",
+   "ELDBLEACHTKTFNR",
+   "ARFUISEYWCCHWOR",
+   "IEESSCRUBGTADII",
+   "SRAPHTDITFAOUPA",
+   "BROOMOEANANEGEH",
+   "IESNMPTRUSALANT",
+   "PERGISELDWEATOJ",
+   "LAVEINRAHEIRURA",
+   "EOATOEGUFENPHHH",
+   "SRCEOIENTPNOENL",
+   "ILUAIQNDIXLNNAO",
+   "IBUCKETRLTRSYLT",
+   "ERMOTIDYOARPUHA"
+  ],
+  "placed": {
+   "DETERGENT": [
+    5,
+    6,
+    "S"
+   ],
+   "LAUNDRY": [
+    8,
+    7,
+    "S"
+   ],
+   "IRONING": [
+    4,
+    0,
+    "SE"
+   ],
+   "DUSTER": [
+    2,
+    2,
+    "SE"
+   ],
+   "BUCKET": [
+    13,
+    1,
+    "E"
+   ],
+   "SPONGE": [
+    4,
+    3,
+    "S"
+   ],
+   "VACUUM": [
+    9,
+    2,
+    "S"
+   ],
+   "POLISH": [
+    0,
+    4,
+    "S"
+   ],
+   "BLEACH": [
+    2,
+    3,
+    "E"
+   ],
+   "BROOM": [
+    6,
+    0,
+    "E"
+   ],
+   "SCRUB": [
+    4,
+    4,
+    "E"
+   ],
+   "RINSE": [
+    4,
+    6,
+    "SE"
+   ],
+   "SWEEP": [
+    7,
+    9,
+    "S"
+   ],
+   "TIDY": [
+    14,
+    4,
+    "E"
+   ],
+   "WIPE": [
+    8,
+    9,
+    "SE"
+   ],
+   "MOP": [
+    1,
+    3,
+    "E"
+   ]
+  }
+ },
+ {
+  "n": 34,
+  "title": "Musical Instruments",
+  "level": "Easy",
+  "dirs": [
+   "E",
+   "S",
+   "SE"
+  ],
+  "words": [
+   "PIANO",
+   "VIOLIN",
+   "CELLO",
+   "GUITAR",
+   "FLUTE",
+   "TRUMPET",
+   "DRUMS",
+   "HARP",
+   "CLARINET",
+   "OBOE",
+   "BANJO",
+   "ACCORDION",
+   "SAXOPHONE",
+   "TROMBONE",
+   "TUBA",
+   "ORGAN"
+  ],
+  "grid": [
+   "GEWEKHEUTHOAOBE",
+   "CWAYHRTAYEMOBYT",
+   "ECOHROFOEANTRIO",
+   "ELIROPCVWHLIPEN",
+   "UAIHGIEUEHTHORU",
+   "NRCTBANJORINULE",
+   "SILCRNNACVHNOVI",
+   "SNTSOOLSEIFADLR",
+   "AEYRHRMNLOLTROT",
+   "GTOOULDBLLUOUPS",
+   "GUDRBMAIOITMMEG",
+   "SBSAXOPHONEESAO",
+   "LAARIMEESNEEOHE",
+   "EOIETGUITARRHLR",
+   "PSENUEHECVOAEUO"
+  ],
+  "placed": {
+   "ACCORDION": [
+    4,
+    1,
+    "SE"
+   ],
+   "SAXOPHONE": [
+    11,
+    2,
+    "E"
+   ],
+   "CLARINET": [
+    2,
+    1,
+    "S"
+   ],
+   "TROMBONE": [
+    5,
+    3,
+    "SE"
+   ],
+   "TRUMPET": [
+    7,
+    2,
+    "SE"
+   ],
+   "VIOLIN": [
+    6,
+    9,
+    "S"
+   ],
+   "GUITAR": [
+    13,
+    5,
+    "E"
+   ],
+   "PIANO": [
+    3,
+    5,
+    "S"
+   ],
+   "CELLO": [
+    6,
+    8,
+    "S"
+   ],
+   "FLUTE": [
+    7,
+    10,
+    "S"
+   ],
+   "DRUMS": [
+    7,
+    12,
+    "S"
+   ],
+   "BANJO": [
+    5,
+    4,
+    "E"
+   ],
+   "ORGAN": [
+    2,
+    2,
+    "SE"
+   ],
+   "HARP": [
+    6,
+    10,
+    "SE"
+   ],
+   "OBOE": [
+    9,
+    3,
+    "SE"
+   ],
+   "TUBA": [
+    9,
+    1,
+    "S"
+   ]
+  }
+ },
+ {
+  "n": 35,
+  "title": "Music to My Ears",
+  "level": "Easy",
+  "dirs": [
+   "E",
+   "S",
+   "SE"
+  ],
+  "words": [
+   "MELODY",
+   "RHYTHM",
+   "HARMONY",
+   "CHORUS",
+   "VERSE",
+   "TEMPO",
+   "ORCHESTRA",
+   "CHOIR",
+   "CONCERT",
+   "SYMPHONY",
+   "OPERA",
+   "BALLAD",
+   "LULLABY",
+   "ANTHEM",
+   "DUET",
+   "SOLO"
+  ],
+  "grid": [
+   "EISYMPHONYRGBHM",
+   "IEUEOPERABALLAD",
+   "IULEAEYCTAEUKMM",
+   "OOOZNPKHMNILOOD",
+   "TELNTYVERSELROR",
+   "AIRHASYSCSBACIN",
+   "HTTATRHTLCNBHCT",
+   "ECEYLHARMONYOUO",
+   "TAALTYTATNEEINA",
+   "ANEENTIJECHORUS",
+   "HMANTHEMMELODYO",
+   "HRRNLMREPRTTUML",
+   "EONQREELOTDREFO",
+   "LRMSRUZXTHAZTAA",
+   "UFTDERTCHLNEHCA"
+  ],
+  "placed": {
+   "ORCHESTRA": [
+    0,
+    7,
+    "S"
+   ],
+   "SYMPHONY": [
+    0,
+    2,
+    "E"
+   ],
+   "HARMONY": [
+    7,
+    5,
+    "E"
+   ],
+   "CONCERT": [
+    6,
+    9,
+    "S"
+   ],
+   "LULLABY": [
+    1,
+    11,
+    "S"
+   ],
+   "MELODY": [
+    10,
+    8,
+    "E"
+   ],
+   "RHYTHM": [
+    6,
+    5,
+    "S"
+   ],
+   "CHORUS": [
+    9,
+    9,
+    "E"
+   ],
+   "BALLAD": [
+    1,
+    9,
+    "E"
+   ],
+   "ANTHEM": [
+    10,
+    2,
+    "E"
+   ],
+   "VERSE": [
+    4,
+    6,
+    "E"
+   ],
+   "TEMPO": [
+    8,
+    8,
+    "S"
+   ],
+   "CHOIR": [
+    5,
+    12,
+    "S"
+   ],
+   "OPERA": [
+    1,
+    4,
+    "E"
+   ],
+   "DUET": [
+    10,
+    12,
+    "S"
+   ],
+   "SOLO": [
+    9,
+    14,
+    "S"
+   ]
+  }
+ },
+ {
+  "n": 36,
+  "title": "Let's Dance",
+  "level": "Easy",
+  "dirs": [
+   "E",
+   "S",
+   "SE"
+  ],
+  "words": [
+   "WALTZ",
+   "TANGO",
+   "SALSA",
+   "FOXTROT",
+   "RUMBA",
+   "SAMBA",
+   "BALLET",
+   "POLKA",
+   "JIVE",
+   "CHACHA",
+   "QUICKSTEP",
+   "MAMBO",
+   "DISCO",
+   "FLAMENCO",
+   "TWIST",
+   "LINE DANCE"
+  ],
+  "grid": [
+   "EDEMERSWELPTUPO",
+   "RNBOZTTLDOOTWEG",
+   "OCMAMBOWAIYHSAG",
+   "DHTFCRASEPMNZTB",
+   "IJAERYILISEIRNU",
+   "STTAUQWRLATEFRK",
+   "CAWORAGSIEIMTXA",
+   "OHLAFUCANATWIST",
+   "EJISLTMMERPARRH",
+   "ZYITATTBDIOTNEJ",
+   "TLAVMTZAAELENGT",
+   "HAWTEAEHNQKYIHO",
+   "LHZLNEOECHACHAF",
+   "NQUICKSTEPVLSHE",
+   "SDAFOXTROTTLTSE"
+  ],
+  "placed": {
+   "QUICKSTEP": [
+    13,
+    1,
+    "E"
+   ],
+   "LINEDANCE": [
+    5,
+    8,
+    "S"
+   ],
+   "FLAMENCO": [
+    7,
+    4,
+    "S"
+   ],
+   "FOXTROT": [
+    14,
+    3,
+    "E"
+   ],
+   "BALLET": [
+    2,
+    5,
+    "SE"
+   ],
+   "CHACHA": [
+    12,
+    8,
+    "E"
+   ],
+   "WALTZ": [
+    6,
+    2,
+    "SE"
+   ],
+   "TANGO": [
+    7,
+    10,
+    "SE"
+   ],
+   "SALSA": [
+    5,
+    0,
+    "SE"
+   ],
+   "RUMBA": [
+    6,
+    4,
+    "SE"
+   ],
+   "SAMBA": [
+    6,
+    7,
+    "S"
+   ],
+   "POLKA": [
+    8,
+    10,
+    "S"
+   ],
+   "MAMBO": [
+    2,
+    2,
+    "E"
+   ],
+   "DISCO": [
+    3,
+    0,
+    "S"
+   ],
+   "TWIST": [
+    7,
+    10,
+    "E"
+   ],
+   "JIVE": [
+    8,
+    1,
+    "SE"
+   ]
+  }
+ },
+ {
+  "n": 37,
+  "title": "Games Night",
+  "level": "Easy",
+  "dirs": [
+   "E",
+   "S",
+   "SE"
+  ],
+  "words": [
+   "CHESS",
+   "DRAUGHTS",
+   "DOMINOES",
+   "BINGO",
+   "DICE",
+   "CARDS",
+   "SOLITAIRE",
+   "BRIDGE",
+   "POKER",
+   "RUMMY",
+   "SNAP",
+   "JIGSAW",
+   "CROSSWORD",
+   "BACKGAMMON",
+   "CHARADES",
+   "TRIVIA"
+  ],
+  "grid": [
+   "SOUDADAMAEIYENA",
+   "FNITRBNPARAANRD",
+   "CPESNAHSODICESS",
+   "RREGTCUHOKKHTTD",
+   "OGEKYKRGASEARRE",
+   "SBRIDGEHHTARISA",
+   "SOLITAIRETOAVFT",
+   "WOSZSMHRBTSDIOI",
+   "OGONHMNJIISEATS",
+   "RRHFDOMINOESCGN",
+   "DUCEPNHGGSIHNIB",
+   "WOMCHESSOFHTAAI",
+   "AEIMSACARDSTRPP",
+   "NDEIYSOWAIOEVAE",
+   "FTOGHRIYBJHABFS"
+  ],
+  "placed": {
+   "BACKGAMMON": [
+    1,
+    5,
+    "S"
+   ],
+   "SOLITAIRE": [
+    6,
+    0,
+    "E"
+   ],
+   "CROSSWORD": [
+    2,
+    0,
+    "S"
+   ],
+   "DRAUGHTS": [
+    0,
+    3,
+    "SE"
+   ],
+   "DOMINOES": [
+    9,
+    4,
+    "E"
+   ],
+   "CHARADES": [
+    2,
+    11,
+    "S"
+   ],
+   "BRIDGE": [
+    5,
+    1,
+    "E"
+   ],
+   "JIGSAW": [
+    8,
+    7,
+    "S"
+   ],
+   "TRIVIA": [
+    3,
+    12,
+    "S"
+   ],
+   "CHESS": [
+    11,
+    3,
+    "E"
+   ],
+   "BINGO": [
+    7,
+    8,
+    "S"
+   ],
+   "CARDS": [
+    12,
+    6,
+    "E"
+   ],
+   "POKER": [
+    1,
+    7,
+    "SE"
+   ],
+   "RUMMY": [
+    9,
+    0,
+    "SE"
+   ],
+   "DICE": [
+    2,
+    9,
+    "E"
+   ],
+   "SNAP": [
+    9,
+    11,
+    "SE"
+   ]
+  }
+ },
+ {
+  "n": 38,
+  "title": "Hobbies",
+  "level": "Easy",
+  "dirs": [
+   "E",
+   "S",
+   "SE"
+  ],
+  "words": [
+   "READING",
+   "GARDENING",
+   "KNITTING",
+   "PAINTING",
+   "FISHING",
+   "COOKING",
+   "BAKING",
+   "SINGING",
+   "DANCING",
+   "WALKING",
+   "CYCLING",
+   "POTTERY",
+   "STAMPS",
+   "PHOTOGRAPHY",
+   "BIRDWATCHING",
+   "SEWING"
+  ],
+  "grid": [
+   "OOSTHSTEEICEKWI",
+   "PHOTOGRAPHYROIS",
+   "DBSAADLTVEVDRNS",
+   "OIOFWMOOTTCFASE",
+   "ARNTICPTHRNCGTA",
+   "SDETWSOSBBOYTJI",
+   "SWAACAHOEAUCHRA",
+   "WAPNDPLIKWKLHBC",
+   "ETHACIOKNIIITOO",
+   "ACIAIINTIGNNNGA",
+   "IHETYNNGTNAGGGU",
+   "UIESEATGTEGLEUT",
+   "NNAJLHLIITRRAMN",
+   "OGARDENINGWYONF",
+   "FKSINGINGGLHBIR"
+  ],
+  "placed": {
+   "BIRDWATCHING": [
+    2,
+    1,
+    "S"
+   ],
+   "PHOTOGRAPHY": [
+    1,
+    0,
+    "E"
+   ],
+   "GARDENING": [
+    13,
+    1,
+    "E"
+   ],
+   "KNITTING": [
+    7,
+    8,
+    "S"
+   ],
+   "PAINTING": [
+    7,
+    2,
+    "SE"
+   ],
+   "READING": [
+    4,
+    1,
+    "SE"
+   ],
+   "FISHING": [
+    3,
+    3,
+    "SE"
+   ],
+   "COOKING": [
+    4,
+    5,
+    "SE"
+   ],
+   "SINGING": [
+    14,
+    2,
+    "E"
+   ],
+   "DANCING": [
+    5,
+    1,
+    "SE"
+   ],
+   "WALKING": [
+    5,
+    4,
+    "SE"
+   ],
+   "CYCLING": [
+    4,
+    11,
+    "S"
+   ],
+   "POTTERY": [
+    7,
+    5,
+    "SE"
+   ],
+   "BAKING": [
+    5,
+    8,
+    "SE"
+   ],
+   "STAMPS": [
+    0,
+    2,
+    "SE"
+   ],
+   "SEWING": [
+    5,
+    7,
+    "SE"
+   ]
+  }
+ },
+ {
+  "n": 39,
+  "title": "Knit and Sew",
+  "level": "Easy",
+  "dirs": [
+   "E",
+   "S",
+   "SE"
+  ],
+  "words": [
+   "NEEDLE",
+   "THREAD",
+   "YARN",
+   "BUTTON",
+   "THIMBLE",
+   "PATTERN",
+   "STITCH",
+   "SCISSORS",
+   "FABRIC",
+   "PINS",
+   "HEM",
+   "SEAM",
+   "ZIP",
+   "BOBBIN",
+   "TAPE",
+   "CROCHET"
+  ],
+  "grid": [
+   "THREADSRCSEHDSN",
+   "HRJYARNCROCHETU",
+   "IOEEMTNEIMNEEIP",
+   "MSOSRNOLESRMRTT",
+   "BSBNAAATBDSCSCE",
+   "LFEIZOJAFULOMHI",
+   "EUDETTNPATTERNO",
+   "PEOEFNOEBSSTGSD",
+   "WTWIARDZROAOOXC",
+   "OEELORNIIEBATNT",
+   "WSTTDITECPOBOHD",
+   "DATTHDNAATSPINS",
+   "ICLMJTVDOSENNNE",
+   "BESULTLIAWTRJSA",
+   "ILFRZTGXSTAHIJM"
+  ],
+  "placed": {
+   "SCISSORS": [
+    0,
+    6,
+    "SE"
+   ],
+   "THIMBLE": [
+    0,
+    0,
+    "S"
+   ],
+   "PATTERN": [
+    6,
+    7,
+    "E"
+   ],
+   "CROCHET": [
+    1,
+    7,
+    "E"
+   ],
+   "NEEDLE": [
+    1,
+    6,
+    "SE"
+   ],
+   "THREAD": [
+    0,
+    0,
+    "E"
+   ],
+   "BUTTON": [
+    4,
+    8,
+    "SE"
+   ],
+   "STITCH": [
+    0,
+    13,
+    "S"
+   ],
+   "FABRIC": [
+    5,
+    8,
+    "S"
+   ],
+   "BOBBIN": [
+    7,
+    8,
+    "SE"
+   ],
+   "YARN": [
+    1,
+    3,
+    "E"
+   ],
+   "PINS": [
+    11,
+    11,
+    "E"
+   ],
+   "SEAM": [
+    11,
+    14,
+    "S"
+   ],
+   "TAPE": [
+    4,
+    7,
+    "S"
+   ],
+   "HEM": [
+    1,
+    11,
+    "S"
+   ],
+   "ZIP": [
+    8,
+    7,
+    "SE"
+   ]
+  }
+ },
+ {
+  "n": 40,
+  "title": "The Art Studio",
+  "level": "Easy",
+  "dirs": [
+   "E",
+   "S",
+   "SE"
+  ],
+  "words": [
+   "EASEL",
+   "CANVAS",
+   "BRUSH",
+   "PALETTE",
+   "CHARCOAL",
+   "PASTEL",
+   "CRAYON",
+   "PENCIL",
+   "SKETCH",
+   "WATERCOLOUR",
+   "OILS",
+   "ACRYLIC",
+   "PORTRAIT",
+   "LANDSCAPE",
+   "STILL LIFE",
+   "GALLERY"
+  ],
+  "grid": [
+   "RLHHETWETIOAEOS",
+   "CRAYONAINMCRSJT",
+   "NSDNATTEHCQSKLI",
+   "HDIHDCEEAEASELL",
+   "CANVASRREPASTEL",
+   "ZLGGYPCYUPENCIL",
+   "LCHARCOALNCAHEI",
+   "HOILSALRPITAEMF",
+   "HMHLRUOZTECUNAE",
+   "DISEBRUSHRAOVOP",
+   "OHIRALRAUNATEDM",
+   "EELYTNIRTDSIEMD",
+   "XSBNOHOPALETTEN",
+   "OEOUENEETTLEENN",
+   "EHTPOUDOEANHIHO"
+  ],
+  "placed": {
+   "WATERCOLOUR": [
+    0,
+    6,
+    "S"
+   ],
+   "LANDSCAPE": [
+    0,
+    1,
+    "SE"
+   ],
+   "STILLLIFE": [
+    0,
+    14,
+    "S"
+   ],
+   "CHARCOAL": [
+    6,
+    1,
+    "E"
+   ],
+   "PORTRAIT": [
+    5,
+    5,
+    "SE"
+   ],
+   "PALETTE": [
+    12,
+    7,
+    "E"
+   ],
+   "ACRYLIC": [
+    2,
+    4,
+    "SE"
+   ],
+   "GALLERY": [
+    5,
+    3,
+    "S"
+   ],
+   "CANVAS": [
+    4,
+    0,
+    "E"
+   ],
+   "PASTEL": [
+    4,
+    9,
+    "E"
+   ],
+   "CRAYON": [
+    1,
+    0,
+    "E"
+   ],
+   "PENCIL": [
+    5,
+    9,
+    "E"
+   ],
+   "SKETCH": [
+    1,
+    12,
+    "S"
+   ],
+   "EASEL": [
+    3,
+    9,
+    "E"
+   ],
+   "BRUSH": [
+    9,
+    4,
+    "E"
+   ],
+   "OILS": [
+    7,
+    1,
+    "E"
+   ]
+  }
+ },
+ {
+  "n": 41,
+  "title": "Sports Day",
+  "level": "Medium",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N"
+  ],
+  "words": [
+   "FOOTBALL",
+   "TENNIS",
+   "GOLF",
+   "CRICKET",
+   "RUGBY",
+   "HOCKEY",
+   "BASKETBALL",
+   "BASEBALL",
+   "VOLLEYBALL",
+   "BADMINTON",
+   "SQUASH",
+   "BOWLING",
+   "ARCHERY",
+   "ROWING",
+   "BOXING",
+   "CYCLING",
+   "SWIMMING",
+   "RUNNING"
+  ],
+  "grid": [
+   "ATSARCHERYTNEES",
+   "IWRLIMNAHKYMAYE",
+   "OCFIUTHSHZMVMAT",
+   "LOUHISYCVFGOLFE",
+   "IREBASKETBALLEP",
+   "SGIUAFOOTBALLIR",
+   "ITQHYDESGIRELIA",
+   "NSWTICMWSFYYANH",
+   "NEDTEKCIRCEBBUR",
+   "ENRUGBYMNNKAEIV",
+   "TIXOCHCMPTCLSHD",
+   "GAJJNELIEMOLAEN",
+   "WIBOWLINGOHNBNN",
+   "COROWINGATNTWPF",
+   "TBOXINGNINNUROT"
+  ],
+  "placed": {
+   "BASKETBALL": [
+    4,
+    3,
+    "E"
+   ],
+   "VOLLEYBALL": [
+    2,
+    11,
+    "S"
+   ],
+   "BADMINTON": [
+    4,
+    3,
+    "SE"
+   ],
+   "FOOTBALL": [
+    5,
+    5,
+    "E"
+   ],
+   "BASEBALL": [
+    12,
+    12,
+    "N"
+   ],
+   "SWIMMING": [
+    6,
+    7,
+    "S"
+   ],
+   "CRICKET": [
+    8,
+    9,
+    "W"
+   ],
+   "BOWLING": [
+    12,
+    2,
+    "E"
+   ],
+   "ARCHERY": [
+    0,
+    3,
+    "E"
+   ],
+   "CYCLING": [
+    8,
+    6,
+    "S"
+   ],
+   "RUNNING": [
+    14,
+    12,
+    "W"
+   ],
+   "TENNIS": [
+    10,
+    0,
+    "N"
+   ],
+   "HOCKEY": [
+    12,
+    10,
+    "N"
+   ],
+   "SQUASH": [
+    7,
+    1,
+    "NE"
+   ],
+   "ROWING": [
+    13,
+    2,
+    "E"
+   ],
+   "BOXING": [
+    14,
+    1,
+    "E"
+   ],
+   "RUGBY": [
+    9,
+    2,
+    "E"
+   ],
+   "GOLF": [
+    3,
+    10,
+    "E"
+   ]
+  }
+ },
+ {
+  "n": 42,
+  "title": "Summer Games",
+  "level": "Medium",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N"
+  ],
+  "words": [
+   "SPRINT",
+   "RELAY",
+   "MARATHON",
+   "HURDLES",
+   "JAVELIN",
+   "DISCUS",
+   "SHOT PUT",
+   "HIGH JUMP",
+   "LONG JUMP",
+   "POLE VAULT",
+   "DIVING",
+   "FENCING",
+   "JUDO",
+   "GYMNASTICS",
+   "SAILING",
+   "TRIATHLON",
+   "MEDAL",
+   "PODIUM"
+  ],
+  "grid": [
+   "GNICNEFEEUEMNAO",
+   "EJUDOETRYAFIAIT",
+   "OHIGHJUMPESXRLH",
+   "ITUPTOHSPLTLIHE",
+   "RTRIATHLONAEUYN",
+   "EWSPRINTLDLCHDQ",
+   "HRELAYSOERRAOYH",
+   "DKDOMUEMVEPTSHA",
+   "ARISCITSANMYGNR",
+   "RCVSELDRUHUHQFD",
+   "MUIDOPITLNJCILD",
+   "HDNDOFTETCGTRNX",
+   "HEGSJAVELINQHEA",
+   "RPAEEHRXTHOOTVH",
+   "ILAESZRSAILINGE"
+  ],
+  "placed": {
+   "GYMNASTICS": [
+    8,
+    12,
+    "W"
+   ],
+   "POLEVAULT": [
+    3,
+    8,
+    "S"
+   ],
+   "TRIATHLON": [
+    4,
+    1,
+    "E"
+   ],
+   "MARATHON": [
+    7,
+    4,
+    "N"
+   ],
+   "HIGHJUMP": [
+    2,
+    1,
+    "E"
+   ],
+   "LONGJUMP": [
+    14,
+    10,
+    "N"
+   ],
+   "HURDLES": [
+    9,
+    9,
+    "W"
+   ],
+   "JAVELIN": [
+    12,
+    4,
+    "E"
+   ],
+   "SHOTPUT": [
+    3,
+    7,
+    "W"
+   ],
+   "FENCING": [
+    0,
+    6,
+    "W"
+   ],
+   "SAILING": [
+    14,
+    7,
+    "E"
+   ],
+   "SPRINT": [
+    5,
+    2,
+    "E"
+   ],
+   "DISCUS": [
+    11,
+    1,
+    "NE"
+   ],
+   "DIVING": [
+    7,
+    2,
+    "S"
+   ],
+   "PODIUM": [
+    10,
+    5,
+    "W"
+   ],
+   "RELAY": [
+    6,
+    1,
+    "E"
+   ],
+   "MEDAL": [
+    7,
+    7,
+    "NE"
+   ],
+   "JUDO": [
+    1,
+    1,
+    "E"
+   ]
+  }
+ },
+ {
+  "n": 43,
+  "title": "Winter Sports",
+  "level": "Medium",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N"
+  ],
+  "words": [
+   "SKIING",
+   "SNOWBOARD",
+   "SLALOM",
+   "BOBSLEIGH",
+   "LUGE",
+   "SKELETON",
+   "CURLING",
+   "ICE HOCKEY",
+   "BIATHLON",
+   "SKATING",
+   "SKI JUMP",
+   "MOGULS",
+   "DOWNHILL",
+   "GOGGLES",
+   "SLOPES",
+   "CHAIRLIFT",
+   "TOBOGGAN",
+   "POLES"
+  ],
+  "grid": [
+   "SNOWBOARDIOMIGH",
+   "KOELNOLHTAIBROH",
+   "EASWRYBHAKFGEIA",
+   "LUSLOPESEMNLADU",
+   "EUECHAIRLIFTIAT",
+   "TOGTSENDLEMHIDB",
+   "OHOEKNLRIIINCRT",
+   "NNLSISUSHGMGEOA",
+   "CORIICELNNOMHEO",
+   "PWRLNLZSWIGNOOT",
+   "RGNAGGOBOTUICEP",
+   "OTDGEMJADALFKBD",
+   "IAOZPMUJIKSEELE",
+   "NGFMMOLALSNNYEE",
+   "HFWPTHAHOOTTSIH"
+  ],
+  "placed": {
+   "SNOWBOARD": [
+    0,
+    0,
+    "E"
+   ],
+   "BOBSLEIGH": [
+    0,
+    4,
+    "SE"
+   ],
+   "ICEHOCKEY": [
+    5,
+    12,
+    "S"
+   ],
+   "CHAIRLIFT": [
+    4,
+    3,
+    "E"
+   ],
+   "SKELETON": [
+    0,
+    0,
+    "S"
+   ],
+   "BIATHLON": [
+    1,
+    11,
+    "W"
+   ],
+   "DOWNHILL": [
+    11,
+    8,
+    "N"
+   ],
+   "TOBOGGAN": [
+    10,
+    9,
+    "W"
+   ],
+   "CURLING": [
+    8,
+    5,
+    "NE"
+   ],
+   "SKATING": [
+    13,
+    9,
+    "N"
+   ],
+   "SKIJUMP": [
+    12,
+    10,
+    "W"
+   ],
+   "GOGGLES": [
+    13,
+    1,
+    "NE"
+   ],
+   "SKIING": [
+    5,
+    4,
+    "S"
+   ],
+   "SLALOM": [
+    13,
+    9,
+    "W"
+   ],
+   "MOGULS": [
+    7,
+    10,
+    "S"
+   ],
+   "SLOPES": [
+    3,
+    2,
+    "E"
+   ],
+   "POLES": [
+    9,
+    0,
+    "NE"
+   ],
+   "LUGE": [
+    3,
+    0,
+    "SE"
+   ]
+  }
+ },
+ {
+  "n": 44,
+  "title": "Keep Fit",
+  "level": "Medium",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N"
+  ],
+  "words": [
+   "YOGA",
+   "PILATES",
+   "JOGGING",
+   "STRETCH",
+   "SQUAT",
+   "LUNGE",
+   "PUSHUP",
+   "PLANK",
+   "WEIGHTS",
+   "TREADMILL",
+   "AEROBICS",
+   "ZUMBA",
+   "WARM UP",
+   "COOL DOWN",
+   "STAMINA",
+   "BALANCE",
+   "MUSCLE",
+   "PULSE"
+  ],
+  "grid": [
+   "WANETESAFIUIMKM",
+   "KAOABMUZOEOZHCA",
+   "IPUMRAWEEANAIEN",
+   "SQNNNSLESTHGIEW",
+   "SCCHWNAAITCSNSI",
+   "STDCOEAENRRAILO",
+   "OONTDPANICRELUI",
+   "RWDTLLIMDAERTPP",
+   "PTYFOASAEIYOLCU",
+   "ETGNONTEMSOBUSH",
+   "STIZCKAJOGGINGS",
+   "OELCSUMBROACGFU",
+   "OIBDZPILATESELP",
+   "ZIIDMENATKLSYNT",
+   "ALUTURATAEROTTT"
+  ],
+  "placed": {
+   "TREADMILL": [
+    7,
+    12,
+    "W"
+   ],
+   "AEROBICS": [
+    5,
+    11,
+    "S"
+   ],
+   "COOLDOWN": [
+    10,
+    4,
+    "N"
+   ],
+   "PILATES": [
+    12,
+    5,
+    "E"
+   ],
+   "JOGGING": [
+    10,
+    7,
+    "E"
+   ],
+   "STRETCH": [
+    3,
+    8,
+    "SE"
+   ],
+   "WEIGHTS": [
+    3,
+    14,
+    "W"
+   ],
+   "STAMINA": [
+    8,
+    6,
+    "S"
+   ],
+   "BALANCE": [
+    1,
+    4,
+    "SE"
+   ],
+   "PUSHUP": [
+    12,
+    14,
+    "N"
+   ],
+   "WARMUP": [
+    2,
+    6,
+    "W"
+   ],
+   "MUSCLE": [
+    11,
+    6,
+    "W"
+   ],
+   "SQUAT": [
+    4,
+    0,
+    "NE"
+   ],
+   "LUNGE": [
+    8,
+    12,
+    "S"
+   ],
+   "PLANK": [
+    6,
+    5,
+    "S"
+   ],
+   "ZUMBA": [
+    1,
+    7,
+    "W"
+   ],
+   "PULSE": [
+    7,
+    13,
+    "N"
+   ],
+   "YOGA": [
+    8,
+    10,
+    "S"
+   ]
+  }
+ },
+ {
+  "n": 45,
+  "title": "Countries of Europe",
+  "level": "Medium",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N"
+  ],
+  "words": [
+   "FINLAND",
+   "SWEDEN",
+   "NORWAY",
+   "DENMARK",
+   "ICELAND",
+   "IRELAND",
+   "FRANCE",
+   "SPAIN",
+   "PORTUGAL",
+   "ITALY",
+   "GREECE",
+   "GERMANY",
+   "AUSTRIA",
+   "POLAND",
+   "HUNGARY",
+   "ESTONIA",
+   "LATVIA",
+   "BELGIUM"
+  ],
+  "grid": [
+   "OPORTUGALHAAIPZ",
+   "LOMUIGLEBQIIEAD",
+   "ALTNYWTKRVPAIAS",
+   "TARTRIDRTMMATHT",
+   "CNNVARGAANAIAVT",
+   "PDSNGELMNOUNLRM",
+   "SSFINLANDUSOYAT",
+   "RERAUASENPTTNCL",
+   "OEAPHNSDAIRSELE",
+   "OANSADMWLAIETSA",
+   "NECNFWOYEYAEATT",
+   "ECEERGTMCDHDNDZ",
+   "ETUETTKEISEDDES",
+   "YRNDZEYAWRONZRL",
+   "TRNMHEARRGNTTEU"
+  ],
+  "placed": {
+   "PORTUGAL": [
+    0,
+    1,
+    "E"
+   ],
+   "FINLAND": [
+    6,
+    2,
+    "E"
+   ],
+   "DENMARK": [
+    8,
+    7,
+    "N"
+   ],
+   "ICELAND": [
+    12,
+    8,
+    "N"
+   ],
+   "IRELAND": [
+    3,
+    5,
+    "S"
+   ],
+   "GERMANY": [
+    0,
+    6,
+    "SE"
+   ],
+   "AUSTRIA": [
+    4,
+    10,
+    "S"
+   ],
+   "HUNGARY": [
+    8,
+    4,
+    "N"
+   ],
+   "ESTONIA": [
+    9,
+    11,
+    "N"
+   ],
+   "BELGIUM": [
+    1,
+    8,
+    "W"
+   ],
+   "SWEDEN": [
+    8,
+    6,
+    "SE"
+   ],
+   "NORWAY": [
+    13,
+    11,
+    "W"
+   ],
+   "FRANCE": [
+    6,
+    2,
+    "S"
+   ],
+   "GREECE": [
+    11,
+    5,
+    "W"
+   ],
+   "POLAND": [
+    0,
+    1,
+    "S"
+   ],
+   "LATVIA": [
+    5,
+    6,
+    "NE"
+   ],
+   "SPAIN": [
+    9,
+    3,
+    "N"
+   ],
+   "ITALY": [
+    2,
+    12,
+    "S"
+   ]
+  }
+ },
+ {
+  "n": 46,
+  "title": "Around the World",
+  "level": "Medium",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N"
+  ],
+  "words": [
+   "CANADA",
+   "MEXICO",
+   "BRAZIL",
+   "ARGENTINA",
+   "PERU",
+   "CHILE",
+   "EGYPT",
+   "KENYA",
+   "MOROCCO",
+   "NIGERIA",
+   "INDIA",
+   "CHINA",
+   "JAPAN",
+   "THAILAND",
+   "VIETNAM",
+   "PAKISTAN",
+   "AUSTRALIA",
+   "NEW ZEALAND"
+  ],
+  "grid": [
+   "IATHHFHHLOHCZON",
+   "EMLSESEEMAJAPAN",
+   "TADANACEITONHUR",
+   "SNHGEDARHIEIPOA",
+   "ETEDNALIAHTHCEE",
+   "WEINATSIKAPCHHT",
+   "AILARTSUATOHONE",
+   "IVCLNUREPRVISTN",
+   "DANATIZYOHRLTTN",
+   "NDUENSGMJFREALT",
+   "IIYZSEIEMRTEIOL",
+   "NAEWRNSHRCEZAHH",
+   "NPMEXICOTIAHTTO",
+   "STANITNEGRAYNEK",
+   "EASJXAIIBDTYGOE"
+  ],
+  "placed": {
+   "NEWZEALAND": [
+    13,
+    3,
+    "N"
+   ],
+   "ARGENTINA": [
+    13,
+    10,
+    "W"
+   ],
+   "AUSTRALIA": [
+    6,
+    8,
+    "W"
+   ],
+   "THAILAND": [
+    4,
+    10,
+    "W"
+   ],
+   "PAKISTAN": [
+    5,
+    10,
+    "W"
+   ],
+   "MOROCCO": [
+    9,
+    7,
+    "NE"
+   ],
+   "NIGERIA": [
+    7,
+    4,
+    "SE"
+   ],
+   "VIETNAM": [
+    7,
+    1,
+    "N"
+   ],
+   "CANADA": [
+    2,
+    6,
+    "W"
+   ],
+   "MEXICO": [
+    12,
+    2,
+    "E"
+   ],
+   "BRAZIL": [
+    14,
+    8,
+    "NE"
+   ],
+   "CHILE": [
+    5,
+    11,
+    "S"
+   ],
+   "EGYPT": [
+    10,
+    5,
+    "NE"
+   ],
+   "KENYA": [
+    13,
+    14,
+    "W"
+   ],
+   "INDIA": [
+    10,
+    0,
+    "N"
+   ],
+   "CHINA": [
+    5,
+    11,
+    "N"
+   ],
+   "JAPAN": [
+    1,
+    10,
+    "E"
+   ],
+   "PERU": [
+    7,
+    8,
+    "W"
+   ]
+  }
+ },
+ {
+  "n": 47,
+  "title": "Capital Cities",
+  "level": "Medium",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N"
+  ],
+  "words": [
+   "LONDON",
+   "PARIS",
+   "ROME",
+   "MADRID",
+   "BERLIN",
+   "VIENNA",
+   "HELSINKI",
+   "OSLO",
+   "STOCKHOLM",
+   "DUBLIN",
+   "LISBON",
+   "ATHENS",
+   "WARSAW",
+   "PRAGUE",
+   "TOKYO",
+   "OTTAWA",
+   "CANBERRA",
+   "CAIRO"
+  ],
+  "grid": [
+   "RLRDETHELSINKIL",
+   "THWMFPMTRMHIDIR",
+   "ETOAITIEGCVLOEA",
+   "DRRTFSOEETIBCRD",
+   "SNEITMDKAEEULIE",
+   "RRNCHAAEYUNDRSO",
+   "MCRROEWTGONDTAT",
+   "OTDNRTDABWARSAW",
+   "RQRLISRSTMRPSER",
+   "HSIRAPIWEHREEPN",
+   "HASQCLIHNSENBAN",
+   "AEESRNILREBNTIO",
+   "VKIOMLONDONSSLW",
+   "DOSSOHESAWAJSLS",
+   "MINDHMLOHKCOTSR"
+  ],
+  "placed": {
+   "STOCKHOLM": [
+    14,
+    13,
+    "W"
+   ],
+   "HELSINKI": [
+    0,
+    6,
+    "E"
+   ],
+   "CANBERRA": [
+    14,
+    10,
+    "N"
+   ],
+   "LONDON": [
+    12,
+    5,
+    "E"
+   ],
+   "MADRID": [
+    8,
+    9,
+    "NE"
+   ],
+   "BERLIN": [
+    11,
+    10,
+    "W"
+   ],
+   "VIENNA": [
+    2,
+    10,
+    "S"
+   ],
+   "DUBLIN": [
+    5,
+    11,
+    "N"
+   ],
+   "LISBON": [
+    10,
+    5,
+    "NE"
+   ],
+   "ATHENS": [
+    7,
+    7,
+    "SE"
+   ],
+   "WARSAW": [
+    7,
+    9,
+    "E"
+   ],
+   "PRAGUE": [
+    9,
+    5,
+    "NE"
+   ],
+   "OTTAWA": [
+    2,
+    2,
+    "SE"
+   ],
+   "PARIS": [
+    9,
+    5,
+    "W"
+   ],
+   "TOKYO": [
+    2,
+    5,
+    "SE"
+   ],
+   "CAIRO": [
+    10,
+    4,
+    "N"
+   ],
+   "ROME": [
+    3,
+    1,
+    "NE"
+   ],
+   "OSLO": [
+    14,
+    11,
+    "NE"
+   ]
+  }
+ },
+ {
+  "n": 48,
+  "title": "American States",
+  "level": "Medium",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N"
+  ],
+  "words": [
+   "TEXAS",
+   "FLORIDA",
+   "ALASKA",
+   "HAWAII",
+   "OHIO",
+   "IOWA",
+   "MAINE",
+   "OREGON",
+   "NEVADA",
+   "UTAH",
+   "IDAHO",
+   "MONTANA",
+   "GEORGIA",
+   "VERMONT",
+   "KANSAS",
+   "ALABAMA",
+   "ARIZONA",
+   "COLORADO"
+  ],
+  "grid": [
+   "IKANSASSCDNLSAT",
+   "IXHEAAMABALAMOF",
+   "IFNVXAONTTLOAWO",
+   "RIAAEYNOXFIUXAE",
+   "RTDDTNTAHILMATT",
+   "RPVAURALASKATRE",
+   "AEWNHTNSWWEIOWA",
+   "IRBOEOANAENNLES",
+   "GVEZTDHHIFEEYNN",
+   "RGEIINOHIOYEWNT",
+   "ODAROLOCAWHXDCT",
+   "ENOAMOASTEEORIE",
+   "GLURNOGEROZSCCN",
+   "FEAEYSNBMAGEEWY",
+   "IKEIOLNTANSMRVQ"
+  ],
+  "placed": {
+   "COLORADO": [
+    10,
+    7,
+    "W"
+   ],
+   "FLORIDA": [
+    13,
+    0,
+    "NE"
+   ],
+   "MONTANA": [
+    1,
+    6,
+    "S"
+   ],
+   "GEORGIA": [
+    12,
+    0,
+    "N"
+   ],
+   "VERMONT": [
+    8,
+    1,
+    "SE"
+   ],
+   "ALABAMA": [
+    1,
+    11,
+    "W"
+   ],
+   "ARIZONA": [
+    11,
+    3,
+    "N"
+   ],
+   "ALASKA": [
+    5,
+    6,
+    "E"
+   ],
+   "HAWAII": [
+    4,
+    8,
+    "S"
+   ],
+   "OREGON": [
+    12,
+    9,
+    "W"
+   ],
+   "NEVADA": [
+    0,
+    3,
+    "S"
+   ],
+   "KANSAS": [
+    0,
+    1,
+    "E"
+   ],
+   "TEXAS": [
+    4,
+    4,
+    "N"
+   ],
+   "MAINE": [
+    4,
+    11,
+    "S"
+   ],
+   "IDAHO": [
+    3,
+    1,
+    "SE"
+   ],
+   "OHIO": [
+    9,
+    6,
+    "E"
+   ],
+   "IOWA": [
+    6,
+    11,
+    "E"
+   ],
+   "UTAH": [
+    5,
+    4,
+    "SE"
+   ]
+  }
+ },
+ {
+  "n": 49,
+  "title": "Great Rivers",
+  "level": "Medium",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N"
+  ],
+  "words": [
+   "NILE",
+   "AMAZON",
+   "DANUBE",
+   "THAMES",
+   "RHINE",
+   "SEINE",
+   "VOLGA",
+   "GANGES",
+   "INDUS",
+   "MEKONG",
+   "YUKON",
+   "TIGRIS",
+   "JORDAN",
+   "LOIRE",
+   "TAGUS",
+   "ELBE",
+   "ORINOCO",
+   "ZAMBEZI"
+  ],
+  "grid": [
+   "SEFNLOUZINEDOHI",
+   "TIGRISUDNIGDSRI",
+   "IQESEGNAGLTKXAJ",
+   "ZPUMBVJNAEDHTTR",
+   "VGAWUDOFHEYDAEA",
+   "HHTINZRLAAARTAP",
+   "TSUGATDHGTOUXRY",
+   "UOZMDTANDATCODN",
+   "ERALTRNOKUYPSTR",
+   "OKMETHIANTSZROA",
+   "AMBENIESOELBEAY",
+   "AMEKONGTRLWMLCK",
+   "EEZWCEMINOTHAKI",
+   "ORINOCOAEBYRCRT",
+   "IIITSLZOARESETN"
+  ],
+  "placed": {
+   "ORINOCO": [
+    13,
+    0,
+    "E"
+   ],
+   "ZAMBEZI": [
+    7,
+    2,
+    "S"
+   ],
+   "AMAZON": [
+    8,
+    2,
+    "NE"
+   ],
+   "DANUBE": [
+    7,
+    4,
+    "N"
+   ],
+   "THAMES": [
+    6,
+    0,
+    "NE"
+   ],
+   "GANGES": [
+    2,
+    8,
+    "W"
+   ],
+   "MEKONG": [
+    11,
+    1,
+    "E"
+   ],
+   "TIGRIS": [
+    1,
+    0,
+    "E"
+   ],
+   "JORDAN": [
+    3,
+    6,
+    "S"
+   ],
+   "RHINE": [
+    8,
+    5,
+    "S"
+   ],
+   "SEINE": [
+    10,
+    7,
+    "W"
+   ],
+   "VOLGA": [
+    3,
+    5,
+    "SE"
+   ],
+   "INDUS": [
+    1,
+    9,
+    "W"
+   ],
+   "YUKON": [
+    8,
+    10,
+    "W"
+   ],
+   "LOIRE": [
+    14,
+    5,
+    "NE"
+   ],
+   "TAGUS": [
+    6,
+    5,
+    "W"
+   ],
+   "NILE": [
+    0,
+    9,
+    "S"
+   ],
+   "ELBE": [
+    10,
+    9,
+    "E"
+   ]
+  }
+ },
+ {
+  "n": 50,
+  "title": "Islands",
+  "level": "Medium",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N"
+  ],
+  "words": [
+   "ICELAND",
+   "MALTA",
+   "CYPRUS",
+   "CRETE",
+   "SICILY",
+   "CORSICA",
+   "MAJORCA",
+   "BALI",
+   "JAVA",
+   "SUMATRA",
+   "TAHITI",
+   "FIJI",
+   "SAMOA",
+   "CUBA",
+   "JAMAICA",
+   "BARBADOS",
+   "MADAGASCAR",
+   "TASMANIA"
+  ],
+  "grid": [
+   "SEAUTEYNAEATOIN",
+   "GIISDLOEROSPRSR",
+   "NLCSNSUMATRAINE",
+   "EASIACISROCIMWU",
+   "SBUZLEQTARHTSOE",
+   "RARIEYEAOJTOAUA",
+   "NTPLCFIJIRDGOAI",
+   "TLYAINAMSATQFRT",
+   "KACIAMAJBFETDEH",
+   "AMORETERCTLNSER",
+   "ECRACSAGADAMETC",
+   "IUOCUBAVTVPHEXG",
+   "ENJTNTMSARRHIFD",
+   "IAREREIJZYNRRTO",
+   "CEETRDOORECHURI"
+  ],
+  "placed": {
+   "MADAGASCAR": [
+    10,
+    11,
+    "W"
+   ],
+   "BARBADOS": [
+    11,
+    5,
+    "NE"
+   ],
+   "TASMANIA": [
+    7,
+    10,
+    "W"
+   ],
+   "ICELAND": [
+    7,
+    4,
+    "N"
+   ],
+   "CORSICA": [
+    3,
+    10,
+    "W"
+   ],
+   "MAJORCA": [
+    8,
+    5,
+    "NE"
+   ],
+   "SUMATRA": [
+    2,
+    5,
+    "E"
+   ],
+   "JAMAICA": [
+    8,
+    7,
+    "W"
+   ],
+   "CYPRUS": [
+    8,
+    2,
+    "N"
+   ],
+   "SICILY": [
+    0,
+    0,
+    "SE"
+   ],
+   "TAHITI": [
+    9,
+    9,
+    "SE"
+   ],
+   "MALTA": [
+    9,
+    1,
+    "N"
+   ],
+   "CRETE": [
+    9,
+    8,
+    "W"
+   ],
+   "SAMOA": [
+    1,
+    10,
+    "SE"
+   ],
+   "BALI": [
+    4,
+    1,
+    "N"
+   ],
+   "JAVA": [
+    13,
+    7,
+    "NE"
+   ],
+   "FIJI": [
+    6,
+    5,
+    "E"
+   ],
+   "CUBA": [
+    11,
+    3,
+    "E"
+   ]
+  }
+ },
+ {
+  "n": 51,
+  "title": "Landscapes",
+  "level": "Medium",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N"
+  ],
+  "words": [
+   "MOUNTAIN",
+   "VALLEY",
+   "CANYON",
+   "GLACIER",
+   "VOLCANO",
+   "PLATEAU",
+   "PRAIRIE",
+   "DESERT",
+   "OASIS",
+   "TUNDRA",
+   "FJORD",
+   "LAGOON",
+   "MARSH",
+   "DELTA",
+   "ESTUARY",
+   "GORGE",
+   "MOOR",
+   "HEATH"
+  ],
+  "grid": [
+   "GIEEDREACMOAEEE",
+   "TRNYRKTLOIHCADA",
+   "DAYICRUCUZHEMVR",
+   "GQNWVPEUDSEEPEC",
+   "SEWIGHSETNDATDD",
+   "OLALIIOYJATOYNH",
+   "EJUGSREMDTCRNRY",
+   "SMMARSHMELAGOON",
+   "RVOLCANOLUNOEOH",
+   "RATUNDRATHYREMT",
+   "MLTINNTSAEOGHRA",
+   "ALPLATEAUDNEEUE",
+   "TEHTGLACIERSIPH",
+   "TYNTPRAIRIEDGMV",
+   "GHEMNSMMNDROJFU"
+  ],
+  "placed": {
+   "MOUNTAIN": [
+    7,
+    1,
+    "SE"
+   ],
+   "GLACIER": [
+    12,
+    4,
+    "E"
+   ],
+   "VOLCANO": [
+    8,
+    1,
+    "E"
+   ],
+   "PLATEAU": [
+    11,
+    2,
+    "E"
+   ],
+   "PRAIRIE": [
+    13,
+    4,
+    "E"
+   ],
+   "ESTUARY": [
+    11,
+    6,
+    "NE"
+   ],
+   "VALLEY": [
+    8,
+    1,
+    "S"
+   ],
+   "CANYON": [
+    6,
+    10,
+    "S"
+   ],
+   "DESERT": [
+    14,
+    9,
+    "NE"
+   ],
+   "TUNDRA": [
+    9,
+    2,
+    "E"
+   ],
+   "LAGOON": [
+    7,
+    9,
+    "E"
+   ],
+   "OASIS": [
+    8,
+    2,
+    "NE"
+   ],
+   "FJORD": [
+    14,
+    13,
+    "W"
+   ],
+   "MARSH": [
+    7,
+    2,
+    "E"
+   ],
+   "DELTA": [
+    6,
+    8,
+    "S"
+   ],
+   "GORGE": [
+    7,
+    11,
+    "S"
+   ],
+   "HEATH": [
+    12,
+    14,
+    "N"
+   ],
+   "MOOR": [
+    9,
+    13,
+    "N"
+   ]
+  }
+ },
+ {
+  "n": 52,
+  "title": "Outer Space",
+  "level": "Medium",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N"
+  ],
+  "words": [
+   "PLANET",
+   "COMET",
+   "ASTEROID",
+   "GALAXY",
+   "NEBULA",
+   "ORBIT",
+   "ROCKET",
+   "ASTRONAUT",
+   "TELESCOPE",
+   "SATELLITE",
+   "METEOR",
+   "GRAVITY",
+   "SPACESHIP",
+   "MOON",
+   "CRATER",
+   "COSMOS",
+   "ECLIPSE",
+   "LAUNCH"
+  ],
+  "grid": [
+   "LOLHNEFEDEOIBTN",
+   "DKRULIEPIIDTEII",
+   "ROACHPWOOMDMOBL",
+   "CNIRYPTCRSOATRR",
+   "OEHAPIHSECAPSOE",
+   "ZHETILLETASGMRH",
+   "TATECGTLSEOAMTE",
+   "ELERLRYEASALTSO",
+   "AHNCTASTRONAUTL",
+   "HKAOLVUORHOXIDS",
+   "ORLULIENOOTYADL",
+   "RTPINTPRCOSMOST",
+   "GWYHEYUSKHROSOO",
+   "HAHMALUBENUOSSA",
+   "ONLTIHRITVSNDET"
+  ],
+  "placed": {
+   "ASTRONAUT": [
+    8,
+    5,
+    "E"
+   ],
+   "TELESCOPE": [
+    8,
+    7,
+    "N"
+   ],
+   "SATELLITE": [
+    5,
+    10,
+    "W"
+   ],
+   "SPACESHIP": [
+    4,
+    12,
+    "W"
+   ],
+   "ASTEROID": [
+    7,
+    8,
+    "N"
+   ],
+   "GRAVITY": [
+    6,
+    5,
+    "S"
+   ],
+   "ECLIPSE": [
+    7,
+    2,
+    "SE"
+   ],
+   "PLANET": [
+    11,
+    2,
+    "N"
+   ],
+   "GALAXY": [
+    5,
+    11,
+    "S"
+   ],
+   "NEBULA": [
+    13,
+    9,
+    "W"
+   ],
+   "ROCKET": [
+    9,
+    8,
+    "S"
+   ],
+   "METEOR": [
+    13,
+    3,
+    "NE"
+   ],
+   "CRATER": [
+    2,
+    3,
+    "S"
+   ],
+   "COSMOS": [
+    11,
+    8,
+    "E"
+   ],
+   "LAUNCH": [
+    7,
+    4,
+    "SE"
+   ],
+   "COMET": [
+    4,
+    9,
+    "NE"
+   ],
+   "ORBIT": [
+    4,
+    13,
+    "N"
+   ],
+   "MOON": [
+    11,
+    11,
+    "S"
+   ]
+  }
+ },
+ {
+  "n": 53,
+  "title": "The Night Sky",
+  "level": "Medium",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N"
+  ],
+  "words": [
+   "MERCURY",
+   "VENUS",
+   "EARTH",
+   "MARS",
+   "JUPITER",
+   "SATURN",
+   "URANUS",
+   "NEPTUNE",
+   "PLUTO",
+   "SIRIUS",
+   "POLARIS",
+   "ORION",
+   "PLOUGH",
+   "NORTH STAR",
+   "CONSTELLATION",
+   "MILKY WAY",
+   "TWILIGHT",
+   "STARGAZING"
+  ],
+  "grid": [
+   "NAZNCRNLTRHMOLE",
+   "ETTOGPHNEQCGANO",
+   "PSTIJLNOERHENRO",
+   "TGTTPURCMAATAUS",
+   "UWMAOTPYNEREATM",
+   "NAILRODITARTMAO",
+   "ECHLEGIWTOFCHSZ",
+   "SIUEIJASNEMNUIL",
+   "ELQTHGHZSHRKDRP",
+   "DQTSUTHMILKYWAY",
+   "RAGNRTSTRNEMELN",
+   "HQSOAUODIAGEXOS",
+   "ORNCNPLOUGHNIPZ",
+   "TQCEUEIHSEERHME",
+   "ELVSSOMJPUOLTOO"
+  ],
+  "placed": {
+   "CONSTELLATION": [
+    12,
+    3,
+    "N"
+   ],
+   "STARGAZING": [
+    2,
+    1,
+    "SE"
+   ],
+   "NORTHSTAR": [
+    12,
+    2,
+    "NE"
+   ],
+   "MILKYWAY": [
+    9,
+    7,
+    "E"
+   ],
+   "TWILIGHT": [
+    3,
+    0,
+    "SE"
+   ],
+   "MERCURY": [
+    3,
+    8,
+    "SE"
+   ],
+   "JUPITER": [
+    2,
+    4,
+    "SE"
+   ],
+   "NEPTUNE": [
+    0,
+    0,
+    "S"
+   ],
+   "POLARIS": [
+    12,
+    13,
+    "N"
+   ],
+   "SATURN": [
+    6,
+    13,
+    "N"
+   ],
+   "URANUS": [
+    9,
+    4,
+    "S"
+   ],
+   "SIRIUS": [
+    8,
+    8,
+    "S"
+   ],
+   "PLOUGH": [
+    12,
+    5,
+    "E"
+   ],
+   "VENUS": [
+    14,
+    2,
+    "NE"
+   ],
+   "EARTH": [
+    2,
+    8,
+    "SE"
+   ],
+   "PLUTO": [
+    1,
+    5,
+    "S"
+   ],
+   "ORION": [
+    14,
+    10,
+    "NE"
+   ],
+   "MARS": [
+    0,
+    11,
+    "SE"
+   ]
+  }
+ },
+ {
+  "n": 54,
+  "title": "Precious Stones",
+  "level": "Medium",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N"
+  ],
+  "words": [
+   "DIAMOND",
+   "RUBY",
+   "EMERALD",
+   "SAPPHIRE",
+   "PEARL",
+   "OPAL",
+   "TOPAZ",
+   "AMETHYST",
+   "GARNET",
+   "JADE",
+   "AMBER",
+   "ONYX",
+   "QUARTZ",
+   "TURQUOISE",
+   "JASPER",
+   "AGATE",
+   "CORAL",
+   "PERIDOT"
+  ],
+  "grid": [
+   "GISJMSTTUTCOFNT",
+   "ZTRAUQTRIQAETRD",
+   "IPCOPALDHFNTQEN",
+   "IUJUTPDBTEEETCH",
+   "KLATTDHVCEDDTFL",
+   "FADENNTITBKUPDA",
+   "RIESIOUQRUTTTXR",
+   "CEMODMRAMETHYST",
+   "TOEIZAPOTMTNIRE",
+   "RPRANIAAHPOLUFN",
+   "EEAADDGTTAUECNR",
+   "PALFLASYBUREBMA",
+   "SRDGORDNILJTRTG",
+   "ALIDALRJTTMGWNS",
+   "JZTSTEHPRTWLERR"
+  ],
+  "placed": {
+   "TURQUOISE": [
+    6,
+    10,
+    "W"
+   ],
+   "SAPPHIRE": [
+    0,
+    2,
+    "SE"
+   ],
+   "AMETHYST": [
+    7,
+    7,
+    "E"
+   ],
+   "DIAMOND": [
+    10,
+    5,
+    "N"
+   ],
+   "EMERALD": [
+    6,
+    2,
+    "S"
+   ],
+   "PERIDOT": [
+    11,
+    0,
+    "NE"
+   ],
+   "GARNET": [
+    12,
+    14,
+    "N"
+   ],
+   "QUARTZ": [
+    1,
+    5,
+    "W"
+   ],
+   "JASPER": [
+    14,
+    0,
+    "N"
+   ],
+   "PEARL": [
+    9,
+    1,
+    "S"
+   ],
+   "TOPAZ": [
+    8,
+    8,
+    "W"
+   ],
+   "AMBER": [
+    11,
+    14,
+    "W"
+   ],
+   "AGATE": [
+    11,
+    5,
+    "NE"
+   ],
+   "CORAL": [
+    7,
+    0,
+    "SE"
+   ],
+   "RUBY": [
+    11,
+    10,
+    "W"
+   ],
+   "OPAL": [
+    2,
+    3,
+    "E"
+   ],
+   "JADE": [
+    3,
+    2,
+    "S"
+   ],
+   "ONYX": [
+    9,
+    10,
+    "NE"
+   ]
+  }
+ },
+ {
+  "n": 55,
+  "title": "Rocks and Minerals",
+  "level": "Medium",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N"
+  ],
+  "words": [
+   "GRANITE",
+   "MARBLE",
+   "SLATE",
+   "LIMESTONE",
+   "SANDSTONE",
+   "BASALT",
+   "CHALK",
+   "FLINT",
+   "PUMICE",
+   "OBSIDIAN",
+   "SHALE",
+   "GNEISS",
+   "MICA",
+   "FELDSPAR",
+   "GYPSUM",
+   "TALC",
+   "IRON",
+   "COPPER"
+  ],
+  "grid": [
+   "GLFDOINEIFTATSG",
+   "MSITONOLXTNILFF",
+   "UKNMFOTBUAKLAHC",
+   "SIHMENOTSDNASPC",
+   "PTRSLSEIGICIAAO",
+   "YLOGDVTRRUDWBSP",
+   "GNEISSAOAECIMUP",
+   "ODUSPPFNNISLATE",
+   "OMICASEAIEIICNR",
+   "OASPRTTVTNWTLEA",
+   "HIAENHEDELBRAML",
+   "HCEQREHULAISTSO",
+   "ACENEHETAEYOFHD",
+   "EAEWIRTRHURHRLS",
+   "RTEMESIHSJDSNRC"
+  ],
+  "placed": {
+   "LIMESTONE": [
+    0,
+    1,
+    "SE"
+   ],
+   "SANDSTONE": [
+    3,
+    12,
+    "W"
+   ],
+   "OBSIDIAN": [
+    1,
+    6,
+    "SE"
+   ],
+   "FELDSPAR": [
+    2,
+    4,
+    "S"
+   ],
+   "GRANITE": [
+    4,
+    8,
+    "S"
+   ],
+   "MARBLE": [
+    10,
+    13,
+    "W"
+   ],
+   "BASALT": [
+    5,
+    12,
+    "N"
+   ],
+   "PUMICE": [
+    6,
+    14,
+    "W"
+   ],
+   "GNEISS": [
+    6,
+    0,
+    "E"
+   ],
+   "GYPSUM": [
+    6,
+    0,
+    "N"
+   ],
+   "COPPER": [
+    3,
+    14,
+    "S"
+   ],
+   "SLATE": [
+    7,
+    10,
+    "E"
+   ],
+   "CHALK": [
+    2,
+    14,
+    "W"
+   ],
+   "FLINT": [
+    1,
+    13,
+    "W"
+   ],
+   "SHALE": [
+    14,
+    8,
+    "N"
+   ],
+   "MICA": [
+    8,
+    1,
+    "E"
+   ],
+   "TALC": [
+    11,
+    12,
+    "N"
+   ],
+   "IRON": [
+    4,
+    7,
+    "S"
+   ]
+  }
+ },
+ {
+  "n": 56,
+  "title": "People at Work",
+  "level": "Medium",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N"
+  ],
+  "words": [
+   "DOCTOR",
+   "NURSE",
+   "TEACHER",
+   "BAKER",
+   "BUTCHER",
+   "FARMER",
+   "PILOT",
+   "SAILOR",
+   "POSTMAN",
+   "FIREFIGHTER",
+   "PLUMBER",
+   "CARPENTER",
+   "PAINTER",
+   "LAWYER",
+   "DENTIST",
+   "CHEF",
+   "GARDENER",
+   "LIBRARIAN"
+  ],
+  "grid": [
+   "UDBETNIODENEWWA",
+   "YSNHYHOFOFAZUEP",
+   "ALDBAKERCAIENHL",
+   "NWTSNHEHTRCJAEU",
+   "CRAECYYFOMRTMJM",
+   "HHVOWBHIREHCTUB",
+   "ETEACHERNRTESTE",
+   "TOLIPSEENELOOMR",
+   "UNEMRTDFGLOSPSO",
+   "TEIUNRUIVLOLCLL",
+   "ESNIAWRGRSETTII",
+   "GKAGALCHTTTEOAA",
+   "PPAFWXLTSITNEDS",
+   "HRVEHHRETNEPRAC",
+   "NVOTNAIRARBILOT"
+  ],
+  "placed": {
+   "FIREFIGHTER": [
+    4,
+    7,
+    "S"
+   ],
+   "CARPENTER": [
+    13,
+    14,
+    "W"
+   ],
+   "LIBRARIAN": [
+    14,
+    12,
+    "W"
+   ],
+   "GARDENER": [
+    11,
+    3,
+    "NE"
+   ],
+   "TEACHER": [
+    6,
+    1,
+    "E"
+   ],
+   "BUTCHER": [
+    5,
+    14,
+    "W"
+   ],
+   "POSTMAN": [
+    8,
+    12,
+    "N"
+   ],
+   "PLUMBER": [
+    1,
+    14,
+    "S"
+   ],
+   "PAINTER": [
+    12,
+    1,
+    "NE"
+   ],
+   "DENTIST": [
+    12,
+    13,
+    "W"
+   ],
+   "DOCTOR": [
+    0,
+    8,
+    "S"
+   ],
+   "FARMER": [
+    1,
+    9,
+    "S"
+   ],
+   "SAILOR": [
+    12,
+    14,
+    "N"
+   ],
+   "LAWYER": [
+    7,
+    2,
+    "NE"
+   ],
+   "NURSE": [
+    10,
+    2,
+    "NE"
+   ],
+   "BAKER": [
+    2,
+    3,
+    "E"
+   ],
+   "PILOT": [
+    7,
+    4,
+    "W"
+   ],
+   "CHEF": [
+    4,
+    4,
+    "NE"
+   ]
+  }
+ },
+ {
+  "n": 57,
+  "title": "At the Doctor's",
+  "level": "Medium",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N"
+  ],
+  "words": [
+   "STETHOSCOPE",
+   "BANDAGE",
+   "PLASTER",
+   "THERMOMETER",
+   "PRESCRIPTION",
+   "PHARMACY",
+   "CLINIC",
+   "CHECKUP",
+   "WAITING ROOM",
+   "PULSE",
+   "TABLETS",
+   "SYRUP",
+   "INJECTION",
+   "VACCINE",
+   "SURGERY",
+   "RECEPTION",
+   "APPOINTMENT",
+   "HEALTH"
+  ],
+  "grid": [
+   "KEMQWVACCINEPAT",
+   "PISRKAKNOHHMHUS",
+   "URTNEMTNIOPPASY",
+   "KEEHECSTYTFCRTR",
+   "CETSEDEUHOLLMEU",
+   "EEHHCREPRETSALP",
+   "HYOGIRMETGAJCBP",
+   "CRSRNIIOEIELYAM",
+   "IRCEJOBPMCORTTK",
+   "NCOAEAAATEENYHO",
+   "IDPECNNJLITHOSS",
+   "LHETTLDGQAOEHAT",
+   "CSIIIIAYTSRNROE",
+   "NRMOORGNITIAWPJ",
+   "RBUSNEESLUPPARX"
+  ],
+  "placed": {
+   "PRESCRIPTION": [
+    1,
+    0,
+    "SE"
+   ],
+   "STETHOSCOPE": [
+    1,
+    2,
+    "S"
+   ],
+   "THERMOMETER": [
+    2,
+    2,
+    "SE"
+   ],
+   "WAITINGROOM": [
+    13,
+    12,
+    "W"
+   ],
+   "APPOINTMENT": [
+    2,
+    12,
+    "W"
+   ],
+   "INJECTION": [
+    6,
+    4,
+    "S"
+   ],
+   "RECEPTION": [
+    1,
+    3,
+    "SE"
+   ],
+   "PHARMACY": [
+    0,
+    12,
+    "S"
+   ],
+   "BANDAGE": [
+    8,
+    6,
+    "S"
+   ],
+   "PLASTER": [
+    5,
+    14,
+    "W"
+   ],
+   "CHECKUP": [
+    7,
+    0,
+    "N"
+   ],
+   "TABLETS": [
+    8,
+    13,
+    "N"
+   ],
+   "VACCINE": [
+    0,
+    5,
+    "E"
+   ],
+   "SURGERY": [
+    3,
+    6,
+    "SE"
+   ],
+   "CLINIC": [
+    12,
+    0,
+    "N"
+   ],
+   "HEALTH": [
+    4,
+    8,
+    "SE"
+   ],
+   "PULSE": [
+    14,
+    10,
+    "W"
+   ],
+   "SYRUP": [
+    1,
+    14,
+    "S"
+   ]
+  }
+ },
+ {
+  "n": 58,
+  "title": "School Days",
+  "level": "Medium",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N"
+  ],
+  "words": [
+   "TEACHER",
+   "PUPIL",
+   "DESK",
+   "BLACKBOARD",
+   "CHALK",
+   "PENCIL",
+   "ERASER",
+   "RULER",
+   "SATCHEL",
+   "LESSON",
+   "HOMEWORK",
+   "SPELLING",
+   "SUMS",
+   "PLAYGROUND",
+   "ASSEMBLY",
+   "UNIFORM",
+   "LUNCHBOX",
+   "REPORT"
+  ],
+  "grid": [
+   "KLPSSLSBZHTOOSN",
+   "EDAMKHVARSKNTRE",
+   "ERUHTLTANLOLIUT",
+   "ASATCHELAXKPKAR",
+   "NOSSELAHORLETET",
+   "TROPERCBOPENUGM",
+   "TAINERHWSULCNHA",
+   "MEAOXCEIRPRIITE",
+   "WOLUNMRLCILLFBI",
+   "CDNUORGYALPROIG",
+   "IDLHEKKSEDSHRRE",
+   "TLLLVNLPSTEOMGH",
+   "PZUTASSEMBLYMUL",
+   "ERSHAOKNIUHIPME",
+   "IWDRAOBKCALBHNI"
+  ],
+  "placed": {
+   "BLACKBOARD": [
+    14,
+    11,
+    "W"
+   ],
+   "PLAYGROUND": [
+    9,
+    10,
+    "W"
+   ],
+   "HOMEWORK": [
+    10,
+    3,
+    "NE"
+   ],
+   "SPELLING": [
+    12,
+    6,
+    "NE"
+   ],
+   "ASSEMBLY": [
+    12,
+    4,
+    "E"
+   ],
+   "LUNCHBOX": [
+    10,
+    2,
+    "NE"
+   ],
+   "TEACHER": [
+    2,
+    6,
+    "S"
+   ],
+   "SATCHEL": [
+    3,
+    1,
+    "E"
+   ],
+   "UNIFORM": [
+    5,
+    12,
+    "S"
+   ],
+   "PENCIL": [
+    3,
+    11,
+    "S"
+   ],
+   "ERASER": [
+    1,
+    0,
+    "SE"
+   ],
+   "LESSON": [
+    4,
+    5,
+    "W"
+   ],
+   "REPORT": [
+    5,
+    5,
+    "W"
+   ],
+   "PUPIL": [
+    5,
+    9,
+    "S"
+   ],
+   "CHALK": [
+    5,
+    6,
+    "NE"
+   ],
+   "RULER": [
+    13,
+    1,
+    "NE"
+   ],
+   "DESK": [
+    10,
+    9,
+    "W"
+   ],
+   "SUMS": [
+    3,
+    1,
+    "NE"
+   ]
+  }
+ },
+ {
+  "n": 59,
+  "title": "Office Supplies",
+  "level": "Medium",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N"
+  ],
+  "words": [
+   "STAPLER",
+   "PAPERCLIP",
+   "NOTEPAD",
+   "ENVELOPE",
+   "FOLDER",
+   "BINDER",
+   "CALENDAR",
+   "DIARY",
+   "HIGHLIGHTER",
+   "MARKER",
+   "STAMP",
+   "SCISSORS",
+   "SELLOTAPE",
+   "PRINTER",
+   "KEYBOARD",
+   "LETTER",
+   "FILING",
+   "DRAWING PIN"
+  ],
+  "grid": [
+   "TMVSNRETNIRPORE",
+   "JSOXOESTSSIOHEM",
+   "TCASTLNMPYHQNTA",
+   "MIEEEPISTIYYHTR",
+   "ASPLPAPERCLIPEK",
+   "HSOLATGEJACODLE",
+   "SOLODSNGGVWNITR",
+   "ORETHGILHGIHAIE",
+   "MSVAWTWNDBEARRP",
+   "FENPDRAOBYEKYMN",
+   "OTEEEHRADNELACN",
+   "AVADMNDEOAATEER",
+   "NHLBGMMNOISRIHT",
+   "EOEUWIHOTOLATRA",
+   "FILINGMETHLHHEE"
+  ],
+  "placed": {
+   "HIGHLIGHTER": [
+    7,
+    11,
+    "W"
+   ],
+   "DRAWINGPIN": [
+    11,
+    6,
+    "N"
+   ],
+   "PAPERCLIP": [
+    4,
+    4,
+    "E"
+   ],
+   "SELLOTAPE": [
+    2,
+    3,
+    "S"
+   ],
+   "ENVELOPE": [
+    10,
+    2,
+    "N"
+   ],
+   "CALENDAR": [
+    10,
+    13,
+    "W"
+   ],
+   "SCISSORS": [
+    1,
+    1,
+    "S"
+   ],
+   "KEYBOARD": [
+    9,
+    11,
+    "W"
+   ],
+   "STAPLER": [
+    6,
+    5,
+    "N"
+   ],
+   "NOTEPAD": [
+    0,
+    4,
+    "S"
+   ],
+   "PRINTER": [
+    0,
+    11,
+    "W"
+   ],
+   "FOLDER": [
+    14,
+    0,
+    "NE"
+   ],
+   "BINDER": [
+    8,
+    9,
+    "NE"
+   ],
+   "MARKER": [
+    1,
+    14,
+    "S"
+   ],
+   "LETTER": [
+    5,
+    13,
+    "N"
+   ],
+   "FILING": [
+    14,
+    0,
+    "E"
+   ],
+   "DIARY": [
+    5,
+    12,
+    "S"
+   ],
+   "STAMP": [
+    12,
+    10,
+    "NE"
+   ]
+  }
+ },
+ {
+  "n": 60,
+  "title": "At the Library",
+  "level": "Medium",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N"
+  ],
+  "words": [
+   "BOOKS",
+   "SHELVES",
+   "LIBRARIAN",
+   "NOVEL",
+   "BIOGRAPHY",
+   "ATLAS",
+   "DICTIONARY",
+   "ENCYCLOPEDIA",
+   "MAGAZINE",
+   "NEWSPAPER",
+   "AUTHOR",
+   "CHAPTER",
+   "INDEX",
+   "SPINE",
+   "BOOKMARK",
+   "LOAN",
+   "QUIET",
+   "CATALOGUE"
+  ],
+  "grid": [
+   "NUTRFJHATILLHTR",
+   "PTEKXMAGAZINESO",
+   "CABNDPMIONBEITE",
+   "TIDICTIONARYNKE",
+   "TCNROYIADSASDRT",
+   "RAWEOGCTTLRLEAI",
+   "CAUTHORLQLIPXMR",
+   "EOCZNAHAOUATHKE",
+   "STNAOLKNPPNSGOT",
+   "OSSEVLEHSHELIOP",
+   "ADKAENNWSOYDOBA",
+   "LCOHLHENIPSNIHH",
+   "IHOCENEUGOLATAC",
+   "TPBQUIETUAFIHGB",
+   "TDHIEEMCITNNERT"
+  ],
+  "placed": {
+   "ENCYCLOPEDIA": [
+    1,
+    2,
+    "SE"
+   ],
+   "DICTIONARY": [
+    3,
+    2,
+    "E"
+   ],
+   "LIBRARIAN": [
+    0,
+    10,
+    "S"
+   ],
+   "BIOGRAPHY": [
+    2,
+    2,
+    "SE"
+   ],
+   "NEWSPAPER": [
+    12,
+    5,
+    "NE"
+   ],
+   "CATALOGUE": [
+    12,
+    14,
+    "W"
+   ],
+   "MAGAZINE": [
+    1,
+    5,
+    "E"
+   ],
+   "BOOKMARK": [
+    10,
+    13,
+    "N"
+   ],
+   "SHELVES": [
+    9,
+    8,
+    "W"
+   ],
+   "CHAPTER": [
+    12,
+    14,
+    "N"
+   ],
+   "AUTHOR": [
+    6,
+    1,
+    "E"
+   ],
+   "BOOKS": [
+    13,
+    2,
+    "N"
+   ],
+   "NOVEL": [
+    7,
+    4,
+    "S"
+   ],
+   "ATLAS": [
+    4,
+    7,
+    "SE"
+   ],
+   "INDEX": [
+    2,
+    12,
+    "S"
+   ],
+   "SPINE": [
+    11,
+    10,
+    "W"
+   ],
+   "QUIET": [
+    13,
+    3,
+    "E"
+   ],
+   "LOAN": [
+    8,
+    5,
+    "W"
+   ]
+  }
+ },
+ {
+  "n": 61,
+  "title": "On the Road",
+  "level": "Medium",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N"
+  ],
+  "words": [
+   "COACH",
+   "TRAM",
+   "LORRY",
+   "BUS",
+   "TAXI",
+   "MOTORBIKE",
+   "BICYCLE",
+   "CARAVAN",
+   "TRACTOR",
+   "AMBULANCE",
+   "ROUNDABOUT",
+   "MOTORWAY",
+   "JUNCTION",
+   "SIGNPOST",
+   "PETROL",
+   "GARAGE",
+   "STEERING WHEEL",
+   "MIRROR"
+  ],
+  "grid": [
+   "EFNLYRZEUAFOIER",
+   "RSCOACHAMENMSOP",
+   "JGSRORRIMSIETWE",
+   "SXBTOEMBICYCLEG",
+   "NMLEEENOITCNUJS",
+   "EAOPTETNTYEALUI",
+   "GARTSSROROALMSX",
+   "FDREOTOIQURUTTA",
+   "EEYNPROUNDABOUT",
+   "GJYANAWNEGYMITD",
+   "TEWVGCMARTWAPKA",
+   "YELAITLTYADHDDE",
+   "EITRSOMGARAGENS",
+   "EHSAURNHHAJHTEA",
+   "EHHCBWEEBIDQARL"
+  ],
+  "placed": {
+   "STEERINGWHEEL": [
+    2,
+    2,
+    "SE"
+   ],
+   "ROUNDABOUT": [
+    8,
+    5,
+    "E"
+   ],
+   "MOTORBIKE": [
+    3,
+    6,
+    "SE"
+   ],
+   "AMBULANCE": [
+    10,
+    11,
+    "N"
+   ],
+   "MOTORWAY": [
+    4,
+    1,
+    "SE"
+   ],
+   "JUNCTION": [
+    4,
+    13,
+    "W"
+   ],
+   "SIGNPOST": [
+    12,
+    4,
+    "N"
+   ],
+   "BICYCLE": [
+    3,
+    7,
+    "E"
+   ],
+   "CARAVAN": [
+    14,
+    3,
+    "N"
+   ],
+   "TRACTOR": [
+    7,
+    5,
+    "S"
+   ],
+   "PETROL": [
+    5,
+    3,
+    "N"
+   ],
+   "GARAGE": [
+    12,
+    7,
+    "E"
+   ],
+   "MIRROR": [
+    2,
+    8,
+    "W"
+   ],
+   "COACH": [
+    1,
+    2,
+    "E"
+   ],
+   "LORRY": [
+    4,
+    2,
+    "S"
+   ],
+   "TRAM": [
+    10,
+    9,
+    "W"
+   ],
+   "TAXI": [
+    8,
+    14,
+    "N"
+   ],
+   "BUS": [
+    14,
+    4,
+    "N"
+   ]
+  }
+ },
+ {
+  "n": 62,
+  "title": "All Aboard",
+  "level": "Medium",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N"
+  ],
+  "words": [
+   "TRAIN",
+   "STATION",
+   "PLATFORM",
+   "TICKET",
+   "CARRIAGE",
+   "ENGINE",
+   "TRACKS",
+   "SIGNAL",
+   "TUNNEL",
+   "VIADUCT",
+   "GUARD",
+   "CONDUCTOR",
+   "TIMETABLE",
+   "WHISTLE",
+   "SLEEPER",
+   "STEAM",
+   "DINING CAR",
+   "LUGGAGE"
+  ],
+  "grid": [
+   "NNACESTEAMOXCCE",
+   "FEGLDKNOLDDFORO",
+   "NFTUTCUDAIVLBHI",
+   "LLHGAAWTANEWETA",
+   "AUCGNREUMIAHNNE",
+   "HMSAFTDRNNMIILE",
+   "MEIGRSOKOGASGEC",
+   "RNGEOFNRICETNNC",
+   "KCNGTIMETABLENR",
+   "MRAACHUPARNEHUN",
+   "DRLIULPETICKETN",
+   "OPURDUOESURTRRO",
+   "ISWRNUFLEHMKSAA",
+   "HRFAOBASSAASIIE",
+   "IIKCCTLSDGMEINI"
+  ],
+  "placed": {
+   "CONDUCTOR": [
+    14,
+    4,
+    "N"
+   ],
+   "TIMETABLE": [
+    8,
+    4,
+    "E"
+   ],
+   "DININGCAR": [
+    1,
+    9,
+    "S"
+   ],
+   "PLATFORM": [
+    11,
+    1,
+    "NE"
+   ],
+   "CARRIAGE": [
+    14,
+    3,
+    "N"
+   ],
+   "STATION": [
+    11,
+    8,
+    "N"
+   ],
+   "VIADUCT": [
+    2,
+    10,
+    "W"
+   ],
+   "WHISTLE": [
+    3,
+    11,
+    "S"
+   ],
+   "SLEEPER": [
+    13,
+    7,
+    "N"
+   ],
+   "LUGGAGE": [
+    1,
+    3,
+    "S"
+   ],
+   "TICKET": [
+    10,
+    8,
+    "E"
+   ],
+   "ENGINE": [
+    8,
+    12,
+    "N"
+   ],
+   "TRACKS": [
+    5,
+    5,
+    "N"
+   ],
+   "SIGNAL": [
+    5,
+    2,
+    "S"
+   ],
+   "TUNNEL": [
+    10,
+    13,
+    "N"
+   ],
+   "TRAIN": [
+    10,
+    13,
+    "S"
+   ],
+   "GUARD": [
+    1,
+    2,
+    "SE"
+   ],
+   "STEAM": [
+    0,
+    5,
+    "E"
+   ]
+  }
+ },
+ {
+  "n": 63,
+  "title": "At the Airport",
+  "level": "Medium",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N"
+  ],
+  "words": [
+   "TERMINAL",
+   "RUNWAY",
+   "PASSPORT",
+   "BOARDING PASS",
+   "GATE",
+   "PILOT",
+   "LUGGAGE",
+   "CHECK IN",
+   "SECURITY",
+   "DEPARTURES",
+   "ARRIVALS",
+   "TAKE OFF",
+   "LANDING",
+   "CABIN CREW",
+   "SEATBELT",
+   "WINDOW SEAT",
+   "JETLAG",
+   "CONTROL TOWER"
+  ],
+  "grid": [
+   "RGISLAVIRRAIYSI",
+   "YAWNURAGETSEJEA",
+   "OLRRGPSEATBELTO",
+   "RTEEGOAPITISAAO",
+   "EEWLAUESIRJENEW",
+   "LJOHGATESLERIHI",
+   "AETSETMNVPOUMAN",
+   "NILOIIAUPSOTRTD",
+   "DZOYQCABINCREWO",
+   "IWRTECTONOPATNW",
+   "NRTBOARDINGPASS",
+   "GONNOYTIRUCESHE",
+   "FFOEKATNNDDDENA",
+   "GTCHECKINYSEOLT",
+   "SNETLGRELTYCNAN"
+  ],
+  "placed": {
+   "BOARDINGPASS": [
+    10,
+    3,
+    "E"
+   ],
+   "CONTROLTOWER": [
+    13,
+    2,
+    "N"
+   ],
+   "DEPARTURES": [
+    12,
+    11,
+    "N"
+   ],
+   "WINDOWSEAT": [
+    4,
+    14,
+    "S"
+   ],
+   "CABINCREW": [
+    8,
+    5,
+    "E"
+   ],
+   "TERMINAL": [
+    9,
+    12,
+    "N"
+   ],
+   "PASSPORT": [
+    2,
+    5,
+    "SE"
+   ],
+   "SECURITY": [
+    11,
+    12,
+    "W"
+   ],
+   "ARRIVALS": [
+    0,
+    10,
+    "W"
+   ],
+   "SEATBELT": [
+    2,
+    6,
+    "E"
+   ],
+   "LUGGAGE": [
+    0,
+    4,
+    "S"
+   ],
+   "CHECKIN": [
+    13,
+    2,
+    "E"
+   ],
+   "TAKEOFF": [
+    12,
+    6,
+    "W"
+   ],
+   "LANDING": [
+    5,
+    0,
+    "S"
+   ],
+   "RUNWAY": [
+    1,
+    5,
+    "W"
+   ],
+   "JETLAG": [
+    5,
+    1,
+    "N"
+   ],
+   "PILOT": [
+    3,
+    7,
+    "SE"
+   ],
+   "GATE": [
+    5,
+    4,
+    "E"
+   ]
+  }
+ },
+ {
+  "n": 64,
+  "title": "Boats and Ships",
+  "level": "Medium",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N"
+  ],
+  "words": [
+   "YACHT",
+   "FERRY",
+   "CANOE",
+   "KAYAK",
+   "ROWBOAT",
+   "DINGHY",
+   "TUGBOAT",
+   "BARGE",
+   "LINER",
+   "TANKER",
+   "SUBMARINE",
+   "GONDOLA",
+   "RAFT",
+   "TRAWLER",
+   "CATAMARAN",
+   "SCHOONER",
+   "ANCHOR",
+   "RUDDER"
+  ],
+  "grid": [
+   "CTEYNSWELOETORO",
+   "IOOTELOCBARGEAH",
+   "MFDHTHLGPSTDPNU",
+   "RENILDRNAIDTTDI",
+   "TRKLTEDBTUVHAWO",
+   "SRFEFHSCROHCNAA",
+   "CYHGNIDEKAYAKMM",
+   "HNLZALODNOGEESI",
+   "OONERNTNGIIPRTI",
+   "OATFARAUTHEOEOT",
+   "NOOCMIOJGANALEL",
+   "ENIRAMBUSBTTWNA",
+   "RNOHTNWATSOAAAA",
+   "ETHCAYOSNIZARPD",
+   "NSNCCRRSRIILTNJ"
+  ],
+  "placed": {
+   "SUBMARINE": [
+    11,
+    8,
+    "W"
+   ],
+   "CATAMARAN": [
+    14,
+    4,
+    "N"
+   ],
+   "SCHOONER": [
+    5,
+    0,
+    "S"
+   ],
+   "ROWBOAT": [
+    14,
+    6,
+    "N"
+   ],
+   "TUGBOAT": [
+    8,
+    6,
+    "SE"
+   ],
+   "GONDOLA": [
+    7,
+    10,
+    "W"
+   ],
+   "TRAWLER": [
+    14,
+    12,
+    "N"
+   ],
+   "DINGHY": [
+    6,
+    6,
+    "W"
+   ],
+   "TANKER": [
+    3,
+    12,
+    "S"
+   ],
+   "ANCHOR": [
+    5,
+    13,
+    "W"
+   ],
+   "RUDDER": [
+    5,
+    8,
+    "NE"
+   ],
+   "YACHT": [
+    13,
+    5,
+    "W"
+   ],
+   "FERRY": [
+    2,
+    1,
+    "S"
+   ],
+   "CANOE": [
+    10,
+    3,
+    "NE"
+   ],
+   "KAYAK": [
+    6,
+    12,
+    "W"
+   ],
+   "BARGE": [
+    1,
+    8,
+    "E"
+   ],
+   "LINER": [
+    3,
+    4,
+    "W"
+   ],
+   "RAFT": [
+    9,
+    5,
+    "W"
+   ]
+  }
+ },
+ {
+  "n": 65,
+  "title": "Let's Celebrate",
+  "level": "Medium",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N"
+  ],
+  "words": [
+   "BIRTHDAY",
+   "WEDDING",
+   "ANNIVERSARY",
+   "CHRISTMAS",
+   "EASTER",
+   "HALLOWEEN",
+   "NEW YEAR",
+   "MIDSUMMER",
+   "THANKSGIVING",
+   "VALENTINE",
+   "DIWALI",
+   "EID",
+   "HANUKKAH",
+   "CARNIVAL",
+   "FIREWORKS",
+   "PARADE",
+   "FEAST",
+   "TOAST"
+  ],
+  "grid": [
+   "IGTLXATDLTHATCJ",
+   "EDARAPLERFANSAO",
+   "CNNSWUONEWYEARU",
+   "GNIVIGSKNAHTONA",
+   "HBEWEODEENLRTIJ",
+   "AIHXEEELINEEOVG",
+   "KRBAIWCHRISTMAS",
+   "KTSMOEEGEVGSLLK",
+   "UHILMDHEMESAEER",
+   "NDLDNDENMRRESNO",
+   "AAASLINRUSSSRTW",
+   "HYWEINATSAEFXIE",
+   "REICEGETDRKBGNR",
+   "XEDIENRWIYUHHEI",
+   "UMYRITZIMMHTTDF"
+  ],
+  "placed": {
+   "THANKSGIVING": [
+    3,
+    11,
+    "W"
+   ],
+   "ANNIVERSARY": [
+    3,
+    9,
+    "S"
+   ],
+   "CHRISTMAS": [
+    6,
+    6,
+    "E"
+   ],
+   "HALLOWEEN": [
+    11,
+    0,
+    "NE"
+   ],
+   "MIDSUMMER": [
+    14,
+    8,
+    "N"
+   ],
+   "VALENTINE": [
+    5,
+    13,
+    "S"
+   ],
+   "FIREWORKS": [
+    14,
+    14,
+    "N"
+   ],
+   "BIRTHDAY": [
+    4,
+    1,
+    "S"
+   ],
+   "HANUKKAH": [
+    11,
+    0,
+    "N"
+   ],
+   "CARNIVAL": [
+    0,
+    13,
+    "S"
+   ],
+   "WEDDING": [
+    6,
+    5,
+    "S"
+   ],
+   "NEWYEAR": [
+    2,
+    7,
+    "E"
+   ],
+   "EASTER": [
+    9,
+    11,
+    "N"
+   ],
+   "DIWALI": [
+    13,
+    2,
+    "N"
+   ],
+   "PARADE": [
+    1,
+    5,
+    "W"
+   ],
+   "FEAST": [
+    11,
+    11,
+    "W"
+   ],
+   "TOAST": [
+    4,
+    12,
+    "N"
+   ],
+   "EID": [
+    13,
+    4,
+    "W"
+   ]
+  }
+ },
+ {
+  "n": 66,
+  "title": "Christmas Time",
+  "level": "Medium",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N"
+  ],
+  "words": [
+   "TREE",
+   "TINSEL",
+   "BAUBLE",
+   "STOCKING",
+   "ANGEL",
+   "REINDEER",
+   "SLEIGH",
+   "CAROL",
+   "PRESENTS",
+   "WREATH",
+   "HOLLY",
+   "MISTLETOE",
+   "CRACKER",
+   "GINGERBREAD",
+   "SNOWMAN",
+   "ELF",
+   "CANDLE",
+   "STAR"
+  ],
+  "grid": [
+   "EGHPSRARRMEWEYR",
+   "SSLRPRESENTSTAC",
+   "UOABTJOCSIKRTHD",
+   "LMINIISATINSELA",
+   "RAVSGCCCBTGDELE",
+   "YIAUEERTANEVEOR",
+   "ONHGIELSUNYHTEB",
+   "RITIAESTBTDEKTR",
+   "DUGEEEUOLRLLGIE",
+   "GLOHHDTCETMTEHG",
+   "ECHXTIWKSNOWMAN",
+   "ELORACCIEITETAI",
+   "NFLEEAMNOESVIGG",
+   "NMLZRONGATEVNNP",
+   "TRYCWEUNXVAWCIJ"
+  ],
+  "placed": {
+   "GINGERBREAD": [
+    12,
+    14,
+    "N"
+   ],
+   "MISTLETOE": [
+    12,
+    6,
+    "NE"
+   ],
+   "STOCKING": [
+    6,
+    7,
+    "S"
+   ],
+   "REINDEER": [
+    0,
+    7,
+    "SE"
+   ],
+   "PRESENTS": [
+    1,
+    4,
+    "E"
+   ],
+   "CRACKER": [
+    14,
+    3,
+    "NE"
+   ],
+   "SNOWMAN": [
+    10,
+    8,
+    "E"
+   ],
+   "TINSEL": [
+    3,
+    8,
+    "E"
+   ],
+   "BAUBLE": [
+    4,
+    8,
+    "S"
+   ],
+   "SLEIGH": [
+    6,
+    7,
+    "W"
+   ],
+   "WREATH": [
+    14,
+    4,
+    "N"
+   ],
+   "CANDLE": [
+    4,
+    7,
+    "SE"
+   ],
+   "ANGEL": [
+    2,
+    2,
+    "SE"
+   ],
+   "CAROL": [
+    11,
+    5,
+    "W"
+   ],
+   "HOLLY": [
+    10,
+    2,
+    "S"
+   ],
+   "TREE": [
+    5,
+    7,
+    "W"
+   ],
+   "STAR": [
+    3,
+    11,
+    "NE"
+   ],
+   "ELF": [
+    12,
+    3,
+    "W"
+   ]
+  }
+ },
+ {
+  "n": 67,
+  "title": "Party Time",
+  "level": "Medium",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N"
+  ],
+  "words": [
+   "BALLOONS",
+   "CAKE",
+   "CANDLES",
+   "PRESENTS",
+   "CARDS",
+   "INVITATION",
+   "GUESTS",
+   "STREAMERS",
+   "MUSIC",
+   "DANCING",
+   "GAMES",
+   "CONFETTI",
+   "SURPRISE",
+   "WRAPPING PAPER",
+   "BUNTING",
+   "PARTY HAT",
+   "SANDWICHES",
+   "JELLY"
+  ],
+  "grid": [
+   "REPAPGNIPPARWWO",
+   "HBALLOONSDNEWES",
+   "WIBMUSICTOSNDTP",
+   "YJURATTNAERNNMQ",
+   "CGNICNADHSEWENY",
+   "UOTFENTCYIMNAYE",
+   "OOIMGHIZTRABNUH",
+   "SSNCAWVORPEIBPE",
+   "ATGODTNUARROPIK",
+   "INRNTUIJPUTTRTA",
+   "OEAFTGAMESSDRAC",
+   "QSSELDNACLGRHSL",
+   "LESTSEUGEELIALC",
+   "JRUTTSNAIYAYDSE",
+   "RPRIHSSBSYOTFAT"
+  ],
+  "placed": {
+   "WRAPPINGPAPER": [
+    0,
+    12,
+    "W"
+   ],
+   "INVITATION": [
+    9,
+    6,
+    "N"
+   ],
+   "SANDWICHES": [
+    11,
+    1,
+    "NE"
+   ],
+   "STREAMERS": [
+    10,
+    10,
+    "N"
+   ],
+   "BALLOONS": [
+    1,
+    1,
+    "E"
+   ],
+   "PRESENTS": [
+    14,
+    1,
+    "N"
+   ],
+   "CONFETTI": [
+    7,
+    3,
+    "S"
+   ],
+   "SURPRISE": [
+    10,
+    9,
+    "N"
+   ],
+   "PARTYHAT": [
+    9,
+    8,
+    "N"
+   ],
+   "CANDLES": [
+    11,
+    8,
+    "W"
+   ],
+   "DANCING": [
+    4,
+    7,
+    "W"
+   ],
+   "BUNTING": [
+    2,
+    2,
+    "S"
+   ],
+   "GUESTS": [
+    12,
+    7,
+    "W"
+   ],
+   "CARDS": [
+    10,
+    14,
+    "W"
+   ],
+   "MUSIC": [
+    2,
+    3,
+    "E"
+   ],
+   "GAMES": [
+    10,
+    5,
+    "E"
+   ],
+   "JELLY": [
+    9,
+    7,
+    "SE"
+   ],
+   "CAKE": [
+    10,
+    14,
+    "N"
+   ]
+  }
+ },
+ {
+  "n": 68,
+  "title": "Wedding Day",
+  "level": "Medium",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N"
+  ],
+  "words": [
+   "CEREMONY",
+   "GROOM",
+   "RING",
+   "VOWS",
+   "VEIL",
+   "BOUQUET",
+   "CHURCH",
+   "CHAPEL",
+   "BEST MAN",
+   "BRIDESMAID",
+   "TOAST",
+   "SPEECH",
+   "CAKE",
+   "DANCE",
+   "CONFETTI",
+   "HONEYMOON",
+   "GUESTS",
+   "ORGANIST"
+  ],
+  "grid": [
+   "AMUUUDEWCETULRM",
+   "SENJOOTAHANTGSM",
+   "VNSETBESTMANSMM",
+   "EEADIRUTKPITAEC",
+   "IRDOFOQCAREOKIE",
+   "LEPAHCUMTBTADLR",
+   "SPEECHOLTRCSSEE",
+   "ARCNRUBNRINTSMM",
+   "NRNSDRTAFDSEWOO",
+   "STAPICHONEYMOON",
+   "SNDRUHDYUSTOVRY",
+   "NEGRTAEGHMNTQGH",
+   "PRSHWSPDIATUIEU",
+   "GNNROSITSINAGRO",
+   "HSKOMOWOODLIOHF"
+  ],
+  "placed": {
+   "BRIDESMAID": [
+    5,
+    9,
+    "S"
+   ],
+   "HONEYMOON": [
+    9,
+    6,
+    "E"
+   ],
+   "CEREMONY": [
+    3,
+    14,
+    "S"
+   ],
+   "CONFETTI": [
+    5,
+    5,
+    "SE"
+   ],
+   "ORGANIST": [
+    13,
+    14,
+    "W"
+   ],
+   "BOUQUET": [
+    7,
+    6,
+    "N"
+   ],
+   "BESTMAN": [
+    2,
+    5,
+    "E"
+   ],
+   "CHURCH": [
+    5,
+    5,
+    "S"
+   ],
+   "CHAPEL": [
+    5,
+    5,
+    "W"
+   ],
+   "SPEECH": [
+    6,
+    0,
+    "E"
+   ],
+   "GUESTS": [
+    11,
+    7,
+    "NE"
+   ],
+   "GROOM": [
+    11,
+    13,
+    "N"
+   ],
+   "TOAST": [
+    3,
+    11,
+    "S"
+   ],
+   "DANCE": [
+    10,
+    2,
+    "N"
+   ],
+   "RING": [
+    4,
+    9,
+    "NE"
+   ],
+   "VOWS": [
+    10,
+    12,
+    "N"
+   ],
+   "VEIL": [
+    2,
+    0,
+    "S"
+   ],
+   "CAKE": [
+    6,
+    10,
+    "NE"
+   ]
+  }
+ },
+ {
+  "n": 69,
+  "title": "Family Tree",
+  "level": "Medium",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N"
+  ],
+  "words": [
+   "MOTHER",
+   "FATHER",
+   "SISTER",
+   "BROTHER",
+   "GRANDMA",
+   "GRANDPA",
+   "AUNT",
+   "UNCLE",
+   "COUSIN",
+   "NIECE",
+   "NEPHEW",
+   "DAUGHTER",
+   "SON",
+   "TWINS",
+   "BABY",
+   "HUSBAND",
+   "WIFE",
+   "IN-LAWS"
+  ],
+  "grid": [
+   "FAESWDMOTELNSSN",
+   "GCROLIOEIOTDNNE",
+   "NPCITLFCSDEETNI",
+   "DDANNWNEALEPRVG",
+   "NHTROHRICOFBFJI",
+   "DLWEHPENNEYYHVN",
+   "EAIHCLUWJOBETAL",
+   "AZNTUOLNMALHQDA",
+   "ASSOCSUOBGACNAW",
+   "KJCMISBSERIAFUS",
+   "HSOKJHSAIAOIAGI",
+   "EJRFKADHNNUTTHS",
+   "ODHYILLODDENHTT",
+   "RCNDADPWHMUTEEE",
+   "MEEOMAPDNARGRRR"
+  ],
+  "placed": {
+   "DAUGHTER": [
+    7,
+    13,
+    "S"
+   ],
+   "BROTHER": [
+    8,
+    8,
+    "SE"
+   ],
+   "GRANDMA": [
+    8,
+    9,
+    "S"
+   ],
+   "GRANDPA": [
+    14,
+    11,
+    "W"
+   ],
+   "HUSBAND": [
+    6,
+    3,
+    "SE"
+   ],
+   "MOTHER": [
+    9,
+    3,
+    "N"
+   ],
+   "FATHER": [
+    9,
+    12,
+    "S"
+   ],
+   "SISTER": [
+    9,
+    14,
+    "S"
+   ],
+   "COUSIN": [
+    6,
+    4,
+    "SE"
+   ],
+   "NEPHEW": [
+    5,
+    7,
+    "W"
+   ],
+   "INLAWS": [
+    4,
+    14,
+    "S"
+   ],
+   "UNCLE": [
+    6,
+    6,
+    "NE"
+   ],
+   "NIECE": [
+    5,
+    7,
+    "N"
+   ],
+   "TWINS": [
+    4,
+    2,
+    "S"
+   ],
+   "AUNT": [
+    14,
+    9,
+    "NE"
+   ],
+   "BABY": [
+    8,
+    8,
+    "NE"
+   ],
+   "WIFE": [
+    0,
+    4,
+    "SE"
+   ],
+   "SON": [
+    9,
+    7,
+    "N"
+   ]
+  }
+ },
+ {
+  "n": 70,
+  "title": "How Do You Feel?",
+  "level": "Medium",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N"
+  ],
+  "words": [
+   "HAPPY",
+   "CHEERFUL",
+   "CALM",
+   "PROUD",
+   "HOPEFUL",
+   "GRATEFUL",
+   "EXCITED",
+   "CONTENT",
+   "RELAXED",
+   "CURIOUS",
+   "SURPRISED",
+   "NERVOUS",
+   "SLEEPY",
+   "CONFIDENT",
+   "JOYFUL",
+   "SERENE",
+   "AMUSED",
+   "DELIGHTED"
+  ],
+  "grid": [
+   "EFLDAVEDOYMSEAI",
+   "ETHCSKOMETTEOEM",
+   "QESUOVRENYHTSSA",
+   "RUORCONTENTAFAT",
+   "GNSIOAHPROUDPRJ",
+   "UNCONCAFEEOESPO",
+   "SNHUFJAHSSLEEPY",
+   "ODESIRPRUSUORUF",
+   "GOETDASHAAFIADU",
+   "TYRDETHGILEDTEL",
+   "NDFONSLUDETICXE",
+   "IJUHTDESUMAUNAE",
+   "NNLUFEPOHLRVTLD",
+   "GCSGIDDSUAGTIET",
+   "MARSNITSDCETRRT"
+  ],
+  "placed": {
+   "SURPRISED": [
+    7,
+    9,
+    "W"
+   ],
+   "CONFIDENT": [
+    3,
+    4,
+    "S"
+   ],
+   "DELIGHTED": [
+    9,
+    11,
+    "W"
+   ],
+   "CHEERFUL": [
+    5,
+    2,
+    "S"
+   ],
+   "GRATEFUL": [
+    13,
+    10,
+    "N"
+   ],
+   "HOPEFUL": [
+    12,
+    8,
+    "W"
+   ],
+   "EXCITED": [
+    10,
+    14,
+    "W"
+   ],
+   "CONTENT": [
+    3,
+    4,
+    "E"
+   ],
+   "RELAXED": [
+    14,
+    13,
+    "N"
+   ],
+   "CURIOUS": [
+    1,
+    3,
+    "S"
+   ],
+   "NERVOUS": [
+    2,
+    8,
+    "W"
+   ],
+   "SLEEPY": [
+    6,
+    9,
+    "E"
+   ],
+   "JOYFUL": [
+    4,
+    14,
+    "S"
+   ],
+   "SERENE": [
+    6,
+    8,
+    "N"
+   ],
+   "AMUSED": [
+    11,
+    10,
+    "W"
+   ],
+   "HAPPY": [
+    2,
+    10,
+    "SE"
+   ],
+   "PROUD": [
+    4,
+    7,
+    "E"
+   ],
+   "CALM": [
+    14,
+    9,
+    "N"
+   ]
+  }
+ },
+ {
+  "n": 71,
+  "title": "Kind Words",
+  "level": "Medium",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N"
+  ],
+  "words": [
+   "KINDNESS",
+   "PATIENCE",
+   "HONESTY",
+   "COURAGE",
+   "LOYALTY",
+   "GENEROUS",
+   "GENTLE",
+   "FRIENDLY",
+   "HELPFUL",
+   "CARING",
+   "LOVING",
+   "WISE",
+   "HUMBLE",
+   "THOUGHTFUL",
+   "POLITE",
+   "GRACIOUS",
+   "WARMTH",
+   "TRUST"
+  ],
+  "grid": [
+   "HGHSETEWMLYSGOO",
+   "FANTYTLAYOLHTOC",
+   "CTFIXHAPAHDUSGY",
+   "SPOLITEHACNMSSS",
+   "RXRTSMHJSTEBETU",
+   "TMDUCRTORSILNEO",
+   "SRRTAAOKUSREDTR",
+   "ITETCWUOQGFONCE",
+   "UALEESIWQNHYICN",
+   "XOTPUCISHIPTKVE",
+   "TRNCAVHYGRHSFLG",
+   "ECERNCOURAGEWUH",
+   "IDGTODOISCWNFBL",
+   "LOICJCOJNQIOHHF",
+   "GNIVOLUFPLEHEUT"
+  ],
+  "placed": {
+   "THOUGHTFUL": [
+    3,
+    5,
+    "SE"
+   ],
+   "KINDNESS": [
+    9,
+    12,
+    "N"
+   ],
+   "PATIENCE": [
+    2,
+    7,
+    "SE"
+   ],
+   "GENEROUS": [
+    10,
+    14,
+    "N"
+   ],
+   "FRIENDLY": [
+    7,
+    10,
+    "N"
+   ],
+   "GRACIOUS": [
+    12,
+    2,
+    "NE"
+   ],
+   "HONESTY": [
+    14,
+    11,
+    "N"
+   ],
+   "COURAGE": [
+    11,
+    5,
+    "E"
+   ],
+   "LOYALTY": [
+    1,
+    10,
+    "W"
+   ],
+   "HELPFUL": [
+    14,
+    11,
+    "W"
+   ],
+   "GENTLE": [
+    12,
+    2,
+    "N"
+   ],
+   "CARING": [
+    12,
+    9,
+    "N"
+   ],
+   "LOVING": [
+    14,
+    5,
+    "W"
+   ],
+   "HUMBLE": [
+    1,
+    11,
+    "S"
+   ],
+   "POLITE": [
+    3,
+    1,
+    "E"
+   ],
+   "WARMTH": [
+    7,
+    5,
+    "N"
+   ],
+   "TRUST": [
+    7,
+    1,
+    "NE"
+   ],
+   "WISE": [
+    8,
+    7,
+    "W"
+   ]
+  }
+ },
+ {
+  "n": 72,
+  "title": "The Human Body",
+  "level": "Medium",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N"
+  ],
+  "words": [
+   "HEAD",
+   "SHOULDERS",
+   "KNEES",
+   "TOES",
+   "ELBOW",
+   "WRIST",
+   "ANKLE",
+   "FINGER",
+   "THUMB",
+   "HEART",
+   "LUNGS",
+   "LIVER",
+   "KIDNEY",
+   "STOMACH",
+   "BRAIN",
+   "SKELETON",
+   "MUSCLE",
+   "SPINE"
+  ],
+  "grid": [
+   "STSLNTTELTRTCSH",
+   "BAAIWRISTMQDAHE",
+   "ICAVATELKNAOBDI",
+   "CROESWOBLEESIAI",
+   "BTHRHCNIHNLRRHN",
+   "EVMPEIOKIDNEYAS",
+   "GTTRGEAPTMGDTGI",
+   "HNTVRCSEVNRLNOH",
+   "GIEOINOHIBMUHTN",
+   "EELDEISFRGLOHMS",
+   "RDEISSTOMACHHRE",
+   "NSOCORLUTMUSCLE",
+   "STRLCAEREDDAEON",
+   "NHHTKCISTIEIZFK",
+   "ABDRINHEMIESDDB"
+  ],
+  "placed": {
+   "SHOULDERS": [
+    11,
+    11,
+    "N"
+   ],
+   "SKELETON": [
+    1,
+    7,
+    "SE"
+   ],
+   "STOMACH": [
+    10,
+    5,
+    "E"
+   ],
+   "FINGER": [
+    9,
+    7,
+    "NE"
+   ],
+   "KIDNEY": [
+    5,
+    7,
+    "E"
+   ],
+   "MUSCLE": [
+    11,
+    9,
+    "E"
+   ],
+   "KNEES": [
+    13,
+    14,
+    "N"
+   ],
+   "ELBOW": [
+    3,
+    9,
+    "W"
+   ],
+   "WRIST": [
+    1,
+    4,
+    "E"
+   ],
+   "ANKLE": [
+    2,
+    10,
+    "W"
+   ],
+   "THUMB": [
+    8,
+    13,
+    "W"
+   ],
+   "HEART": [
+    4,
+    2,
+    "NE"
+   ],
+   "LUNGS": [
+    9,
+    10,
+    "NE"
+   ],
+   "LIVER": [
+    0,
+    3,
+    "S"
+   ],
+   "BRAIN": [
+    4,
+    0,
+    "NE"
+   ],
+   "SPINE": [
+    7,
+    6,
+    "NE"
+   ],
+   "HEAD": [
+    4,
+    8,
+    "NE"
+   ],
+   "TOES": [
+    7,
+    2,
+    "SE"
+   ]
+  }
+ },
+ {
+  "n": 73,
+  "title": "Healthy Living",
+  "level": "Medium",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N"
+  ],
+  "words": [
+   "WATER",
+   "SLEEP",
+   "EXERCISE",
+   "VITAMINS",
+   "FRUIT",
+   "VEGETABLES",
+   "FRESH AIR",
+   "WALKING",
+   "STRETCHING",
+   "REST",
+   "FIBRE",
+   "PROTEIN",
+   "SUNLIGHT",
+   "LAUGHTER",
+   "FRIENDSHIP",
+   "HOBBIES",
+   "MEDITATION",
+   "BALANCE"
+  ],
+  "grid": [
+   "JUNMFRWKRFODRIO",
+   "NDORESTASREPNEQ",
+   "RUIUEEQSTIFRCTN",
+   "EPTBELRIUENOSDF",
+   "TEAVSBMNJNRTRMQ",
+   "HCTYIAFOODLENTC",
+   "GNIHCTERTSUINOH",
+   "UADAREASUHHNGHR",
+   "ALEHEGTMTIIETHY",
+   "LAMWXEDVIPTOLUT",
+   "DBPTEVHFGNIKLAW",
+   "NDERBIFFRESHAIR",
+   "SNETNDIBTINMXEQ",
+   "TRLEPWRRDEEGHED",
+   "MASEIBBOHKCIOPE"
+  ],
+  "placed": {
+   "VEGETABLES": [
+    10,
+    5,
+    "N"
+   ],
+   "STRETCHING": [
+    6,
+    9,
+    "W"
+   ],
+   "FRIENDSHIP": [
+    0,
+    9,
+    "S"
+   ],
+   "MEDITATION": [
+    9,
+    2,
+    "N"
+   ],
+   "EXERCISE": [
+    10,
+    4,
+    "N"
+   ],
+   "VITAMINS": [
+    4,
+    3,
+    "SE"
+   ],
+   "FRESHAIR": [
+    11,
+    7,
+    "E"
+   ],
+   "SUNLIGHT": [
+    2,
+    7,
+    "SE"
+   ],
+   "LAUGHTER": [
+    9,
+    0,
+    "N"
+   ],
+   "WALKING": [
+    10,
+    14,
+    "W"
+   ],
+   "PROTEIN": [
+    1,
+    11,
+    "S"
+   ],
+   "HOBBIES": [
+    14,
+    8,
+    "W"
+   ],
+   "BALANCE": [
+    10,
+    1,
+    "N"
+   ],
+   "WATER": [
+    0,
+    6,
+    "SE"
+   ],
+   "SLEEP": [
+    14,
+    2,
+    "N"
+   ],
+   "FRUIT": [
+    5,
+    6,
+    "SE"
+   ],
+   "FIBRE": [
+    11,
+    6,
+    "W"
+   ],
+   "REST": [
+    1,
+    3,
+    "E"
+   ]
+  }
+ },
+ {
+  "n": 74,
+  "title": "Pizza Night",
+  "level": "Medium",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N"
+  ],
+  "words": [
+   "DOUGH",
+   "CHEESE",
+   "TOMATO",
+   "MOZZARELLA",
+   "PEPPERONI",
+   "HAM",
+   "MUSHROOMS",
+   "OLIVES",
+   "ONIONS",
+   "PEPPERS",
+   "PINEAPPLE",
+   "ANCHOVIES",
+   "BASIL",
+   "OREGANO",
+   "SALAMI",
+   "SPINACH",
+   "ROCKET",
+   "OVEN"
+  ],
+  "grid": [
+   "TLECHNWAEPEYBOP",
+   "AEANGITHRLYSANM",
+   "LEEFUGCOLIVESTC",
+   "ANCHOVIESEYLUHI",
+   "LMBQDXTHDOIPRIL",
+   "LIUESNOINOEPOSE",
+   "EZOSCRMSPINACHM",
+   "RSEAHAAPAXREKGA",
+   "AOBLERTOEHANETW",
+   "ZEDAEEOARPSITNU",
+   "ZRNMSINOREPPEPP",
+   "OTOIEIEVMLGEMLA",
+   "MOKTHHLETSOARUH",
+   "NQBFOOQNSSHONSE",
+   "NDDRRHNMGENCEOP"
+  ],
+  "placed": {
+   "MOZZARELLA": [
+    12,
+    0,
+    "N"
+   ],
+   "PEPPERONI": [
+    10,
+    13,
+    "W"
+   ],
+   "MUSHROOMS": [
+    4,
+    1,
+    "SE"
+   ],
+   "PINEAPPLE": [
+    10,
+    11,
+    "N"
+   ],
+   "ANCHOVIES": [
+    3,
+    0,
+    "E"
+   ],
+   "PEPPERS": [
+    7,
+    7,
+    "SE"
+   ],
+   "OREGANO": [
+    8,
+    7,
+    "SE"
+   ],
+   "SPINACH": [
+    6,
+    7,
+    "E"
+   ],
+   "CHEESE": [
+    6,
+    4,
+    "S"
+   ],
+   "TOMATO": [
+    4,
+    6,
+    "S"
+   ],
+   "OLIVES": [
+    2,
+    7,
+    "E"
+   ],
+   "ONIONS": [
+    5,
+    9,
+    "W"
+   ],
+   "SALAMI": [
+    6,
+    3,
+    "S"
+   ],
+   "ROCKET": [
+    4,
+    12,
+    "S"
+   ],
+   "DOUGH": [
+    4,
+    4,
+    "N"
+   ],
+   "BASIL": [
+    8,
+    2,
+    "SE"
+   ],
+   "OVEN": [
+    10,
+    7,
+    "S"
+   ],
+   "HAM": [
+    13,
+    10,
+    "NE"
+   ]
+  }
+ },
+ {
+  "n": 75,
+  "title": "Sweet Treats",
+  "level": "Medium",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N"
+  ],
+  "words": [
+   "CHOCOLATE",
+   "FUDGE",
+   "TOFFEE",
+   "TRIFLE",
+   "PUDDING",
+   "CUSTARD",
+   "MERINGUE",
+   "PAVLOVA",
+   "SUNDAE",
+   "SORBET",
+   "CHEESECAKE",
+   "BROWNIE",
+   "DOUGHNUT",
+   "ECLAIR",
+   "TART",
+   "CRUMBLE",
+   "JELLY",
+   "MOUSSE"
+  ],
+  "grid": [
+   "TDLTIIEOTAHWINA",
+   "LNSNEAECSTMVHDE",
+   "NAICRTEFRGAUARJ",
+   "OELFIRTBNUESEIT",
+   "MKCEUGNIREMANAS",
+   "HANENPDSTOVBJLU",
+   "RCDELDOAUHWULCN",
+   "OETRUHLVNJENAED",
+   "JSSPTOUOHHITIEA",
+   "MEWUCOOLGTOFFEE",
+   "TELOSRAVUETIRGS",
+   "LHHLMPSAOBRWHDR",
+   "HCIEYAPPDRATSUC",
+   "HRNTAOCTOOTAEFR",
+   "IEDTGTMOUSSEEET"
+  ],
+  "placed": {
+   "CHEESECAKE": [
+    12,
+    1,
+    "N"
+   ],
+   "CHOCOLATE": [
+    12,
+    1,
+    "NE"
+   ],
+   "MERINGUE": [
+    4,
+    10,
+    "W"
+   ],
+   "DOUGHNUT": [
+    12,
+    8,
+    "N"
+   ],
+   "PUDDING": [
+    8,
+    3,
+    "NE"
+   ],
+   "CUSTARD": [
+    12,
+    14,
+    "W"
+   ],
+   "PAVLOVA": [
+    12,
+    7,
+    "N"
+   ],
+   "BROWNIE": [
+    3,
+    7,
+    "SE"
+   ],
+   "CRUMBLE": [
+    1,
+    7,
+    "SE"
+   ],
+   "TOFFEE": [
+    9,
+    9,
+    "E"
+   ],
+   "TRIFLE": [
+    3,
+    6,
+    "W"
+   ],
+   "SUNDAE": [
+    4,
+    14,
+    "S"
+   ],
+   "SORBET": [
+    14,
+    9,
+    "N"
+   ],
+   "ECLAIR": [
+    7,
+    13,
+    "N"
+   ],
+   "MOUSSE": [
+    14,
+    6,
+    "E"
+   ],
+   "FUDGE": [
+    13,
+    13,
+    "N"
+   ],
+   "JELLY": [
+    8,
+    0,
+    "SE"
+   ],
+   "TART": [
+    13,
+    10,
+    "N"
+   ]
+  }
+ },
+ {
+  "n": 76,
+  "title": "Something to Drink",
+  "level": "Medium",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N"
+  ],
+  "words": [
+   "CHAI",
+   "COFFEE",
+   "COCOA",
+   "TONIC",
+   "WATER",
+   "JUICE",
+   "LEMONADE",
+   "SMOOTHIE",
+   "MILKSHAKE",
+   "CIDER",
+   "SQUASH",
+   "CORDIAL",
+   "ESPRESSO",
+   "LATTE",
+   "CAPPUCCINO",
+   "HERBAL TEA",
+   "SODA",
+   "PUNCH"
+  ],
+  "grid": [
+   "TODLLCSTJAMUEOE",
+   "IAOABWHHUETEARE",
+   "RIIIQLAZINVTFON",
+   "RCLDCOATCENEEEN",
+   "NHERBALTEATKDXI",
+   "AASOATPFTRRARAN",
+   "NIPCNAFPIENHHTN",
+   "RERDDOEOUOHSOEM",
+   "MUEOCCGHMCAKMIN",
+   "XOSRIATERUCLLHH",
+   "GKSNHOLTQSIISTT",
+   "EAOCOCOSHEDMNOL",
+   "ETNATFWALGEELOA",
+   "AUPCCOLSSNRUEME",
+   "PARSTHNENEOITSO"
+  ],
+  "placed": {
+   "CAPPUCCINO": [
+    3,
+    4,
+    "SE"
+   ],
+   "MILKSHAKE": [
+    11,
+    11,
+    "N"
+   ],
+   "HERBALTEA": [
+    4,
+    1,
+    "E"
+   ],
+   "LEMONADE": [
+    10,
+    6,
+    "NE"
+   ],
+   "SMOOTHIE": [
+    14,
+    13,
+    "N"
+   ],
+   "ESPRESSO": [
+    4,
+    2,
+    "S"
+   ],
+   "CORDIAL": [
+    6,
+    3,
+    "N"
+   ],
+   "COFFEE": [
+    8,
+    4,
+    "NE"
+   ],
+   "SQUASH": [
+    11,
+    7,
+    "NE"
+   ],
+   "COCOA": [
+    11,
+    5,
+    "W"
+   ],
+   "TONIC": [
+    12,
+    1,
+    "NE"
+   ],
+   "WATER": [
+    1,
+    5,
+    "SE"
+   ],
+   "JUICE": [
+    0,
+    8,
+    "S"
+   ],
+   "CIDER": [
+    9,
+    10,
+    "S"
+   ],
+   "LATTE": [
+    2,
+    5,
+    "SE"
+   ],
+   "PUNCH": [
+    14,
+    0,
+    "NE"
+   ],
+   "CHAI": [
+    3,
+    1,
+    "S"
+   ],
+   "SODA": [
+    9,
+    2,
+    "NE"
+   ]
+  }
+ },
+ {
+  "n": 77,
+  "title": "Cheese Board",
+  "level": "Medium",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N"
+  ],
+  "words": [
+   "CHEDDAR",
+   "BRIE",
+   "CAMEMBERT",
+   "GOUDA",
+   "EDAM",
+   "STILTON",
+   "FETA",
+   "PARMESAN",
+   "MOZZARELLA",
+   "RICOTTA",
+   "GRUYERE",
+   "EMMENTAL",
+   "HALLOUMI",
+   "MASCARPONE",
+   "ROQUEFORT",
+   "WENSLEYDALE",
+   "GORGONZOLA",
+   "PECORINO"
+  ],
+  "grid": [
+   "DATTOCIREOZSEEU",
+   "EESCLPGTANIARFE",
+   "DHTAEEEAYTDFOEH",
+   "MAIMBLECTUDINTN",
+   "ALLERAZZOMBESAM",
+   "DLTMIDAGORNISHF",
+   "EOOBEYLNEAIESHH",
+   "NUNEFEOAEPMNNTE",
+   "WMQRRLZOERUAOOR",
+   "EIETOSNLATNEMME",
+   "TTOEENOPRACSAMY",
+   "CHTEHEGDRLMAHMU",
+   "KLEWGWRADDEHCDR",
+   "ROQUEFORTBFTRLG",
+   "PCSHYDGSRAAOECA"
+  ],
+  "placed": {
+   "WENSLEYDALE": [
+    12,
+    5,
+    "N"
+   ],
+   "MOZZARELLA": [
+    4,
+    9,
+    "W"
+   ],
+   "MASCARPONE": [
+    10,
+    13,
+    "W"
+   ],
+   "GORGONZOLA": [
+    14,
+    6,
+    "N"
+   ],
+   "CAMEMBERT": [
+    1,
+    3,
+    "S"
+   ],
+   "ROQUEFORT": [
+    13,
+    0,
+    "E"
+   ],
+   "PARMESAN": [
+    10,
+    7,
+    "NE"
+   ],
+   "EMMENTAL": [
+    9,
+    14,
+    "W"
+   ],
+   "HALLOUMI": [
+    2,
+    1,
+    "S"
+   ],
+   "PECORINO": [
+    1,
+    5,
+    "SE"
+   ],
+   "CHEDDAR": [
+    12,
+    12,
+    "W"
+   ],
+   "STILTON": [
+    1,
+    2,
+    "S"
+   ],
+   "RICOTTA": [
+    0,
+    7,
+    "W"
+   ],
+   "GRUYERE": [
+    13,
+    14,
+    "N"
+   ],
+   "GOUDA": [
+    5,
+    7,
+    "NE"
+   ],
+   "BRIE": [
+    3,
+    4,
+    "S"
+   ],
+   "EDAM": [
+    6,
+    0,
+    "N"
+   ],
+   "FETA": [
+    1,
+    13,
+    "S"
+   ]
+  }
+ },
+ {
+  "n": 78,
+  "title": "Comfort Food",
+  "level": "Medium",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N"
+  ],
+  "words": [
+   "STEW",
+   "SOUP",
+   "CASSEROLE",
+   "PIE",
+   "ROAST",
+   "MASHED POTATO",
+   "GRAVY",
+   "DUMPLINGS",
+   "PORRIDGE",
+   "LASAGNE",
+   "CURRY",
+   "RISOTTO",
+   "MEATBALLS",
+   "TOAST",
+   "CRUMPETS",
+   "HOTPOT",
+   "CHOWDER",
+   "NOODLES"
+  ],
+  "grid": [
+   "GMWLPEAHNIYEYDP",
+   "AREDWOHCIVRWMYL",
+   "NITALACEAIRSSOC",
+   "TYSQTNARDWUOSWD",
+   "SREOYBGDURCYIAO",
+   "GENGASALMMFOYEA",
+   "TULETETLPEPIUST",
+   "SDLPNOODLESECXL",
+   "AALUOOIOISAETST",
+   "OTTOSIRSNNTENSO",
+   "RPSSWEREGDIRROP",
+   "SMRESISTSAOTOHT",
+   "XOFSVPETEAEAOLO",
+   "HMASHEDPOTATOAH",
+   "ACTEDIDQINSAETT"
+  ],
+  "placed": {
+   "MASHEDPOTATO": [
+    13,
+    1,
+    "E"
+   ],
+   "CASSEROLE": [
+    14,
+    1,
+    "NE"
+   ],
+   "DUMPLINGS": [
+    3,
+    8,
+    "S"
+   ],
+   "MEATBALLS": [
+    0,
+    1,
+    "SE"
+   ],
+   "PORRIDGE": [
+    10,
+    14,
+    "W"
+   ],
+   "CRUMPETS": [
+    2,
+    6,
+    "SE"
+   ],
+   "LASAGNE": [
+    5,
+    7,
+    "W"
+   ],
+   "RISOTTO": [
+    9,
+    6,
+    "W"
+   ],
+   "CHOWDER": [
+    1,
+    7,
+    "W"
+   ],
+   "NOODLES": [
+    7,
+    4,
+    "E"
+   ],
+   "HOTPOT": [
+    13,
+    14,
+    "N"
+   ],
+   "ROAST": [
+    10,
+    0,
+    "N"
+   ],
+   "GRAVY": [
+    4,
+    6,
+    "NE"
+   ],
+   "CURRY": [
+    4,
+    10,
+    "N"
+   ],
+   "TOAST": [
+    11,
+    11,
+    "W"
+   ],
+   "STEW": [
+    3,
+    2,
+    "N"
+   ],
+   "SOUP": [
+    10,
+    3,
+    "N"
+   ],
+   "PIE": [
+    12,
+    5,
+    "N"
+   ]
+  }
+ },
+ {
+  "n": 79,
+  "title": "Italian Kitchen",
+  "level": "Medium",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N"
+  ],
+  "words": [
+   "PASTA",
+   "SPAGHETTI",
+   "RAVIOLI",
+   "LASAGNE",
+   "RISOTTO",
+   "PESTO",
+   "GNOCCHI",
+   "TIRAMISU",
+   "GELATO",
+   "PIZZA",
+   "FOCACCIA",
+   "OLIVE OIL",
+   "PARMESAN",
+   "PROSCIUTTO",
+   "CIABATTA",
+   "MINESTRONE",
+   "BRUSCHETTA",
+   "POLENTA"
+  ],
+  "grid": [
+   "IOMPLPWCIBDOTME",
+   "LIAOICRRLRENIRE",
+   "OODLIAMOMUAWMCC",
+   "ITTEHGAPSSIVIIG",
+   "VAINFOCACCIANAU",
+   "ALNTCTHXNHIAEBN",
+   "RENARTTDPEOUSAR",
+   "EGTIQOSIATGPTTL",
+   "IOTJASRTRTNSRTI",
+   "EPMZSIENMAAQOAO",
+   "PTZECRNEEPMTNME",
+   "TIHCCONGSYEIEEV",
+   "PUTGTEOYAZHSSAI",
+   "LNHLASAGNEFETUL",
+   "ANRVMMTCSSNATOO"
+  ],
+  "placed": {
+   "PROSCIUTTO": [
+    0,
+    5,
+    "SE"
+   ],
+   "MINESTRONE": [
+    2,
+    12,
+    "S"
+   ],
+   "BRUSCHETTA": [
+    0,
+    9,
+    "S"
+   ],
+   "SPAGHETTI": [
+    3,
+    8,
+    "W"
+   ],
+   "TIRAMISU": [
+    6,
+    6,
+    "SE"
+   ],
+   "FOCACCIA": [
+    4,
+    4,
+    "E"
+   ],
+   "OLIVEOIL": [
+    14,
+    14,
+    "N"
+   ],
+   "PARMESAN": [
+    6,
+    8,
+    "S"
+   ],
+   "CIABATTA": [
+    2,
+    13,
+    "S"
+   ],
+   "RAVIOLI": [
+    6,
+    0,
+    "N"
+   ],
+   "LASAGNE": [
+    13,
+    3,
+    "E"
+   ],
+   "RISOTTO": [
+    10,
+    5,
+    "N"
+   ],
+   "GNOCCHI": [
+    11,
+    7,
+    "W"
+   ],
+   "POLENTA": [
+    0,
+    3,
+    "S"
+   ],
+   "GELATO": [
+    7,
+    1,
+    "N"
+   ],
+   "PASTA": [
+    10,
+    9,
+    "NE"
+   ],
+   "PESTO": [
+    10,
+    9,
+    "SE"
+   ],
+   "PIZZA": [
+    12,
+    0,
+    "NE"
+   ]
+  }
+ },
+ {
+  "n": 80,
+  "title": "World Kitchen",
+  "level": "Medium",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N"
+  ],
+  "words": [
+   "SUSHI",
+   "CURRY",
+   "TACOS",
+   "PAELLA",
+   "KEBAB",
+   "DUMPLINGS",
+   "BORSCHT",
+   "GOULASH",
+   "FALAFEL",
+   "HUMMUS",
+   "COUSCOUS",
+   "RAMEN",
+   "BIRYANI",
+   "SAMOSA",
+   "CROISSANT",
+   "PRETZEL",
+   "MOUSSAKA",
+   "NACHOS"
+  ],
+  "grid": [
+   "XINKEBABIWYASAR",
+   "SRLEZTERPIROECS",
+   "ETLSGNILPMUDIUU",
+   "LAWUPAKASSUOMRE",
+   "KCOOESTWAITMARE",
+   "NORCTSCQNHULAYA",
+   "YSUSHIJAWHEADKA",
+   "YEHUNOYTAFLCQEF",
+   "ERLOGRHSALUOGAH",
+   "BLCCICOLETNOFFE",
+   "CKRBSMAAFENTDXO",
+   "NCERAFPLMNNNEAU",
+   "SIOSOHCANAFGLAA",
+   "NBZUTVRWTTHHVMH",
+   "TUTEAITAXIOWNOC"
+  ],
+  "placed": {
+   "DUMPLINGS": [
+    2,
+    11,
+    "W"
+   ],
+   "CROISSANT": [
+    9,
+    5,
+    "N"
+   ],
+   "COUSCOUS": [
+    9,
+    3,
+    "N"
+   ],
+   "MOUSSAKA": [
+    3,
+    12,
+    "W"
+   ],
+   "BORSCHT": [
+    13,
+    1,
+    "NE"
+   ],
+   "GOULASH": [
+    8,
+    12,
+    "W"
+   ],
+   "FALAFEL": [
+    11,
+    5,
+    "NE"
+   ],
+   "BIRYANI": [
+    10,
+    3,
+    "NE"
+   ],
+   "PRETZEL": [
+    1,
+    8,
+    "W"
+   ],
+   "PAELLA": [
+    11,
+    6,
+    "NE"
+   ],
+   "HUMMUS": [
+    6,
+    9,
+    "NE"
+   ],
+   "SAMOSA": [
+    12,
+    3,
+    "NE"
+   ],
+   "NACHOS": [
+    12,
+    8,
+    "W"
+   ],
+   "SUSHI": [
+    6,
+    1,
+    "E"
+   ],
+   "CURRY": [
+    1,
+    13,
+    "S"
+   ],
+   "TACOS": [
+    2,
+    1,
+    "S"
+   ],
+   "KEBAB": [
+    0,
+    3,
+    "E"
+   ],
+   "RAMEN": [
+    13,
+    6,
+    "NE"
+   ]
+  }
+ },
+ {
+  "n": 81,
+  "title": "In the Pantry",
+  "level": "Hard",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N",
+   "NW",
+   "SW"
+  ],
+  "words": [
+   "RICE",
+   "PASTA",
+   "LENTILS",
+   "BEANS",
+   "OATS",
+   "FLOUR",
+   "SUGAR",
+   "SALT",
+   "PEPPER",
+   "VINEGAR",
+   "HONEY",
+   "JAM",
+   "PEANUT BUTTER",
+   "SPICES",
+   "TEA BAGS",
+   "COFFEE",
+   "CRACKERS",
+   "NOODLES",
+   "RAISINS",
+   "ALMONDS"
+  ],
+  "grid": [
+   "EKUYETTACOENRQV",
+   "STILPTLCFLOURTL",
+   "TERSETVITOTLSTI",
+   "TACENLIODDTPNEL",
+   "RBMISANLDEEYELV",
+   "ZATOPSELRPEERNO",
+   "EGGSUSGBPEEAICA",
+   "HSHUDCAEEFFOCEN",
+   "ALSWSNREVIHTROY",
+   "LITNRAOARTNTANA",
+   "DTPIRAHMCSRIIJL",
+   "INCUESEOLKATSAP",
+   "RETTUBTUNAEPIMI",
+   "CLDOUEDANESRNTE",
+   "EMPRXHNIOEYBSUN"
+  ],
+  "placed": {
+   "PEANUTBUTTER": [
+    12,
+    11,
+    "W"
+   ],
+   "CRACKERS": [
+    7,
+    5,
+    "SE"
+   ],
+   "LENTILS": [
+    13,
+    1,
+    "N"
+   ],
+   "VINEGAR": [
+    2,
+    6,
+    "S"
+   ],
+   "TEABAGS": [
+    1,
+    1,
+    "S"
+   ],
+   "NOODLES": [
+    0,
+    11,
+    "SW"
+   ],
+   "RAISINS": [
+    8,
+    12,
+    "S"
+   ],
+   "ALMONDS": [
+    12,
+    9,
+    "NW"
+   ],
+   "PEPPER": [
+    3,
+    11,
+    "SW"
+   ],
+   "SPICES": [
+    6,
+    5,
+    "NW"
+   ],
+   "COFFEE": [
+    7,
+    12,
+    "W"
+   ],
+   "PASTA": [
+    11,
+    14,
+    "W"
+   ],
+   "BEANS": [
+    6,
+    7,
+    "NW"
+   ],
+   "FLOUR": [
+    1,
+    8,
+    "E"
+   ],
+   "SUGAR": [
+    8,
+    4,
+    "NW"
+   ],
+   "HONEY": [
+    10,
+    6,
+    "SE"
+   ],
+   "RICE": [
+    9,
+    4,
+    "SW"
+   ],
+   "OATS": [
+    14,
+    8,
+    "NW"
+   ],
+   "SALT": [
+    5,
+    5,
+    "N"
+   ],
+   "JAM": [
+    10,
+    13,
+    "S"
+   ]
+  }
+ },
+ {
+  "n": 82,
+  "title": "Gone Fishing",
+  "level": "Hard",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N",
+   "NW",
+   "SW"
+  ],
+  "words": [
+   "ROD",
+   "REEL",
+   "LINE",
+   "HOOK",
+   "BAIT",
+   "FLOAT",
+   "NET",
+   "TACKLE",
+   "WADERS",
+   "JETTY",
+   "RIVERBANK",
+   "SALMON",
+   "TROUT",
+   "PIKE",
+   "PERCH",
+   "CARP",
+   "BREAM",
+   "CATCH",
+   "LURE",
+   "BOAT"
+  ],
+  "grid": [
+   "HNLEXKOOHAHSIEN",
+   "EPIKENCEMELSCTG",
+   "HELKCATCHRTOLNI",
+   "TRRMEBASNTTRTHY",
+   "ICIUNRREATUORTC",
+   "IHMTLESEFLOATOL",
+   "NCQIDVNHOQMETTD",
+   "NARATIBOATJOERE",
+   "PDWBLRADHHDENAU",
+   "ETLEERNICTCJCII",
+   "NTCARPNITNRNDER",
+   "TJMAUAEOAREAOYT",
+   "EIELITGBINRIAHO",
+   "IHHAHREZJREEOLH",
+   "ESATKURQCEMITUT"
+  ],
+  "placed": {
+   "RIVERBANK": [
+    8,
+    5,
+    "N"
+   ],
+   "TACKLE": [
+    2,
+    6,
+    "W"
+   ],
+   "WADERS": [
+    8,
+    2,
+    "NE"
+   ],
+   "SALMON": [
+    3,
+    7,
+    "SE"
+   ],
+   "FLOAT": [
+    5,
+    8,
+    "E"
+   ],
+   "JETTY": [
+    7,
+    10,
+    "NE"
+   ],
+   "TROUT": [
+    4,
+    13,
+    "W"
+   ],
+   "PERCH": [
+    1,
+    1,
+    "S"
+   ],
+   "BREAM": [
+    7,
+    6,
+    "SW"
+   ],
+   "CATCH": [
+    2,
+    4,
+    "E"
+   ],
+   "REEL": [
+    9,
+    5,
+    "W"
+   ],
+   "LINE": [
+    8,
+    4,
+    "NE"
+   ],
+   "HOOK": [
+    0,
+    8,
+    "W"
+   ],
+   "BAIT": [
+    8,
+    3,
+    "N"
+   ],
+   "PIKE": [
+    1,
+    1,
+    "E"
+   ],
+   "CARP": [
+    10,
+    2,
+    "E"
+   ],
+   "LURE": [
+    5,
+    4,
+    "NW"
+   ],
+   "BOAT": [
+    7,
+    6,
+    "E"
+   ],
+   "ROD": [
+    4,
+    12,
+    "SE"
+   ],
+   "NET": [
+    8,
+    12,
+    "N"
+   ]
+  }
+ },
+ {
+  "n": 83,
+  "title": "By the Lake",
+  "level": "Hard",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N",
+   "NW",
+   "SW"
+  ],
+  "words": [
+   "SHORE",
+   "JETTY",
+   "ROWBOAT",
+   "REEDS",
+   "LILY PADS",
+   "HERON",
+   "SWAN",
+   "DUCKS",
+   "FROG",
+   "RIPPLE",
+   "CABIN",
+   "PADDLE",
+   "ISLAND",
+   "SUNSET",
+   "MOSQUITO",
+   "DRAGONFLY",
+   "SAUNA",
+   "SWIM",
+   "CALM",
+   "FISHING"
+  ],
+  "grid": [
+   "EIORSATERHSIDRN",
+   "LOAOWHAAHEENREE",
+   "TENMKNAHCSPDMOA",
+   "SARGLASSNAREEDS",
+   "AEHEAAKHWPIIPED",
+   "MTNIBACDAISTOCA",
+   "ANUASCUDSLMREEP",
+   "IEOEOCDRAGONFLY",
+   "ISSRXLENNWSREPL",
+   "RIEUEODIBYQRRPI",
+   "NSWANHHOTHUTEIL",
+   "NTSEMSATFEIEARR",
+   "TNHAITEWHRTMUHO",
+   "MEFFLJPTSHOREYN",
+   "OFSIETSAAEEGNLN"
+  ],
+  "placed": {
+   "DRAGONFLY": [
+    7,
+    6,
+    "E"
+   ],
+   "LILYPADS": [
+    10,
+    14,
+    "N"
+   ],
+   "MOSQUITO": [
+    6,
+    10,
+    "S"
+   ],
+   "ROWBOAT": [
+    6,
+    11,
+    "SW"
+   ],
+   "FISHING": [
+    13,
+    3,
+    "NE"
+   ],
+   "RIPPLE": [
+    11,
+    13,
+    "N"
+   ],
+   "PADDLE": [
+    4,
+    9,
+    "SW"
+   ],
+   "ISLAND": [
+    4,
+    11,
+    "SW"
+   ],
+   "SUNSET": [
+    8,
+    2,
+    "SE"
+   ],
+   "SHORE": [
+    13,
+    8,
+    "E"
+   ],
+   "JETTY": [
+    13,
+    5,
+    "NE"
+   ],
+   "REEDS": [
+    3,
+    10,
+    "E"
+   ],
+   "HERON": [
+    10,
+    5,
+    "NW"
+   ],
+   "DUCKS": [
+    7,
+    6,
+    "N"
+   ],
+   "CABIN": [
+    5,
+    6,
+    "W"
+   ],
+   "SAUNA": [
+    6,
+    4,
+    "W"
+   ],
+   "SWAN": [
+    10,
+    1,
+    "E"
+   ],
+   "FROG": [
+    11,
+    8,
+    "SE"
+   ],
+   "SWIM": [
+    3,
+    7,
+    "SE"
+   ],
+   "CALM": [
+    5,
+    6,
+    "NW"
+   ]
+  }
+ },
+ {
+  "n": 84,
+  "title": "Finland",
+  "level": "Hard",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N",
+   "NW",
+   "SW"
+  ],
+  "words": [
+   "HELSINKI",
+   "LAPLAND",
+   "SAUNA",
+   "SISU",
+   "LAKES",
+   "FORESTS",
+   "REINDEER",
+   "MOOMIN",
+   "ARCHIPELAGO",
+   "RYE BREAD",
+   "SALMIAKKI",
+   "MIDNIGHT SUN",
+   "TAMPERE",
+   "TURKU",
+   "OULU",
+   "ESPOO",
+   "BERRIES",
+   "BIRCH",
+   "SKIING",
+   "KALEVALA"
+  ],
+  "grid": [
+   "TTSISUKRUTHEAES",
+   "KNADTWEBNABHVTM",
+   "OACUORIEMMREIOO",
+   "PILWARCHIPELAGO",
+   "IUTECEHKDEISLLM",
+   "OAPHVYKYNRNINLI",
+   "DNALPALQIEDNAON",
+   "NUNNIHLSGSEKUOH",
+   "TALMHOOAHPEISPI",
+   "ASLHRQWATSRKEST",
+   "DAERBEYRSEIRREB",
+   "STSEROFPUIUEDAA",
+   "EUEIBIRRNGHOZES",
+   "EDIOKJTGENTJHOA",
+   "ONSUCTRNOENPENE"
+  ],
+  "placed": {
+   "ARCHIPELAGO": [
+    3,
+    4,
+    "E"
+   ],
+   "MIDNIGHTSUN": [
+    2,
+    8,
+    "S"
+   ],
+   "SALMIAKKI": [
+    11,
+    0,
+    "NE"
+   ],
+   "HELSINKI": [
+    1,
+    11,
+    "S"
+   ],
+   "REINDEER": [
+    2,
+    10,
+    "S"
+   ],
+   "RYEBREAD": [
+    10,
+    7,
+    "W"
+   ],
+   "KALEVALA": [
+    1,
+    0,
+    "SE"
+   ],
+   "LAPLAND": [
+    6,
+    6,
+    "W"
+   ],
+   "FORESTS": [
+    11,
+    6,
+    "W"
+   ],
+   "TAMPERE": [
+    0,
+    9,
+    "S"
+   ],
+   "BERRIES": [
+    10,
+    14,
+    "W"
+   ],
+   "MOOMIN": [
+    1,
+    14,
+    "S"
+   ],
+   "SKIING": [
+    8,
+    12,
+    "SW"
+   ],
+   "SAUNA": [
+    9,
+    1,
+    "N"
+   ],
+   "LAKES": [
+    5,
+    13,
+    "SW"
+   ],
+   "TURKU": [
+    0,
+    9,
+    "W"
+   ],
+   "ESPOO": [
+    10,
+    13,
+    "N"
+   ],
+   "BIRCH": [
+    1,
+    7,
+    "SW"
+   ],
+   "SISU": [
+    0,
+    2,
+    "E"
+   ],
+   "OULU": [
+    5,
+    0,
+    "NE"
+   ]
+  }
+ },
+ {
+  "n": 85,
+  "title": "Arctic Adventure",
+  "level": "Hard",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N",
+   "NW",
+   "SW"
+  ],
+  "words": [
+   "POLAR BEAR",
+   "WALRUS",
+   "NARWHAL",
+   "ARCTIC FOX",
+   "SNOWY OWL",
+   "ICEBERG",
+   "GLACIER",
+   "TUNDRA",
+   "HUSKY",
+   "SLED",
+   "IGLOO",
+   "AURORA",
+   "PERMAFROST",
+   "SEAL",
+   "CARIBOU",
+   "PUFFIN",
+   "SNOWSHOE",
+   "FROZEN",
+   "PARKA",
+   "EXPEDITION"
+  ],
+  "grid": [
+   "HFTDYNNNETHNEYO",
+   "ESRKEIFKESTROSN",
+   "OVSYEFRDQUEAHAN",
+   "OUXOCFOIGRRESPO",
+   "HWZLZUZRELLBWHI",
+   "OOLGIPERMAFROST",
+   "FIMLABNUSWTANNI",
+   "IKTAENARWHALSOD",
+   "UHACWILAESTOIWE",
+   "OGIIAPUYLTSPZYP",
+   "DEEEERARCTICFOX",
+   "EDCRORIRHHSEAWE",
+   "NEORWIEBKLADELS",
+   "OYATEEATOAHKLTY",
+   "TRMEYARDNUTALHR"
+  ],
+  "placed": {
+   "PERMAFROST": [
+    5,
+    5,
+    "E"
+   ],
+   "EXPEDITION": [
+    11,
+    14,
+    "N"
+   ],
+   "POLARBEAR": [
+    9,
+    11,
+    "N"
+   ],
+   "ARCTICFOX": [
+    10,
+    6,
+    "E"
+   ],
+   "SNOWYOWL": [
+    5,
+    13,
+    "S"
+   ],
+   "SNOWSHOE": [
+    7,
+    12,
+    "N"
+   ],
+   "NARWHAL": [
+    7,
+    5,
+    "E"
+   ],
+   "ICEBERG": [
+    9,
+    2,
+    "NE"
+   ],
+   "GLACIER": [
+    5,
+    3,
+    "S"
+   ],
+   "CARIBOU": [
+    8,
+    3,
+    "SE"
+   ],
+   "WALRUS": [
+    6,
+    9,
+    "N"
+   ],
+   "TUNDRA": [
+    14,
+    10,
+    "W"
+   ],
+   "AURORA": [
+    8,
+    7,
+    "SW"
+   ],
+   "PUFFIN": [
+    5,
+    5,
+    "N"
+   ],
+   "FROZEN": [
+    1,
+    6,
+    "S"
+   ],
+   "HUSKY": [
+    4,
+    0,
+    "NE"
+   ],
+   "IGLOO": [
+    5,
+    4,
+    "W"
+   ],
+   "PARKA": [
+    9,
+    5,
+    "SE"
+   ],
+   "SLED": [
+    12,
+    14,
+    "W"
+   ],
+   "SEAL": [
+    8,
+    9,
+    "W"
+   ]
+  }
+ },
+ {
+  "n": 86,
+  "title": "Nordic Nature",
+  "level": "Hard",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N",
+   "NW",
+   "SW"
+  ],
+  "words": [
+   "FJORD",
+   "LAKE",
+   "BOG",
+   "MOSS",
+   "LICHEN",
+   "BLUEBERRY",
+   "LINGONBERRY",
+   "CLOUDBERRY",
+   "BIRCH",
+   "SPRUCE",
+   "PINE",
+   "ELK",
+   "LYNX",
+   "HARE",
+   "GROUSE",
+   "CRANE",
+   "BEAR",
+   "RAPIDS",
+   "GRANITE",
+   "WILDERNESS"
+  ],
+  "grid": [
+   "NRYFIKNHSADJHRT",
+   "NPEYDLHUGAEDTES",
+   "UWYRREBNOGNILLF",
+   "TAORTRCIBZSIUIT",
+   "AJWILDERNESSNIL",
+   "FHTYRREBEULBHAH",
+   "SCYLETSNDEDOKRC",
+   "HRAPIDSPRUCEMOA",
+   "NIWNZCNASAOEICN",
+   "CBAMEKHBLPCLQTS",
+   "ERGROUSEYZAECEE",
+   "GHAADSUANNHSEAZ",
+   "RTGNNCSRXJUAEGO",
+   "GPINEORTFIAADLE",
+   "IUAITLHHITTOSAV"
+  ],
+  "placed": {
+   "LINGONBERRY": [
+    2,
+    12,
+    "W"
+   ],
+   "CLOUDBERRY": [
+    10,
+    12,
+    "NW"
+   ],
+   "WILDERNESS": [
+    4,
+    2,
+    "E"
+   ],
+   "BLUEBERRY": [
+    5,
+    11,
+    "W"
+   ],
+   "GRANITE": [
+    11,
+    0,
+    "NE"
+   ],
+   "LICHEN": [
+    6,
+    3,
+    "SE"
+   ],
+   "SPRUCE": [
+    7,
+    6,
+    "E"
+   ],
+   "GROUSE": [
+    10,
+    2,
+    "E"
+   ],
+   "RAPIDS": [
+    7,
+    1,
+    "E"
+   ],
+   "FJORD": [
+    5,
+    0,
+    "NE"
+   ],
+   "BIRCH": [
+    9,
+    1,
+    "N"
+   ],
+   "CRANE": [
+    9,
+    0,
+    "SE"
+   ],
+   "LAKE": [
+    4,
+    14,
+    "SW"
+   ],
+   "MOSS": [
+    9,
+    3,
+    "SE"
+   ],
+   "PINE": [
+    13,
+    1,
+    "E"
+   ],
+   "LYNX": [
+    9,
+    8,
+    "S"
+   ],
+   "HARE": [
+    9,
+    6,
+    "NE"
+   ],
+   "BEAR": [
+    9,
+    7,
+    "S"
+   ],
+   "BOG": [
+    3,
+    8,
+    "N"
+   ],
+   "ELK": [
+    2,
+    5,
+    "N"
+   ]
+  }
+ },
+ {
+  "n": 87,
+  "title": "Fairy Tales",
+  "level": "Hard",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N",
+   "NW",
+   "SW"
+  ],
+  "words": [
+   "PRINCESS",
+   "QUEEN",
+   "CASTLE",
+   "DRAGON",
+   "WITCH",
+   "WIZARD",
+   "GIANT",
+   "DWARF",
+   "ELF",
+   "FAIRY GODMOTHER",
+   "GLASS SLIPPER",
+   "BEANSTALK",
+   "GINGERBREAD",
+   "MAGIC WAND",
+   "POTION",
+   "SPELL",
+   "TOWER",
+   "HAPPY EVER AFTER",
+   "TROLL",
+   "KINGDOM"
+  ],
+  "grid": [
+   "RANPIPSETOWERBU",
+   "KHEHOFEPRINCESS",
+   "ILPRTTAIIASATOQ",
+   "DRAZIWITGIRTFEU",
+   "REHTOMDOGYRIAFE",
+   "UECVSJISNAMARRE",
+   "WIOGWNNSOCOHEAN",
+   "MAGICWANDADSVWO",
+   "PHTNAIGEISGREDG",
+   "SCEWRLAHBTNYYEA",
+   "HWEGLASSSLIPPER",
+   "AOIOEAIPNEKRPRD",
+   "EARGINGERBREADR",
+   "OTNTHEELFTTLHHD",
+   "DSEWCMOLPARQTSM"
+  ],
+  "placed": {
+   "FAIRYGODMOTHER": [
+    4,
+    13,
+    "W"
+   ],
+   "HAPPYEVERAFTER": [
+    13,
+    12,
+    "N"
+   ],
+   "GLASSSLIPPER": [
+    10,
+    3,
+    "E"
+   ],
+   "GINGERBREAD": [
+    12,
+    3,
+    "E"
+   ],
+   "BEANSTALK": [
+    9,
+    8,
+    "NW"
+   ],
+   "MAGICWAND": [
+    7,
+    0,
+    "E"
+   ],
+   "PRINCESS": [
+    1,
+    7,
+    "E"
+   ],
+   "KINGDOM": [
+    11,
+    10,
+    "N"
+   ],
+   "CASTLE": [
+    6,
+    9,
+    "S"
+   ],
+   "DRAGON": [
+    11,
+    14,
+    "N"
+   ],
+   "WIZARD": [
+    3,
+    5,
+    "W"
+   ],
+   "POTION": [
+    0,
+    3,
+    "SE"
+   ],
+   "QUEEN": [
+    2,
+    14,
+    "S"
+   ],
+   "WITCH": [
+    6,
+    4,
+    "SW"
+   ],
+   "GIANT": [
+    8,
+    6,
+    "W"
+   ],
+   "DWARF": [
+    8,
+    13,
+    "N"
+   ],
+   "SPELL": [
+    10,
+    7,
+    "S"
+   ],
+   "TOWER": [
+    0,
+    8,
+    "E"
+   ],
+   "TROLL": [
+    13,
+    1,
+    "NE"
+   ],
+   "ELF": [
+    13,
+    6,
+    "E"
+   ]
+  }
+ },
+ {
+  "n": 88,
+  "title": "Mythical Creatures",
+  "level": "Hard",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N",
+   "NW",
+   "SW"
+  ],
+  "words": [
+   "UNICORN",
+   "DRAGON",
+   "PHOENIX",
+   "GRIFFIN",
+   "MERMAID",
+   "CENTAUR",
+   "PEGASUS",
+   "MINOTAUR",
+   "SPHINX",
+   "HYDRA",
+   "GOBLIN",
+   "OGRE",
+   "PIXIE",
+   "SPRITE",
+   "GNOME",
+   "KRAKEN",
+   "YETI",
+   "BANSHEE",
+   "BASILISK",
+   "SELKIE"
+  ],
+  "grid": [
+   "EAJTRFHHYDRAKDR",
+   "RIGTSTSERTIWIGE",
+   "GOKODITAROVAOEU",
+   "OJVLWIGWNHMBSVM",
+   "XOUEEOKECRLSIEI",
+   "SKBANSHEEIOTGIN",
+   "EPSOHMRMNSYCROO",
+   "YXHIEEHDTSOCILT",
+   "VSKILYEIARPKFNA",
+   "PHOENIXTUHIRFRU",
+   "INDAOXSHROIAIXR",
+   "XNERPEGASUSKNTS",
+   "IEETHGNABNLEYEE",
+   "EMONGCICAOENERS",
+   "IFHDRNLRLTADRTI"
+  ],
+  "placed": {
+   "MINOTAUR": [
+    3,
+    14,
+    "S"
+   ],
+   "BASILISK": [
+    12,
+    8,
+    "NW"
+   ],
+   "UNICORN": [
+    9,
+    14,
+    "NW"
+   ],
+   "PHOENIX": [
+    9,
+    0,
+    "E"
+   ],
+   "GRIFFIN": [
+    5,
+    12,
+    "S"
+   ],
+   "MERMAID": [
+    6,
+    7,
+    "NE"
+   ],
+   "CENTAUR": [
+    4,
+    8,
+    "S"
+   ],
+   "PEGASUS": [
+    11,
+    4,
+    "E"
+   ],
+   "BANSHEE": [
+    5,
+    2,
+    "E"
+   ],
+   "DRAGON": [
+    0,
+    9,
+    "SW"
+   ],
+   "SPHINX": [
+    5,
+    0,
+    "SE"
+   ],
+   "GOBLIN": [
+    1,
+    13,
+    "SW"
+   ],
+   "SPRITE": [
+    7,
+    9,
+    "SE"
+   ],
+   "KRAKEN": [
+    8,
+    11,
+    "S"
+   ],
+   "SELKIE": [
+    5,
+    5,
+    "NW"
+   ],
+   "HYDRA": [
+    0,
+    7,
+    "E"
+   ],
+   "PIXIE": [
+    9,
+    0,
+    "S"
+   ],
+   "GNOME": [
+    13,
+    4,
+    "W"
+   ],
+   "OGRE": [
+    3,
+    0,
+    "N"
+   ],
+   "YETI": [
+    0,
+    8,
+    "SW"
+   ]
+  }
+ },
+ {
+  "n": 89,
+  "title": "Knights and Castles",
+  "level": "Hard",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N",
+   "NW",
+   "SW"
+  ],
+  "words": [
+   "KNIGHT",
+   "CASTLE",
+   "MOAT",
+   "DRAWBRIDGE",
+   "TOWER",
+   "TURRET",
+   "DUNGEON",
+   "ARMOUR",
+   "SHIELD",
+   "SWORD",
+   "LANCE",
+   "HELMET",
+   "BANNER",
+   "JOUST",
+   "SQUIRE",
+   "KING",
+   "QUEEN",
+   "THRONE",
+   "FEAST",
+   "BATTLEMENTS"
+  ],
+  "grid": [
+   "UCORHBAAJMYOTST",
+   "USROAIEOOEFASTD",
+   "RTROCERAUSMHTUN",
+   "UDTESOTGSIINNIL",
+   "DHMCWOUWTEYGEAR",
+   "SMNNEOOALSEGMOT",
+   "LLSATRTDCODZEES",
+   "EANLDTIHNIATLLA",
+   "ECNARMOURCASTLE",
+   "RSRUTEABQORLTSF",
+   "HELMETWTASNHAIQ",
+   "THTRRAKOTNGEBUE",
+   "PAIHRNIIAINTEOA",
+   "KEBDUESDNEGEDOG",
+   "ALSVTLEKUGNORHL"
+  ],
+  "placed": {
+   "BATTLEMENTS": [
+    11,
+    12,
+    "N"
+   ],
+   "DRAWBRIDGE": [
+    13,
+    3,
+    "NE"
+   ],
+   "DUNGEON": [
+    1,
+    14,
+    "SW"
+   ],
+   "KNIGHT": [
+    14,
+    7,
+    "NE"
+   ],
+   "CASTLE": [
+    8,
+    9,
+    "E"
+   ],
+   "TURRET": [
+    14,
+    4,
+    "N"
+   ],
+   "ARMOUR": [
+    8,
+    3,
+    "E"
+   ],
+   "SHIELD": [
+    1,
+    12,
+    "SW"
+   ],
+   "HELMET": [
+    10,
+    0,
+    "E"
+   ],
+   "BANNER": [
+    9,
+    7,
+    "SE"
+   ],
+   "SQUIRE": [
+    10,
+    9,
+    "NW"
+   ],
+   "THRONE": [
+    6,
+    6,
+    "SE"
+   ],
+   "TOWER": [
+    6,
+    6,
+    "NW"
+   ],
+   "SWORD": [
+    3,
+    8,
+    "SW"
+   ],
+   "LANCE": [
+    7,
+    3,
+    "N"
+   ],
+   "JOUST": [
+    0,
+    8,
+    "S"
+   ],
+   "QUEEN": [
+    10,
+    14,
+    "SW"
+   ],
+   "FEAST": [
+    9,
+    14,
+    "N"
+   ],
+   "MOAT": [
+    0,
+    9,
+    "SW"
+   ],
+   "KING": [
+    11,
+    6,
+    "SE"
+   ]
+  }
+ },
+ {
+  "n": 90,
+  "title": "Pirate Treasure",
+  "level": "Hard",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N",
+   "NW",
+   "SW"
+  ],
+  "words": [
+   "PIRATE",
+   "PARROT",
+   "TREASURE CHEST",
+   "MAP",
+   "ISLAND",
+   "SHIP",
+   "CAPTAIN",
+   "CANNON",
+   "ANCHOR",
+   "COMPASS",
+   "GOLD COINS",
+   "JEWELS",
+   "PLANK",
+   "EYEPATCH",
+   "TELESCOPE",
+   "CROW'S",
+   "NEST",
+   "FLAG",
+   "CUTLASS",
+   "CREW"
+  ],
+  "grid": [
+   "ONNNNWISLEWEJCO",
+   "LIARUINHTAEPTAT",
+   "EHOSPNGOLDCOINS",
+   "MOFAAPREUATCDNE",
+   "EYSLIRMTPAWSOOH",
+   "NNHSAHNTIETEENC",
+   "IIEPPGAHRNOLINE",
+   "FGALLIHCTAPEYER",
+   "RPYANDOPIRATEAU",
+   "RITNYMAPNCDNNDS",
+   "UHAKPEOKLROHCNA",
+   "ISLANDVULOIVTRE",
+   "HOSLEJPENWAEENR",
+   "DSSALTUCESTROET",
+   "ILXMSDAHASPELWO"
+  ],
+  "placed": {
+   "TREASURECHEST": [
+    13,
+    14,
+    "N"
+   ],
+   "GOLDCOINS": [
+    2,
+    6,
+    "E"
+   ],
+   "TELESCOPE": [
+    8,
+    11,
+    "N"
+   ],
+   "EYEPATCH": [
+    7,
+    13,
+    "W"
+   ],
+   "CAPTAIN": [
+    2,
+    10,
+    "SW"
+   ],
+   "COMPASS": [
+    7,
+    7,
+    "SW"
+   ],
+   "CUTLASS": [
+    13,
+    7,
+    "W"
+   ],
+   "PIRATE": [
+    8,
+    7,
+    "E"
+   ],
+   "PARROT": [
+    6,
+    3,
+    "NE"
+   ],
+   "ISLAND": [
+    11,
+    0,
+    "E"
+   ],
+   "CANNON": [
+    0,
+    13,
+    "S"
+   ],
+   "ANCHOR": [
+    10,
+    14,
+    "W"
+   ],
+   "JEWELS": [
+    0,
+    12,
+    "W"
+   ],
+   "PLANK": [
+    6,
+    3,
+    "S"
+   ],
+   "CROWS": [
+    9,
+    9,
+    "S"
+   ],
+   "SHIP": [
+    11,
+    1,
+    "N"
+   ],
+   "NEST": [
+    6,
+    13,
+    "NW"
+   ],
+   "FLAG": [
+    3,
+    2,
+    "SE"
+   ],
+   "CREW": [
+    7,
+    7,
+    "NE"
+   ],
+   "MAP": [
+    9,
+    5,
+    "E"
+   ]
+  }
+ },
+ {
+  "n": 91,
+  "title": "The Wild West",
+  "level": "Hard",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N",
+   "NW",
+   "SW"
+  ],
+  "words": [
+   "COWBOY",
+   "SHERIFF",
+   "RANCH",
+   "SALOON",
+   "STAGECOACH",
+   "HORSESHOE",
+   "LASSO",
+   "CATTLE",
+   "PRAIRIE",
+   "CANYON",
+   "DESERT",
+   "CACTUS",
+   "WAGON",
+   "SADDLE",
+   "SPURS",
+   "FRONTIER",
+   "GOLD RUSH",
+   "CAMPFIRE",
+   "RODEO",
+   "BOOTS"
+  ],
+  "grid": [
+   "ISAXSTOOBUINOTO",
+   "YTHZSHKEWNEHANV",
+   "EORAINDODIARINU",
+   "FEIRIARPEOUAKSS",
+   "LRANCHDESERTITI",
+   "NIOONELDDASQGAT",
+   "MFNNVTYXDUTEOGO",
+   "EPWTTOTDCWSTLEE",
+   "EMAASITNYEHNDCR",
+   "IACSGDEOHSESROH",
+   "ECAATOBRANRRUAL",
+   "HLCGNWNLTEIUSCT",
+   "HUTEOYOOECFPHHS",
+   "ELUCAOOSMDFSSTU",
+   "VASRNERNASHAETE"
+  ],
+  "placed": {
+   "STAGECOACH": [
+    3,
+    13,
+    "S"
+   ],
+   "HORSESHOE": [
+    9,
+    14,
+    "W"
+   ],
+   "FRONTIER": [
+    3,
+    0,
+    "SE"
+   ],
+   "GOLDRUSH": [
+    5,
+    12,
+    "S"
+   ],
+   "CAMPFIRE": [
+    10,
+    1,
+    "N"
+   ],
+   "SHERIFF": [
+    7,
+    10,
+    "S"
+   ],
+   "PRAIRIE": [
+    3,
+    7,
+    "W"
+   ],
+   "COWBOY": [
+    13,
+    3,
+    "NE"
+   ],
+   "SALOON": [
+    9,
+    9,
+    "SW"
+   ],
+   "CATTLE": [
+    9,
+    2,
+    "NE"
+   ],
+   "CANYON": [
+    9,
+    2,
+    "SE"
+   ],
+   "DESERT": [
+    4,
+    6,
+    "E"
+   ],
+   "CACTUS": [
+    9,
+    2,
+    "S"
+   ],
+   "SADDLE": [
+    5,
+    10,
+    "W"
+   ],
+   "RANCH": [
+    4,
+    1,
+    "E"
+   ],
+   "LASSO": [
+    11,
+    1,
+    "NE"
+   ],
+   "WAGON": [
+    7,
+    2,
+    "SE"
+   ],
+   "SPURS": [
+    13,
+    11,
+    "N"
+   ],
+   "RODEO": [
+    4,
+    10,
+    "NW"
+   ],
+   "BOOTS": [
+    0,
+    8,
+    "W"
+   ]
+  }
+ },
+ {
+  "n": 92,
+  "title": "Great Inventions",
+  "level": "Hard",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N",
+   "NW",
+   "SW"
+  ],
+  "words": [
+   "WHEEL",
+   "PRINTING PRESS",
+   "TELEPHONE",
+   "TELEVISION",
+   "RADIO",
+   "CAMERA",
+   "COMPUTER",
+   "INTERNET",
+   "ELECTRICITY",
+   "LIGHT BULB",
+   "ENGINE",
+   "AEROPLANE",
+   "BICYCLE",
+   "COMPASS",
+   "CLOCK",
+   "MICROSCOPE",
+   "VACCINE",
+   "REFRIGERATOR",
+   "TYPEWRITER",
+   "STEAMSHIP"
+  ],
+  "grid": [
+   "YLTTZRONILPISHV",
+   "AGERETUPMOCRUAM",
+   "TRLEOIDARIOBCIR",
+   "EWETHTOUISLCHAH",
+   "LEPMEWANDUIYKES",
+   "EPHEANFRBNTYNPS",
+   "VOOTACRTEISINIE",
+   "ICNREHHECGGENHD",
+   "SSERPGNITNIRPSE",
+   "IOERIEROENIRTMY",
+   "ORELTTANHLIRFAT",
+   "NCADCTYPEWRITER",
+   "TIAEROPLANETRTR",
+   "DMLEKCOLCOMPASS",
+   "EELCYCIBDEHADIR"
+  ],
+  "placed": {
+   "PRINTINGPRESS": [
+    8,
+    12,
+    "W"
+   ],
+   "REFRIGERATOR": [
+    12,
+    14,
+    "NW"
+   ],
+   "ELECTRICITY": [
+    14,
+    1,
+    "NE"
+   ],
+   "TELEVISION": [
+    2,
+    0,
+    "S"
+   ],
+   "MICROSCOPE": [
+    13,
+    1,
+    "N"
+   ],
+   "TYPEWRITER": [
+    11,
+    5,
+    "E"
+   ],
+   "TELEPHONE": [
+    0,
+    2,
+    "S"
+   ],
+   "LIGHTBULB": [
+    10,
+    3,
+    "NE"
+   ],
+   "AEROPLANE": [
+    12,
+    2,
+    "E"
+   ],
+   "STEAMSHIP": [
+    13,
+    13,
+    "N"
+   ],
+   "COMPUTER": [
+    1,
+    10,
+    "W"
+   ],
+   "INTERNET": [
+    10,
+    10,
+    "NW"
+   ],
+   "BICYCLE": [
+    14,
+    7,
+    "W"
+   ],
+   "COMPASS": [
+    13,
+    8,
+    "E"
+   ],
+   "VACCINE": [
+    0,
+    14,
+    "SW"
+   ],
+   "CAMERA": [
+    6,
+    5,
+    "NW"
+   ],
+   "ENGINE": [
+    9,
+    8,
+    "NE"
+   ],
+   "WHEEL": [
+    4,
+    5,
+    "NW"
+   ],
+   "RADIO": [
+    2,
+    8,
+    "W"
+   ],
+   "CLOCK": [
+    13,
+    8,
+    "W"
+   ]
+  }
+ },
+ {
+  "n": 93,
+  "title": "Science Lab",
+  "level": "Hard",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N",
+   "NW",
+   "SW"
+  ],
+  "words": [
+   "MICROSCOPE",
+   "BEAKER",
+   "FLASK",
+   "TEST TUBE",
+   "BURNER",
+   "MAGNET",
+   "ATOM",
+   "MOLECULE",
+   "OXYGEN",
+   "CARBON",
+   "ENERGY",
+   "EXPERIMENT",
+   "THEORY",
+   "FORMULA",
+   "LABORATORY",
+   "GOGGLES",
+   "SPECIMEN",
+   "CRYSTAL",
+   "ELEMENT",
+   "PIPETTE"
+  ],
+  "grid": [
+   "RHAJDSOREONHHTN",
+   "MCRYSTALSMEUNEI",
+   "OEERTSDANINDGPX",
+   "MNKOETABLCFYDTT",
+   "HEAESSDOVRXGUTD",
+   "RREHTPPREOPOMWA",
+   "UGBTTERALSPGDII",
+   "EYTTUCETUCGGENR",
+   "SEYTBITOCOALHOR",
+   "NMTNEMIREPXEHBY",
+   "EACEAETYLERSQRE",
+   "AGAMWNEFORMULAA",
+   "SNRENRUBMEROCCS",
+   "HEFLASKEHNTGTNA",
+   "ETTEPIPRNOSSMAZ"
+  ],
+  "placed": {
+   "MICROSCOPE": [
+    1,
+    9,
+    "S"
+   ],
+   "EXPERIMENT": [
+    9,
+    11,
+    "W"
+   ],
+   "LABORATORY": [
+    1,
+    7,
+    "S"
+   ],
+   "TESTTUBE": [
+    2,
+    4,
+    "S"
+   ],
+   "MOLECULE": [
+    12,
+    8,
+    "N"
+   ],
+   "SPECIMEN": [
+    4,
+    5,
+    "S"
+   ],
+   "FORMULA": [
+    11,
+    7,
+    "E"
+   ],
+   "GOGGLES": [
+    4,
+    11,
+    "S"
+   ],
+   "CRYSTAL": [
+    1,
+    1,
+    "E"
+   ],
+   "ELEMENT": [
+    14,
+    3,
+    "N"
+   ],
+   "PIPETTE": [
+    14,
+    6,
+    "W"
+   ],
+   "BEAKER": [
+    6,
+    2,
+    "N"
+   ],
+   "BURNER": [
+    12,
+    7,
+    "W"
+   ],
+   "MAGNET": [
+    9,
+    1,
+    "S"
+   ],
+   "OXYGEN": [
+    5,
+    9,
+    "NE"
+   ],
+   "CARBON": [
+    12,
+    13,
+    "N"
+   ],
+   "ENERGY": [
+    2,
+    1,
+    "S"
+   ],
+   "THEORY": [
+    6,
+    3,
+    "N"
+   ],
+   "FLASK": [
+    13,
+    2,
+    "E"
+   ],
+   "ATOM": [
+    14,
+    13,
+    "NW"
+   ]
+  }
+ },
+ {
+  "n": 94,
+  "title": "Numbers and Maths",
+  "level": "Hard",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N",
+   "NW",
+   "SW"
+  ],
+  "words": [
+   "ADDITION",
+   "SUBTRACTION",
+   "MULTIPLY",
+   "DIVIDE",
+   "FRACTION",
+   "DECIMAL",
+   "PERCENT",
+   "EQUALS",
+   "TOTAL",
+   "SQUARE ROOT",
+   "ANGLE",
+   "DEGREE",
+   "RADIUS",
+   "DIAMETER",
+   "AVERAGE",
+   "ZERO",
+   "HUNDRED",
+   "THOUSAND",
+   "MILLION",
+   "DOZEN"
+  ],
+  "grid": [
+   "OKNDEGREEIALDEB",
+   "FTNECREPHNNASNP",
+   "WRRCHGATDEDTWDR",
+   "EFMILLIONDNODOE",
+   "NRRMDBAJCOOTZEU",
+   "HERADIUSIDIHAEY",
+   "OFMLCIVTMITOLCN",
+   "MDOUATIIAACUEOI",
+   "MEHQLDISDMASQEE",
+   "SRGTDTOORERAUQS",
+   "SDIAOZIRNTTNHUH",
+   "NNLTRRFPOEBDNAA",
+   "HUODEELILRUEDLN",
+   "NHEAZEVDSYSDASS",
+   "GKOLNYOANGLESRL"
+  ],
+  "placed": {
+   "SUBTRACTION": [
+    13,
+    10,
+    "N"
+   ],
+   "SQUAREROOT": [
+    9,
+    14,
+    "W"
+   ],
+   "ADDITION": [
+    10,
+    3,
+    "NE"
+   ],
+   "MULTIPLY": [
+    6,
+    2,
+    "SE"
+   ],
+   "FRACTION": [
+    3,
+    1,
+    "SE"
+   ],
+   "DIAMETER": [
+    5,
+    9,
+    "S"
+   ],
+   "THOUSAND": [
+    4,
+    11,
+    "S"
+   ],
+   "DECIMAL": [
+    0,
+    3,
+    "S"
+   ],
+   "PERCENT": [
+    1,
+    7,
+    "W"
+   ],
+   "AVERAGE": [
+    14,
+    7,
+    "NW"
+   ],
+   "HUNDRED": [
+    13,
+    1,
+    "N"
+   ],
+   "MILLION": [
+    3,
+    2,
+    "E"
+   ],
+   "DIVIDE": [
+    4,
+    4,
+    "SE"
+   ],
+   "EQUALS": [
+    8,
+    13,
+    "S"
+   ],
+   "DEGREE": [
+    0,
+    3,
+    "E"
+   ],
+   "RADIUS": [
+    5,
+    2,
+    "E"
+   ],
+   "TOTAL": [
+    4,
+    11,
+    "N"
+   ],
+   "ANGLE": [
+    14,
+    7,
+    "E"
+   ],
+   "DOZEN": [
+    2,
+    10,
+    "SE"
+   ],
+   "ZERO": [
+    13,
+    4,
+    "N"
+   ]
+  }
+ },
+ {
+  "n": 95,
+  "title": "Double Letters",
+  "level": "Hard",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N",
+   "NW",
+   "SW"
+  ],
+  "words": [
+   "BALLOON",
+   "COFFEE",
+   "BUTTER",
+   "KITTEN",
+   "MITTEN",
+   "PEPPER",
+   "APPLE",
+   "BOTTLE",
+   "PUDDLE",
+   "RIBBON",
+   "SUMMER",
+   "LADDER",
+   "HAPPY",
+   "BUBBLE",
+   "SWEET",
+   "SPOON",
+   "CHEESE",
+   "YELLOW",
+   "GOOSE",
+   "TOFFEE"
+  ],
+  "grid": [
+   "NTYZFJEHDWHIDSE",
+   "EEEOELIENNREQAG",
+   "LELBBUBSTECIORP",
+   "SSLMLDLAMOOLMSW",
+   "ROOTEQEMLFXISMT",
+   "XOWATPUDDLECING",
+   "SGEMKSBTTEOSTBF",
+   "ESWUNLUEAFNONOH",
+   "RETNGATBFEOHNTA",
+   "SAEOUDTEHFBOETE",
+   "OPSOYDEOMLBGTLI",
+   "LPEPPERTFMITTEN",
+   "ALESPRCGFFRHIOT",
+   "AEHAAUTOSNEGKFC",
+   "EECAHHIKCSWEETQ"
+  ],
+  "placed": {
+   "BALLOON": [
+    2,
+    6,
+    "SE"
+   ],
+   "COFFEE": [
+    5,
+    11,
+    "SW"
+   ],
+   "BUTTER": [
+    6,
+    6,
+    "S"
+   ],
+   "KITTEN": [
+    13,
+    12,
+    "N"
+   ],
+   "MITTEN": [
+    11,
+    9,
+    "E"
+   ],
+   "PEPPER": [
+    11,
+    1,
+    "E"
+   ],
+   "BOTTLE": [
+    6,
+    13,
+    "S"
+   ],
+   "PUDDLE": [
+    5,
+    5,
+    "E"
+   ],
+   "RIBBON": [
+    12,
+    10,
+    "N"
+   ],
+   "SUMMER": [
+    6,
+    5,
+    "NE"
+   ],
+   "LADDER": [
+    7,
+    5,
+    "S"
+   ],
+   "BUBBLE": [
+    2,
+    6,
+    "W"
+   ],
+   "CHEESE": [
+    14,
+    2,
+    "N"
+   ],
+   "YELLOW": [
+    0,
+    2,
+    "S"
+   ],
+   "TOFFEE": [
+    9,
+    6,
+    "SE"
+   ],
+   "APPLE": [
+    9,
+    1,
+    "S"
+   ],
+   "HAPPY": [
+    14,
+    4,
+    "N"
+   ],
+   "SWEET": [
+    14,
+    9,
+    "E"
+   ],
+   "SPOON": [
+    12,
+    3,
+    "N"
+   ],
+   "GOOSE": [
+    6,
+    1,
+    "N"
+   ]
+  }
+ },
+ {
+  "n": 96,
+  "title": "Everything Yellow",
+  "level": "Hard",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N",
+   "NW",
+   "SW"
+  ],
+  "words": [
+   "SAFFRON",
+   "BANANA",
+   "LEMON",
+   "DAFFODIL",
+   "BUTTERCUP",
+   "CANARY",
+   "OMELETTE",
+   "CUSTARD",
+   "SUNFLOWER",
+   "CORN",
+   "CHEESE",
+   "TAXI",
+   "DUCKLING",
+   "HONEY",
+   "MUSTARD",
+   "PRIMROSE",
+   "CHICK",
+   "POLLEN",
+   "YOLK",
+   "GOLD"
+  ],
+  "grid": [
+   "HCEITOARDQNONDH",
+   "OHHTTWXRAEEFSSA",
+   "CIMENEAMLTDAUII",
+   "ECXHETULYTANEAN",
+   "UKPASSONEEFAILO",
+   "ELSUTPESRLFNSTD",
+   "TOCACBODOEOAIUY",
+   "HYRSFRXWHMDBCHR",
+   "SDHEMFEWLOIKHQE",
+   "GYLIRRRTRTLYWSN",
+   "ECROSBTOTIOEFTS",
+   "TPPAGTASNUHNMSF",
+   "HCORNSIGQIBOSOO",
+   "TPHGSADXAESHMCN",
+   "NSDTODCDHEGOHEL"
+  ],
+  "placed": {
+   "BUTTERCUP": [
+    12,
+    10,
+    "NW"
+   ],
+   "SUNFLOWER": [
+    1,
+    13,
+    "SW"
+   ],
+   "DAFFODIL": [
+    2,
+    10,
+    "S"
+   ],
+   "OMELETTE": [
+    8,
+    9,
+    "N"
+   ],
+   "DUCKLING": [
+    5,
+    14,
+    "SW"
+   ],
+   "PRIMROSE": [
+    11,
+    1,
+    "NE"
+   ],
+   "SAFFRON": [
+    5,
+    2,
+    "SE"
+   ],
+   "CUSTARD": [
+    6,
+    2,
+    "NE"
+   ],
+   "MUSTARD": [
+    2,
+    7,
+    "SW"
+   ],
+   "BANANA": [
+    7,
+    11,
+    "N"
+   ],
+   "CANARY": [
+    14,
+    6,
+    "NW"
+   ],
+   "CHEESE": [
+    0,
+    1,
+    "SE"
+   ],
+   "POLLEN": [
+    5,
+    5,
+    "NE"
+   ],
+   "LEMON": [
+    9,
+    10,
+    "SE"
+   ],
+   "HONEY": [
+    13,
+    11,
+    "N"
+   ],
+   "CHICK": [
+    0,
+    1,
+    "S"
+   ],
+   "CORN": [
+    12,
+    1,
+    "E"
+   ],
+   "TAXI": [
+    5,
+    4,
+    "NW"
+   ],
+   "YOLK": [
+    7,
+    1,
+    "N"
+   ],
+   "GOLD": [
+    11,
+    4,
+    "NW"
+   ]
+  }
+ },
+ {
+  "n": 97,
+  "title": "Everything Red",
+  "level": "Hard",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N",
+   "NW",
+   "SW"
+  ],
+  "words": [
+   "ROSE",
+   "CHERRY",
+   "STRAWBERRY",
+   "TOMATO",
+   "RUBY",
+   "POPPY",
+   "LADYBIRD",
+   "ROBIN",
+   "FIRE ENGINE",
+   "POSTBOX",
+   "APPLE",
+   "RASPBERRY",
+   "CRANBERRY",
+   "CHILLI",
+   "RADISH",
+   "LOBSTER",
+   "LIPSTICK",
+   "HEART",
+   "BRICK",
+   "FLAME"
+  ],
+  "grid": [
+   "IIIDOBEEHNRAHAD",
+   "ASMENRTTSSLROHI",
+   "LIPSTICKIRHTINH",
+   "POSTBOXGDLRTEIG",
+   "ETYRREBNARCDLBI",
+   "PARASPBERRYPPOP",
+   "OMMWYTSNUNKEPRL",
+   "MOXBNJDSHAHEART",
+   "TTUENIGNEERIFSI",
+   "LRDRIBYDALOLTEI",
+   "ESORETSBOLFLAME",
+   "HTUYRREHCBRICKN",
+   "ECRHEORORAIHPAN",
+   "CGGEROSAEHGCTAU",
+   "AWOONLSATTALEUO"
+  ],
+  "placed": {
+   "STRAWBERRY": [
+    2,
+    3,
+    "S"
+   ],
+   "FIREENGINE": [
+    8,
+    12,
+    "W"
+   ],
+   "RASPBERRY": [
+    5,
+    2,
+    "E"
+   ],
+   "CRANBERRY": [
+    4,
+    10,
+    "W"
+   ],
+   "LADYBIRD": [
+    9,
+    9,
+    "W"
+   ],
+   "LIPSTICK": [
+    2,
+    0,
+    "E"
+   ],
+   "POSTBOX": [
+    3,
+    0,
+    "E"
+   ],
+   "LOBSTER": [
+    10,
+    9,
+    "W"
+   ],
+   "CHERRY": [
+    11,
+    8,
+    "W"
+   ],
+   "TOMATO": [
+    8,
+    1,
+    "N"
+   ],
+   "CHILLI": [
+    13,
+    11,
+    "N"
+   ],
+   "RADISH": [
+    5,
+    8,
+    "N"
+   ],
+   "POPPY": [
+    5,
+    14,
+    "W"
+   ],
+   "ROBIN": [
+    6,
+    13,
+    "N"
+   ],
+   "APPLE": [
+    7,
+    12,
+    "N"
+   ],
+   "HEART": [
+    7,
+    10,
+    "E"
+   ],
+   "BRICK": [
+    11,
+    9,
+    "E"
+   ],
+   "FLAME": [
+    10,
+    10,
+    "E"
+   ],
+   "ROSE": [
+    10,
+    3,
+    "W"
+   ],
+   "RUBY": [
+    9,
+    1,
+    "NE"
+   ]
+  }
+ },
+ {
+  "n": 98,
+  "title": "Everything Blue",
+  "level": "Hard",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N",
+   "NW",
+   "SW"
+  ],
+  "words": [
+   "SKY",
+   "OCEAN",
+   "SAPPHIRE",
+   "BLUEBERRY",
+   "BLUEBELL",
+   "FORGET-ME-NOT",
+   "DENIM",
+   "SEA",
+   "NAVY",
+   "KINGFISHER",
+   "PEACOCK",
+   "CORNFLOWER",
+   "JAY",
+   "TURQUOISE",
+   "ICEBERG",
+   "LAGOON",
+   "INDIGO",
+   "COBALT",
+   "AZURE",
+   "SWIMMING POOL"
+  ],
+  "grid": [
+   "LIOXFHERIHPPASF",
+   "IEESIOUQRUTENWK",
+   "OAHHYERUZAAEIIR",
+   "RDLFPROGIDNINMU",
+   "OHNTRERIEEAGAMI",
+   "IPJQTWYECTFRVIH",
+   "EAGHAOFIBIMEYND",
+   "APRASLESSELEOGA",
+   "RTERRFMHKFUONPE",
+   "UEBAONEYYSGLDOE",
+   "TOELCRTEYAJIBOT",
+   "KWCESOALLEBEULB",
+   "PIIEJCCOBALTSIH",
+   "EIAIAREKCOXEAAB",
+   "LHUMINEDLAOEUTE"
+  ],
+  "placed": {
+   "SWIMMINGPOOL": [
+    0,
+    13,
+    "S"
+   ],
+   "FORGETMENOT": [
+    0,
+    4,
+    "SE"
+   ],
+   "KINGFISHER": [
+    1,
+    14,
+    "SW"
+   ],
+   "CORNFLOWER": [
+    12,
+    5,
+    "N"
+   ],
+   "BLUEBERRY": [
+    10,
+    12,
+    "NW"
+   ],
+   "TURQUOISE": [
+    1,
+    10,
+    "W"
+   ],
+   "SAPPHIRE": [
+    0,
+    13,
+    "W"
+   ],
+   "BLUEBELL": [
+    11,
+    14,
+    "W"
+   ],
+   "PEACOCK": [
+    7,
+    1,
+    "SE"
+   ],
+   "ICEBERG": [
+    12,
+    2,
+    "N"
+   ],
+   "LAGOON": [
+    11,
+    8,
+    "NE"
+   ],
+   "INDIGO": [
+    3,
+    11,
+    "W"
+   ],
+   "COBALT": [
+    12,
+    6,
+    "E"
+   ],
+   "OCEAN": [
+    10,
+    1,
+    "SE"
+   ],
+   "DENIM": [
+    14,
+    7,
+    "W"
+   ],
+   "AZURE": [
+    2,
+    9,
+    "W"
+   ],
+   "NAVY": [
+    3,
+    12,
+    "S"
+   ],
+   "SKY": [
+    7,
+    8,
+    "S"
+   ],
+   "SEA": [
+    11,
+    4,
+    "SW"
+   ],
+   "JAY": [
+    10,
+    10,
+    "W"
+   ]
+  }
+ },
+ {
+  "n": 99,
+  "title": "In the Attic",
+  "level": "Hard",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N",
+   "NW",
+   "SW"
+  ],
+  "words": [
+   "TRUNK",
+   "SUITCASE",
+   "PHOTOS",
+   "LETTERS",
+   "DIARY",
+   "QUILT",
+   "LAMP",
+   "ROCKING CHAIR",
+   "MEDALS",
+   "TOYS",
+   "DOLLHOUSE",
+   "TRAIN SET",
+   "RECORDS",
+   "POSTCARDS",
+   "CANDLESTICK",
+   "HATBOX",
+   "CLOCK",
+   "MIRROR",
+   "SKYLIGHT",
+   "COBWEBS"
+  ],
+  "grid": [
+   "MOEELTHSNHTTLZO",
+   "PETTYSTNWXOSKAH",
+   "AJIPOSTCARDSYCR",
+   "EETTHESACTIUSOA",
+   "GXOBTAHNAONKEBT",
+   "SHSNSLADEMPEHWQ",
+   "PXTOGDOLLHOUSEU",
+   "BYEEISRETTELDBI",
+   "LRECORDSHAZHCSL",
+   "SKYLIGHTRAINSET",
+   "SKARORRIMKDTTGN",
+   "AMTRIAHCGNIKCOR",
+   "PANCLOCKPUALUTS",
+   "AOCGNWUILRRAQGS",
+   "DSEFCHSEOTYAEJP"
+  ],
+  "placed": {
+   "ROCKINGCHAIR": [
+    11,
+    14,
+    "W"
+   ],
+   "CANDLESTICK": [
+    2,
+    7,
+    "S"
+   ],
+   "DOLLHOUSE": [
+    6,
+    5,
+    "E"
+   ],
+   "POSTCARDS": [
+    2,
+    3,
+    "E"
+   ],
+   "SUITCASE": [
+    3,
+    12,
+    "W"
+   ],
+   "TRAINSET": [
+    9,
+    7,
+    "E"
+   ],
+   "SKYLIGHT": [
+    9,
+    0,
+    "E"
+   ],
+   "LETTERS": [
+    7,
+    11,
+    "W"
+   ],
+   "RECORDS": [
+    8,
+    1,
+    "E"
+   ],
+   "COBWEBS": [
+    2,
+    13,
+    "S"
+   ],
+   "PHOTOS": [
+    6,
+    0,
+    "NE"
+   ],
+   "MEDALS": [
+    5,
+    9,
+    "W"
+   ],
+   "HATBOX": [
+    4,
+    6,
+    "W"
+   ],
+   "MIRROR": [
+    10,
+    8,
+    "W"
+   ],
+   "TRUNK": [
+    14,
+    9,
+    "N"
+   ],
+   "DIARY": [
+    10,
+    10,
+    "S"
+   ],
+   "QUILT": [
+    5,
+    14,
+    "S"
+   ],
+   "CLOCK": [
+    12,
+    3,
+    "E"
+   ],
+   "LAMP": [
+    9,
+    3,
+    "SW"
+   ],
+   "TOYS": [
+    4,
+    14,
+    "NW"
+   ]
+  }
+ },
+ {
+  "n": 100,
+  "title": "Happy Thoughts",
+  "level": "Hard",
+  "dirs": [
+   "E",
+   "S",
+   "SE",
+   "NE",
+   "W",
+   "N",
+   "NW",
+   "SW"
+  ],
+  "words": [
+   "SUNSHINE",
+   "SMILE",
+   "LAUGHTER",
+   "FRIENDS",
+   "FAMILY",
+   "HUGS",
+   "PUPPIES",
+   "RAINBOW",
+   "MUSIC",
+   "GARDEN",
+   "TEA",
+   "HOLIDAY",
+   "BIRDSONG",
+   "BLOSSOM",
+   "COSY BLANKET",
+   "HOMEMADE SOUP",
+   "GOOD BOOK",
+   "STARLIGHT",
+   "SEASIDE",
+   "MEMORIES"
+  ],
+  "grid": [
+   "GNOSDRIBJQEDEWA",
+   "ETASOMEMORIESNE",
+   "SRBWGPLTMTBZDPI",
+   "GKLCJUMWHUOXLUH",
+   "HZOWOOHISGSEHPO",
+   "KESOSSORTEUIKPA",
+   "OBSBBEYRADNACIR",
+   "ETONADABRESNLEC",
+   "CSMIOAOSLEHIGSM",
+   "ELHALMROIAIHDGU",
+   "LERRUENSGDNNDYT",
+   "ENLFOMOTHOEKHHL",
+   "YADILOHETIXIEIS",
+   "ITSYMHGARDENATZ",
+   "CEEOESOFAMILYAU"
+  ],
+  "placed": {
+   "HOMEMADESOUP": [
+    13,
+    5,
+    "N"
+   ],
+   "COSYBLANKET": [
+    3,
+    3,
+    "SE"
+   ],
+   "STARLIGHT": [
+    4,
+    8,
+    "S"
+   ],
+   "SUNSHINE": [
+    4,
+    10,
+    "S"
+   ],
+   "LAUGHTER": [
+    7,
+    12,
+    "NW"
+   ],
+   "BIRDSONG": [
+    0,
+    7,
+    "W"
+   ],
+   "GOODBOOK": [
+    10,
+    8,
+    "NW"
+   ],
+   "MEMORIES": [
+    1,
+    5,
+    "E"
+   ],
+   "FRIENDS": [
+    14,
+    7,
+    "NE"
+   ],
+   "PUPPIES": [
+    2,
+    13,
+    "S"
+   ],
+   "RAINBOW": [
+    10,
+    3,
+    "N"
+   ],
+   "HOLIDAY": [
+    12,
+    6,
+    "W"
+   ],
+   "BLOSSOM": [
+    2,
+    2,
+    "S"
+   ],
+   "SEASIDE": [
+    5,
+    4,
+    "SE"
+   ],
+   "FAMILY": [
+    14,
+    7,
+    "E"
+   ],
+   "GARDEN": [
+    13,
+    6,
+    "E"
+   ],
+   "SMILE": [
+    14,
+    5,
+    "NW"
+   ],
+   "MUSIC": [
+    2,
+    8,
+    "SE"
+   ],
+   "HUGS": [
+    4,
+    6,
+    "NW"
+   ],
+   "TEA": [
+    11,
+    7,
+    "S"
+   ]
+  }
+ }
+]
